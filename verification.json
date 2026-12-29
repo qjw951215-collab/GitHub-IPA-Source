@@ -1,6 +1,10 @@
 {
-  "checkedAt": "2026-12-30T01:45:11+08:00",
-  "verifiedCount": 21,
+  "checkedAt": "2026-12-30T01:56:30+08:00",
+  "verifiedCount": 49,
+  "checkedThisRun": 49,
+  "fullInspections": 29,
+  "deepDownloadedBytes": 1200798273,
+  "deferredCount": 0,
   "apps": {
     "com.utmapp.UTM-SE": {
       "stamp": [
@@ -22,7 +26,8 @@
         "bytes": 237418770,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:18+00:00"
     },
     "com.utmapp.UTM-Remote": {
       "stamp": [
@@ -44,7 +49,8 @@
         "bytes": 37685697,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:19+00:00"
     },
     "org.ppsspp.ppsspp": {
       "stamp": [
@@ -66,7 +72,8 @@
         "bytes": 20556282,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:20+00:00"
     },
     "com.rileytestut.Delta": {
       "stamp": [
@@ -88,7 +95,8 @@
         "bytes": 87734964,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:21+00:00"
     },
     "thewonderofyou.Feather": {
       "stamp": [
@@ -110,7 +118,8 @@
         "bytes": 14207944,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:21+00:00"
     },
     "xyz.shameful.Harbour": {
       "stamp": [
@@ -132,7 +141,8 @@
         "bytes": 8552473,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:22+00:00"
     },
     "com.xitrix.iTorrent2": {
       "stamp": [
@@ -154,7 +164,8 @@
         "bytes": 25073464,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:23+00:00"
     },
     "stream.yattee.app": {
       "stamp": [
@@ -176,7 +187,8 @@
         "bytes": 20792685,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:24+00:00"
     },
     "com.xiaoshen.pakeplus.ios": {
       "stamp": [
@@ -198,7 +210,8 @@
         "bytes": 707136,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:25+00:00"
     },
     "com.rileytestut.AltStore": {
       "stamp": [
@@ -220,7 +233,8 @@
         "bytes": 40616419,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:26+00:00"
     },
     "com.lollipopkit.toolbox": {
       "stamp": [
@@ -256,7 +270,8 @@
         "bytes": 76177467,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:27+00:00"
     },
     "thebaselab.VS-Code": {
       "stamp": [
@@ -287,7 +302,8 @@
         "bytes": 386723038,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:28+00:00"
     },
     "app.aidoku.Aidoku": {
       "stamp": [
@@ -321,7 +337,8 @@
         "bytes": 15039389,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:29+00:00"
     },
     "nl.jknaapen.fladder": {
       "stamp": [
@@ -350,7 +367,8 @@
         "bytes": 36768050,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:30+00:00"
     },
     "com.weiranzhang.Hackers": {
       "stamp": [
@@ -381,7 +399,8 @@
         "bytes": 12372784,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:31+00:00"
     },
     "com.g8row.photosbackup": {
       "stamp": [
@@ -416,7 +435,8 @@
         "bytes": 2973509,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:32+00:00"
     },
     "MikeMichael225.qBitControl": {
       "stamp": [
@@ -442,7 +462,8 @@
         "bytes": 4777720,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:33+00:00"
     },
     "com.epiboly.legado": {
       "stamp": [
@@ -474,7 +495,8 @@
         "bytes": 33691930,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:34+00:00"
     },
     "com.github.cyrilpeng.veneranext": {
       "stamp": [
@@ -503,7 +525,8 @@
         "bytes": 22276471,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:35+00:00"
     },
     "com.suwayomi.tachideskSorayomi": {
       "stamp": [
@@ -535,7 +558,8 @@
         "bytes": 17655346,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:36+00:00"
     },
     "tv.bangumi.czy0729": {
       "stamp": [
@@ -567,13 +591,929 @@
         "bytes": 30154735,
         "zipMagic": true
       },
-      "iconHTTP": 206
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:38+00:00"
+    },
+    "io.ssttkkl.mahjongutils.app.mahjongutils": {
+      "stamp": [
+        683729998,
+        "2026-10-28T03:47:08Z",
+        "95ece578baa3c73d7e34fd500d5911c23e35ee2df7afececa1b82b43cf8fc067",
+        18723904
+      ],
+      "inspection": {
+        "bundleIdentifier": "io.ssttkkl.mahjongutils.app.mahjongutils",
+        "version": "1.0",
+        "buildVersion": "1",
+        "minOSVersion": "15.0",
+        "sha256": "95ece578baa3c73d7e34fd500d5911c23e35ee2df7afececa1b82b43cf8fc067",
+        "size": 18723904,
+        "privacyKeys": [
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 18723904,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:40+00:00"
+    },
+    "me.goduni.unissh": {
+      "stamp": [
+        696571137,
+        "2026-10-31T21:51:23Z",
+        "c7f65a5a57770de4242d480fb61ee32c680b855b881743c8059ec7504ee4ca6c",
+        13167392
+      ],
+      "inspection": {
+        "bundleIdentifier": "me.goduni.unissh",
+        "version": "0.7.1",
+        "buildVersion": "0.7.1",
+        "minOSVersion": "16.0",
+        "sha256": "c7f65a5a57770de4242d480fb61ee32c680b855b881743c8059ec7504ee4ca6c",
+        "size": 13167392,
+        "privacyKeys": [],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 13167392,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:42+00:00"
+    },
+    "com.termoso.ios": {
+      "stamp": [
+        735521612,
+        "2026-11-11T12:52:20Z",
+        "91753f0931aaeeb5717da6269f4ee9106f657c42f616236ddae4d6252a5a93c2",
+        8958320
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.termoso.ios",
+        "version": "0.12.1",
+        "buildVersion": "1",
+        "minOSVersion": "17.0",
+        "sha256": "91753f0931aaeeb5717da6269f4ee9106f657c42f616236ddae4d6252a5a93c2",
+        "size": 8958320,
+        "privacyKeys": [
+          "NSLocalNetworkUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 8958320,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:43+00:00"
+    },
+    "io.github.tsix2019.routelink": {
+      "stamp": [
+        940966170,
+        "2026-12-25T14:12:00Z",
+        "cb00136dbdb91dc930d44b4bef8edc824fd1a058b8f7ee19b80dcac81c23433c",
+        22595795
+      ],
+      "inspection": {
+        "bundleIdentifier": "io.github.tsix2019.routelink",
+        "version": "1.2.0",
+        "buildVersion": "10200",
+        "minOSVersion": "17.0",
+        "sha256": "cb00136dbdb91dc930d44b4bef8edc824fd1a058b8f7ee19b80dcac81c23433c",
+        "size": 22595795,
+        "privacyKeys": [
+          "NSFaceIDUsageDescription",
+          "NSLocalNetworkUsageDescription"
+        ],
+        "backgroundModes": [
+          "fetch",
+          "processing"
+        ],
+        "extensionPoints": [
+          "com.apple.widgetkit-extension"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 22595795,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:44+00:00"
+    },
+    "com.cosmonautical.jellify": {
+      "stamp": [
+        916775070,
+        "2026-12-21T16:27:22Z",
+        "42b0d2017e8a258867f4943ad2a5dcd80ff2a29d728b05e84226d3765b8c7374",
+        56432004
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.cosmonautical.jellify",
+        "version": "2.0.0",
+        "buildVersion": "331",
+        "minOSVersion": "16.4",
+        "sha256": "42b0d2017e8a258867f4943ad2a5dcd80ff2a29d728b05e84226d3765b8c7374",
+        "size": 56432004,
+        "privacyKeys": [
+          "NSLocalNetworkUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio",
+          "fetch"
+        ],
+        "extensionPoints": [
+          "com.apple.message-payload-provider"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 56432004,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:46+00:00"
+    },
+    "com.nohitdev.minidisc": {
+      "stamp": [
+        786728030,
+        "2026-11-24T10:31:15Z",
+        "679b978303e020ffa99c0ab048f0bd9f8ed3757cc8dd2620426f50905b22ed34",
+        12303957
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.nohitdev.minidisc",
+        "version": "26.11.2",
+        "buildVersion": "73",
+        "minOSVersion": "26.1",
+        "sha256": "679b978303e020ffa99c0ab048f0bd9f8ed3757cc8dd2620426f50905b22ed34",
+        "size": 12303957,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryUsageDescription",
+          "NSSiriUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio",
+          "processing"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 12303957,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:47+00:00"
+    },
+    "com.aura.goldian": {
+      "stamp": [
+        964419143,
+        "2026-12-29T10:31:56Z",
+        "9b7b021d64f2be5f9213aba521fb014e5307944d38e41109d54dbc2d95ccb6fc",
+        67535658
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.aura.goldian",
+        "version": "2.0.0",
+        "buildVersion": "679",
+        "minOSVersion": "18.0",
+        "sha256": "9b7b021d64f2be5f9213aba521fb014e5307944d38e41109d54dbc2d95ccb6fc",
+        "size": 67535658,
+        "privacyKeys": [
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryAddUsageDescription",
+          "NSSiriUsageDescription",
+          "NSSpeechRecognitionUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio"
+        ],
+        "extensionPoints": [
+          "com.apple.share-services",
+          "com.apple.widgetkit-extension"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 67535658,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:49+00:00"
+    },
+    "com.juananzzz.resonus": {
+      "stamp": [
+        942960363,
+        "2026-12-25T21:56:02Z",
+        "d218069f8ac3f3085b4e096f86d94556bf13935ab33302a5929694cb57537cc6",
+        24171294
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.juananzzz.resonus",
+        "version": "0.8.15",
+        "buildVersion": "1",
+        "minOSVersion": "16.4",
+        "sha256": "d218069f8ac3f3085b4e096f86d94556bf13935ab33302a5929694cb57537cc6",
+        "size": 24171294,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSFaceIDUsageDescription",
+          "NSPhotoLibraryAddUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio",
+          "fetch"
+        ],
+        "extensionPoints": [
+          "com.apple.widgetkit-extension"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 24171294,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:50+00:00"
+    },
+    "com.audionplayer.audion": {
+      "stamp": [
+        947450205,
+        "2026-12-26T16:32:54Z",
+        "fae171a563f0c4eb83d03062bc781e4ccf09dae051c1bcdf75ec77aa08a0f51d",
+        12768937
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.audionplayer.audion",
+        "version": "1.6.5",
+        "buildVersion": "1.6.5",
+        "minOSVersion": "14.0",
+        "sha256": "fae171a563f0c4eb83d03062bc781e4ccf09dae051c1bcdf75ec77aa08a0f51d",
+        "size": 12768937,
+        "privacyKeys": [
+          "NSAppleMusicUsageDescription",
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryAddUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 12768937,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:52+00:00"
+    },
+    "com.yalkhodary.shaghal": {
+      "stamp": [
+        846271927,
+        "2026-12-07T15:55:08Z",
+        "5eb6f7c68c0599ce5446b89d736fb5e5e756e498aa0db765e7e02530934b6fce",
+        37136382
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.yalkhodary.shaghal",
+        "version": "1.0.2",
+        "buildVersion": "4",
+        "minOSVersion": "15.0",
+        "sha256": "5eb6f7c68c0599ce5446b89d736fb5e5e756e498aa0db765e7e02530934b6fce",
+        "size": 37136382,
+        "privacyKeys": [
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio"
+        ],
+        "extensionPoints": [
+          "com.apple.share-services"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 37136382,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:54+00:00"
+    },
+    "org.moonfin.app": {
+      "stamp": [
+        897497487,
+        "2026-12-17T19:45:42Z",
+        "10b7455e68ebedf199cac8b4a08acecb46abf40754bcd8434e339fb452547c71",
+        73230892
+      ],
+      "inspection": {
+        "bundleIdentifier": "org.moonfin.app",
+        "version": "3.2.0",
+        "buildVersion": "30000170",
+        "minOSVersion": "18.0",
+        "sha256": "10b7455e68ebedf199cac8b4a08acecb46abf40754bcd8434e339fb452547c71",
+        "size": 73230892,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSLocationAlwaysAndWhenInUseUsageDescription",
+          "NSLocationWhenInUseUsageDescription",
+          "NSMicrophoneUsageDescription",
+          "NSPhotoLibraryUsageDescription",
+          "NSSpeechRecognitionUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio",
+          "fetch",
+          "remote-notification"
+        ],
+        "extensionPoints": [
+          "com.apple.widgetkit-extension"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 73230892,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:57+00:00"
+    },
+    "com.edde746.plezy": {
+      "stamp": [
+        725640679,
+        "2026-11-09T00:16:59Z",
+        "7b349a751dd34ca906cc8853dc9a8dc84144154b137a2446d669fb1c0ec987f2",
+        58206229
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.edde746.plezy",
+        "version": "2.26.0",
+        "buildVersion": "160",
+        "minOSVersion": "15.5",
+        "sha256": "7b349a751dd34ca906cc8853dc9a8dc84144154b137a2446d669fb1c0ec987f2",
+        "size": 58206229,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSLocationWhenInUseUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio",
+          "fetch"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 58206229,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:55:59+00:00"
+    },
+    "dev.peerdeck.ios": {
+      "stamp": [
+        905931449,
+        "2026-12-19T12:40:23Z",
+        "ba95d1b7b9b04f6d9d5429be4fd9af7d85d5e0755ec1bd6a49b4cc2fad0af3a6",
+        4572834
+      ],
+      "inspection": {
+        "bundleIdentifier": "dev.peerdeck.ios",
+        "version": "1.1.0",
+        "buildVersion": "8",
+        "minOSVersion": "17.0",
+        "sha256": "ba95d1b7b9b04f6d9d5429be4fd9af7d85d5e0755ec1bd6a49b4cc2fad0af3a6",
+        "size": 4572834,
+        "privacyKeys": [
+          "NSLocalNetworkUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [
+          "com.apple.share-services"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 4572834,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:00+00:00"
+    },
+    "com.example.RawLab": {
+      "stamp": [
+        959483200,
+        "2026-12-28T16:12:29Z",
+        "7fa5ad2fab468afb1580e1944ba1beb335a6c933329bfa0d20eaaf20fe984072",
+        145338605
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.example.RawLab",
+        "version": "0.19.1",
+        "buildVersion": "42",
+        "minOSVersion": "18.0",
+        "sha256": "7fa5ad2fab468afb1580e1944ba1beb335a6c933329bfa0d20eaaf20fe984072",
+        "size": 145338605,
+        "privacyKeys": [
+          "NSBluetoothAlwaysUsageDescription",
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryAddUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 145338605,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:03+00:00"
+    },
+    "pw.msan.mlabeler": {
+      "stamp": [
+        704156091,
+        "2026-11-03T03:41:42Z",
+        "5f9feca03c8c9fa163bdf39faa28ebb43f037efb68715058ce9a0c4010087209",
+        23671141
+      ],
+      "inspection": {
+        "bundleIdentifier": "pw.msan.mlabeler",
+        "version": "0.1.3",
+        "buildVersion": "259",
+        "minOSVersion": "15.0",
+        "sha256": "5f9feca03c8c9fa163bdf39faa28ebb43f037efb68715058ce9a0c4010087209",
+        "size": 23671141,
+        "privacyKeys": [
+          "NSLocalNetworkUsageDescription",
+          "NSMicrophoneUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 23671141,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:04+00:00"
+    },
+    "com.huacnlee.omasend": {
+      "stamp": [
+        934214443,
+        "2026-12-24T11:49:30Z",
+        "3894040c64a0319a86bd8552a6ed0a9714852eb12c223caaa3fcb86756be178e",
+        15460513
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.huacnlee.omasend",
+        "version": "0.6.2",
+        "buildVersion": "1",
+        "minOSVersion": "15.0",
+        "sha256": "3894040c64a0319a86bd8552a6ed0a9714852eb12c223caaa3fcb86756be178e",
+        "size": 15460513,
+        "privacyKeys": [
+          "NSLocalNetworkUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 15460513,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:06+00:00"
+    },
+    "com.gigaionllc.airclone": {
+      "stamp": [
+        956178456,
+        "2026-12-28T04:24:51Z",
+        "091af68b9284e6930cfbc4553fbbc58dd3b4e8c89f88aa4e4086991533e60ffb",
+        46966805
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.gigaionllc.airclone",
+        "version": "1.4.2",
+        "buildVersion": "187",
+        "minOSVersion": "15.0",
+        "sha256": "091af68b9284e6930cfbc4553fbbc58dd3b4e8c89f88aa4e4086991533e60ffb",
+        "size": 46966805,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSFaceIDUsageDescription",
+          "NSLocalNetworkUsageDescription"
+        ],
+        "backgroundModes": [
+          "processing"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 46966805,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:08+00:00"
+    },
+    "app.yuyue.Yuyue": {
+      "stamp": [
+        951656714,
+        "2026-12-27T10:37:04Z",
+        "a4b6701173b8c9bd178b8e57735a4a78eb2ecb0bb4917f3edc856a640fde4ccf",
+        88145211
+      ],
+      "inspection": {
+        "bundleIdentifier": "app.yuyue.Yuyue",
+        "version": "0.3.2",
+        "buildVersion": "21",
+        "minOSVersion": "17.0",
+        "sha256": "a4b6701173b8c9bd178b8e57735a4a78eb2ecb0bb4917f3edc856a640fde4ccf",
+        "size": 88145211,
+        "privacyKeys": [
+          "NSLocalNetworkUsageDescription",
+          "NSMicrophoneUsageDescription",
+          "NSSpeechRecognitionUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio"
+        ],
+        "extensionPoints": [
+          "com.apple.widgetkit-extension"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 88145211,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:11+00:00"
+    },
+    "com.raydon.Jerreader": {
+      "stamp": [
+        848652383,
+        "2026-12-08T04:02:38Z",
+        "5ece66881f1d77b8742241b35304110e08950bb4683b7d7a2ea2d147bd6a37f6",
+        24050744
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.raydon.Jerreader",
+        "version": "2.8.0",
+        "buildVersion": "86",
+        "minOSVersion": "18.0",
+        "sha256": "5ece66881f1d77b8742241b35304110e08950bb4683b7d7a2ea2d147bd6a37f6",
+        "size": 24050744,
+        "privacyKeys": [],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 24050744,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:13+00:00"
+    },
+    "io.github.gabrieletrovato01.koreshelf": {
+      "stamp": [
+        727838231,
+        "2026-11-09T14:46:23Z",
+        "bdf6cae7a74edd6b076eadc48ef96b612d158769105741b4ba452a9497a0b672",
+        10301507
+      ],
+      "inspection": {
+        "bundleIdentifier": "io.github.gabrieletrovato01.koreshelf",
+        "version": "4.0.0",
+        "buildVersion": "4.0.0",
+        "minOSVersion": "14.0",
+        "sha256": "bdf6cae7a74edd6b076eadc48ef96b612d158769105741b4ba452a9497a0b672",
+        "size": 10301507,
+        "privacyKeys": [],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 10301507,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:14+00:00"
+    },
+    "app.suyun3.test": {
+      "stamp": [
+        681874680,
+        "2026-10-27T14:42:00Z",
+        "8f9dcd3b822f68c37b722ad5a24fac08c37779a9fda3b3d9a1d79f00a00bddf2",
+        30642615
+      ],
+      "inspection": {
+        "bundleIdentifier": "app.suyun3.test",
+        "version": "1.6.0",
+        "buildVersion": "1.6.0",
+        "minOSVersion": "17.0",
+        "sha256": "8f9dcd3b822f68c37b722ad5a24fac08c37779a9fda3b3d9a1d79f00a00bddf2",
+        "size": 30642615,
+        "privacyKeys": [],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 30642615,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:16+00:00"
+    },
+    "io.github.ankibase": {
+      "stamp": [
+        900652191,
+        "2026-12-18T10:54:52Z",
+        "26cfb85d743aee78bab0aa2133152be355fb99248d1d4b6685ec88e28d49d3e2",
+        43289977
+      ],
+      "inspection": {
+        "bundleIdentifier": "io.github.ankibase",
+        "version": "1.5.0",
+        "buildVersion": "16",
+        "minOSVersion": "17.0",
+        "sha256": "26cfb85d743aee78bab0aa2133152be355fb99248d1d4b6685ec88e28d49d3e2",
+        "size": 43289977,
+        "privacyKeys": [],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 43289977,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:18+00:00"
+    },
+    "com.macrohardtodo.app": {
+      "stamp": [
+        962384006,
+        "2026-12-29T02:55:23Z",
+        "34f34d74df3c842a42f6b82af4ce3272c1399a480a4b0fccd98e1b838555465c",
+        13782170
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.macrohardtodo.app",
+        "version": "0.4.3",
+        "buildVersion": "6",
+        "minOSVersion": "16.4",
+        "sha256": "34f34d74df3c842a42f6b82af4ce3272c1399a480a4b0fccd98e1b838555465c",
+        "size": 13782170,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSFaceIDUsageDescription",
+          "NSMicrophoneUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "fetch",
+          "processing"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 13782170,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:19+00:00"
+    },
+    "dev.zcashflow.app": {
+      "stamp": [
+        875893193,
+        "2026-12-13T18:43:22Z",
+        "5e1b93d348ed11ffa86f873216742cc0073ce1c6a3fca040cdf2714725017830",
+        34251897
+      ],
+      "inspection": {
+        "bundleIdentifier": "dev.zcashflow.app",
+        "version": "1.8.15",
+        "buildVersion": "1.8.15",
+        "minOSVersion": "15.0",
+        "sha256": "5e1b93d348ed11ffa86f873216742cc0073ce1c6a3fca040cdf2714725017830",
+        "size": 34251897,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 34251897,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:21+00:00"
+    },
+    "com.jevon.pocket8": {
+      "stamp": [
+        948610213,
+        "2026-12-26T21:03:00Z",
+        "12f0823f6277038c0e7618a7aeb1f3a73cb234ac0321d560aaebee0d04310f2f",
+        5043400
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.jevon.pocket8",
+        "version": "2.1.0",
+        "buildVersion": "18",
+        "minOSVersion": "15.0",
+        "sha256": "12f0823f6277038c0e7618a7aeb1f3a73cb234ac0321d560aaebee0d04310f2f",
+        "size": 5043400,
+        "privacyKeys": [
+          "NSLocalNetworkUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [
+          "com.apple.widgetkit-extension"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 5043400,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:21+00:00"
+    },
+    "com.minh-ton.Reynard": {
+      "stamp": [
+        930165009,
+        "2026-12-23T20:04:03Z",
+        "27f9ad7d04a496abaa64b7bffb042a72c886980a4bec5895ee118783a6b254cf",
+        111415080
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.minh-ton.Reynard",
+        "version": "0.26.1",
+        "buildVersion": "53bdb20",
+        "minOSVersion": "13.0",
+        "sha256": "27f9ad7d04a496abaa64b7bffb042a72c886980a4bec5895ee118783a6b254cf",
+        "size": 111415080,
+        "privacyKeys": [
+          "NSBluetoothAlwaysUsageDescription",
+          "NSCameraUsageDescription",
+          "NSLocationWhenInUseUsageDescription",
+          "NSMicrophoneUsageDescription",
+          "NSPhotoLibraryAddUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio",
+          "fetch",
+          "processing"
+        ],
+        "extensionPoints": [
+          "com.apple.ar.viewer",
+          "com.apple.share-services"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 111415080,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:24+00:00"
+    },
+    "com.opend2k.app": {
+      "stamp": [
+        954082902,
+        "2026-12-27T19:42:01Z",
+        "21504da97aa6a39ca0bddb67820eca436a8d29a700e7fb45b3350bd67272f66b",
+        90668761
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.opend2k.app",
+        "version": "0.0.8",
+        "buildVersion": "1",
+        "minOSVersion": "17.0",
+        "sha256": "21504da97aa6a39ca0bddb67820eca436a8d29a700e7fb45b3350bd67272f66b",
+        "size": 90668761,
+        "privacyKeys": [
+          "NSBluetoothAlwaysUsageDescription",
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 90668761,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:27+00:00"
+    },
+    "sh.mateo.empo": {
+      "stamp": [
+        947557116,
+        "2026-12-26T16:56:40Z",
+        "3311b1aa6e77b29a76ed85ffc6ff9105fd86ae2fceda49d8ad770d094ca34844",
+        102379649
+      ],
+      "inspection": {
+        "bundleIdentifier": "sh.mateo.empo",
+        "version": "0.14.2",
+        "buildVersion": "991",
+        "minOSVersion": "17.0",
+        "sha256": "3311b1aa6e77b29a76ed85ffc6ff9105fd86ae2fceda49d8ad770d094ca34844",
+        "size": 102379649,
+        "privacyKeys": [
+          "NSBluetoothAlwaysUsageDescription",
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription"
+        ],
+        "backgroundModes": [
+          "processing"
+        ],
+        "extensionPoints": [
+          "com.apple.fileprovider-nonui"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 102379649,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T17:56:30+00:00"
     }
   },
   "errors": [
     {
       "app": "Prisim Browser",
-      "reason": "invalid IPA version"
+      "reason": "invalid IPA version",
+      "deferred": false
+    },
+    {
+      "app": "Classipod",
+      "reason": "license not recognized",
+      "deferred": false
     }
   ]
 }

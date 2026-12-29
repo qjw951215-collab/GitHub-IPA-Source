@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T01:45:11+08:00",
+  "checkedAt": "2026-12-30T01:56:30+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -9,6 +9,63 @@
       "publisherSource": "alt_store.json"
     }
   ],
+  "crawl": {
+    "queries": [
+      {
+        "query": "topic:ios-app stars:>=100",
+        "page": 1,
+        "total": 275,
+        "returned": 50,
+        "status": "ok"
+      },
+      {
+        "query": "topic:iphone stars:>=100",
+        "page": 1,
+        "total": 285,
+        "returned": 50,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios stars:>=100 language:Swift",
+        "page": 1,
+        "total": 1964,
+        "returned": 50,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ipad stars:>=100",
+        "page": 1,
+        "total": 155,
+        "returned": 50,
+        "status": "ok"
+      },
+      {
+        "query": "topic:altstore stars:>=100",
+        "page": 1,
+        "total": 20,
+        "returned": 20,
+        "status": "ok"
+      },
+      {
+        "query": "topic:sidestore stars:>=100",
+        "page": 1,
+        "total": 23,
+        "returned": 23,
+        "status": "ok"
+      }
+    ],
+    "newRepositories": 139,
+    "scanned": 60,
+    "deferred": 0,
+    "queuedRepositories": 139,
+    "pendingDue": 79,
+    "checkedRepositories": 60,
+    "apiCalls": 229,
+    "deepDownloadedBytes": 1200798273,
+    "fullInspections": 29,
+    "catalogCheckedThisRun": 49,
+    "catalogDeferred": 0
+  },
   "candidates": [
     {
       "repository": "https://github.com/MetrolistGroup/Metrolist",
@@ -19,11 +76,12 @@
         {
           "name": "Metrolist.ipa",
           "size": 44597400,
-          "downloads": 3701
+          "downloads": 3716
         }
       ],
       "status": "pending-review",
-      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力"
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力",
+      "checkedAt": "2026-12-29T17:54:49+00:00"
     },
     {
       "repository": "https://github.com/czy0729/Bangumi",
@@ -54,11 +112,12 @@
         {
           "name": "iPadn-2.3.5-unsigned.ipa",
           "size": 50052300,
-          "downloads": 51456
+          "downloads": 51458
         }
       ],
       "status": "pending-review",
-      "reason": "仓库历史短于 365 天"
+      "reason": "仓库热度与历史未达成熟门槛（4577 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T17:55:15+00:00"
     },
     {
       "repository": "https://github.com/biolend83/tubehaus",
@@ -73,7 +132,8 @@
         }
       ],
       "status": "pending-review",
-      "reason": "仓库历史短于 365 天"
+      "reason": "仓库热度与历史未达成熟门槛（3755 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T17:55:16+00:00"
     },
     {
       "repository": "https://github.com/Apps2Samsung/Apps2Samsung",

@@ -11,6 +11,7 @@
     "publisherSource": "alt_store.json",
     "publisherSHA256": "86cf59dcc8d82f3ce5a4fc9448c01ef35f2116d9847a87445832f08d9d18a336",
     "publisherVersion": "8.42.4",
+    "publisherManifestURL": "https://raw.githubusercontent.com/czy0729/Bangumi/master/alt_store.json",
     "qualification": "mature-original-oss-ios-self-published-manifest"
   }
 ]
