@@ -1,5 +1,6 @@
 {
-  "verifiedCount": 7,
+  "checkedAt": "2026-12-30T01:33:48+08:00",
+  "verifiedCount": 10,
   "apps": {
     "com.utmapp.UTM-SE": {
       "stamp": [
@@ -41,6 +42,28 @@
       "wire": {
         "http": 206,
         "bytes": 37685697,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "org.ppsspp.ppsspp": {
+      "stamp": [
+        923223351,
+        "2026-12-22T18:26:10Z",
+        "01e05af4df05fe720560fd1de9c3044daaac49a4dd2cb26a4556805d6e5d0c11",
+        20556282
+      ],
+      "inspection": {
+        "bundleIdentifier": "org.ppsspp.ppsspp",
+        "version": "20000.2.0",
+        "buildVersion": "20000.2.0",
+        "minOSVersion": "15.0",
+        "sha256": "01e05af4df05fe720560fd1de9c3044daaac49a4dd2cb26a4556805d6e5d0c11",
+        "size": 20556282
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 20556282,
         "zipMagic": true
       },
       "iconHTTP": 206
@@ -154,12 +177,51 @@
         "zipMagic": true
       },
       "iconHTTP": 206
+    },
+    "com.xiaoshen.pakeplus.ios": {
+      "stamp": [
+        474023738,
+        "2026-07-12T03:02:41Z",
+        "0ae09575a5a7244a914233506b5587f83fef15e5523375611bbac0754adda23b",
+        707136
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.xiaoshen.pakeplus.ios",
+        "version": "1.0",
+        "buildVersion": "1",
+        "minOSVersion": "15.6",
+        "sha256": "0ae09575a5a7244a914233506b5587f83fef15e5523375611bbac0754adda23b",
+        "size": 707136
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 707136,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "com.rileytestut.AltStore": {
+      "stamp": [
+        601889119,
+        "2026-09-30T22:08:53Z",
+        "3cffaf3045f34a6728f51f1462fa14de7555130a4342c62837604563bdabef34",
+        40616419
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.rileytestut.AltStore",
+        "version": "2.3.1",
+        "buildVersion": "63",
+        "minOSVersion": "17.4",
+        "sha256": "3cffaf3045f34a6728f51f1462fa14de7555130a4342c62837604563bdabef34",
+        "size": 40616419
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 40616419,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
     }
   },
-  "errors": [
-    {
-      "app": "PPSSPP",
-      "reason": "unexpected bundle identifier / platform: org.ppsspp.ppsspp"
-    }
-  ]
+  "errors": []
 }

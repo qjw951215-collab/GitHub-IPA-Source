@@ -9,7 +9,117 @@
         {
           "name": "Metrolist.ipa",
           "size": 44597400,
-          "downloads": 3685
+          "downloads": 3693
+        }
+      ],
+      "status": "pending-review",
+      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+    },
+    {
+      "repository": "https://github.com/czy0729/Bangumi",
+      "stars": 6384,
+      "license": "MIT",
+      "release": "https://github.com/czy0729/Bangumi/releases/tag/8.42.4",
+      "assets": [
+        {
+          "name": "bangumi_v8.42.4.ipa",
+          "size": 30154735,
+          "downloads": 1381
+        }
+      ],
+      "status": "pending-review",
+      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+    },
+    {
+      "repository": "https://github.com/mengangs/ipadn",
+      "stars": 4577,
+      "license": "GPL-2.0",
+      "release": "https://github.com/mengangs/ipadn/releases/tag/v2.3.5",
+      "assets": [
+        {
+          "name": "iPadn-2.3.5-lite-unsigned.ipa",
+          "size": 49971723,
+          "downloads": 34941
+        },
+        {
+          "name": "iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "downloads": 51449
+        }
+      ],
+      "status": "pending-review",
+      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+    },
+    {
+      "repository": "https://github.com/biolend83/tubehaus",
+      "stars": 3755,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/biolend83/tubehaus/releases/tag/app-v3.1.0",
+      "assets": [
+        {
+          "name": "TubeHaus-3.1.0-ipad.ipa",
+          "size": 27213149,
+          "downloads": 764
+        }
+      ],
+      "status": "pending-review",
+      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+    },
+    {
+      "repository": "https://github.com/Apps2Samsung/Apps2Samsung",
+      "stars": 3098,
+      "license": "GPL-3.0",
+      "release": "https://github.com/Apps2Samsung/Apps2Samsung/releases/tag/v3.3.1",
+      "assets": [
+        {
+          "name": "Apps2Samsung-v3.3.1-ios-unsigned.ipa",
+          "size": 44584719,
+          "downloads": 2509
+        }
+      ],
+      "status": "pending-review",
+      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+    },
+    {
+      "repository": "https://github.com/JosssphZhou/poki",
+      "stars": 2965,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/JosssphZhou/poki/releases/tag/app-0.5.7",
+      "assets": [
+        {
+          "name": "Poki-external-0.5.7-3214.ipa",
+          "size": 156170360,
+          "downloads": 396
+        }
+      ],
+      "status": "pending-review",
+      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+    },
+    {
+      "repository": "https://github.com/7788dev/PandaTv",
+      "stars": 2052,
+      "license": "MIT",
+      "release": "https://github.com/7788dev/PandaTv/releases/tag/v1.2.22",
+      "assets": [
+        {
+          "name": "Panda-iOS-1.2.21-unsigned.ipa",
+          "size": 4117948,
+          "downloads": 142
+        }
+      ],
+      "status": "pending-review",
+      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+    },
+    {
+      "repository": "https://github.com/raoxwup/haka_comic",
+      "stars": 1966,
+      "license": "GPL-3.0",
+      "release": "https://github.com/raoxwup/haka_comic/releases/tag/1.2.10",
+      "assets": [
+        {
+          "name": "no-codesign-ios-v1.2.10.ipa",
+          "size": 12867424,
+          "downloads": 196
         }
       ],
       "status": "pending-review",

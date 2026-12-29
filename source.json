@@ -1,10 +1,11 @@
 {
   "name": "GitHub 开源 IPA 软件源",
   "identifier": "org.github.opensource.ipa.source",
-  "message": "免费软件源 · 官方 Release 直链 · 使用合法证书签名 · 添加后下拉刷新",
+  "message": "免费软件源 · 官方 Release 直链 · 使用合法证书签名 · 添加后下拉刷新 · 核验于 2026-12-30 01:33 北京时间",
   "sourceURL": "https://raw.githubusercontent.com/qjw951215-collab/GitHub-IPA-Source/main/source.json",
   "website": "https://github.com/qjw951215-collab/GitHub-IPA-Source",
   "iconURL": "https://avatars.githubusercontent.com/u/359839135?v=4",
+  "sourceicon": "https://avatars.githubusercontent.com/u/359839135?v=4",
   "localizedDescription": "开源 iOS IPA，按 GitHub Star 排序，引用上游官方发布。",
   "apps": [
     {
@@ -13,6 +14,8 @@
       "developerName": "UTM",
       "type": 1,
       "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
       "version": "5.0.9",
       "versionDate": "2026-11-18T09:03:04Z",
       "versionDescription": "在 iPhone/iPad 上模拟电脑系统，无需 JIT 的 SE 版本。",
@@ -46,6 +49,8 @@
       "developerName": "UTM",
       "type": 1,
       "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
       "version": "5.0.9",
       "versionDate": "2026-11-18T09:03:04Z",
       "versionDescription": "远程访问并控制兼容的 UTM 虚拟机。",
@@ -74,11 +79,118 @@
       ]
     },
     {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "developerName": "Henrik Rydgård",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "20000.2.0",
+      "versionDate": "2026-12-22T18:07:30Z",
+      "versionDescription": "开源 PSP 游戏模拟器。仅供运行您有权使用的游戏文件，不包含游戏 ROM。",
+      "localizedDescription": "开源 PSP 游戏模拟器。仅供运行您有权使用的游戏文件，不包含游戏 ROM。",
+      "subtitle": "开源 PSP 游戏模拟器。仅供运行您有权使用的游戏文件，不包含游戏 ROM。",
+      "iconURL": "https://raw.githubusercontent.com/hrydgard/ppsspp/v2.0.2/ios/assets.xcassets/AppIcon.appiconset/icon_backfill_1024.png",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+      "size": 20556282,
+      "category": "games",
+      "repository": "https://github.com/hrydgard/ppsspp",
+      "license": "GPL-2.0",
+      "releaseTag": "v2.0.2",
+      "stars": 15427,
+      "downloads": 2483,
+      "sha256": "01e05af4df05fe720560fd1de9c3044daaac49a4dd2cb26a4556805d6e5d0c11",
+      "versions": [
+        {
+          "version": "20000.2.0",
+          "date": "2026-12-22T18:07:30Z",
+          "localizedDescription": "开源 PSP 游戏模拟器。仅供运行您有权使用的游戏文件，不包含游戏 ROM。",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+          "size": 20556282,
+          "minOSVersion": "15.0",
+          "buildVersion": "20000.2.0"
+        }
+      ]
+    },
+    {
+      "name": "AltStore Classic",
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "developerName": "AltStore",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "2.3.1",
+      "versionDate": "2026-09-30T20:16:23Z",
+      "versionDescription": "开源 iOS 应用管理工具；须使用自己的合法开发者账户和证书，按上游要求安装。",
+      "localizedDescription": "开源 iOS 应用管理工具；须使用自己的合法开发者账户和证书，按上游要求安装。",
+      "subtitle": "开源 iOS 应用管理工具；须使用自己的合法开发者账户和证书，按上游要求安装。",
+      "iconURL": "https://raw.githubusercontent.com/altstoreio/AltStore/v2.3/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/AltStore-2.0.png",
+      "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+      "size": 40616419,
+      "category": "utilities",
+      "repository": "https://github.com/altstoreio/AltStore",
+      "license": "AGPL-3.0",
+      "releaseTag": "v2.3",
+      "stars": 15415,
+      "downloads": 41187,
+      "sha256": "3cffaf3045f34a6728f51f1462fa14de7555130a4342c62837604563bdabef34",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "date": "2026-09-30T20:16:23Z",
+          "localizedDescription": "开源 iOS 应用管理工具；须使用自己的合法开发者账户和证书，按上游要求安装。",
+          "downloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
+          "size": 40616419,
+          "minOSVersion": "17.4",
+          "buildVersion": "63"
+        }
+      ]
+    },
+    {
+      "name": "PakePlus",
+      "bundleIdentifier": "com.xiaoshen.pakeplus.ios",
+      "developerName": "Sjj1024",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.0",
+      "versionDate": "2026-06-29T05:15:49Z",
+      "versionDescription": "开源网页应用封装工具的 iOS 客户端。",
+      "localizedDescription": "开源网页应用封装工具的 iOS 客户端。",
+      "subtitle": "开源网页应用封装工具的 iOS 客户端。",
+      "iconURL": "https://raw.githubusercontent.com/Sjj1024/PakePlus-iOS/PakePlus/PakePlus/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.0x1024.0%401x.png",
+      "downloadURL": "https://github.com/Sjj1024/PakePlus-iOS/releases/download/PakePlus/PakePlus-0.0.1.ipa",
+      "size": 707136,
+      "category": "developer",
+      "repository": "https://github.com/Sjj1024/PakePlus-iOS",
+      "license": "MIT",
+      "releaseTag": "PakePlus",
+      "stars": 11089,
+      "downloads": 462,
+      "sha256": "0ae09575a5a7244a914233506b5587f83fef15e5523375611bbac0754adda23b",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-06-29T05:15:49Z",
+          "localizedDescription": "开源网页应用封装工具的 iOS 客户端。",
+          "downloadURL": "https://github.com/Sjj1024/PakePlus-iOS/releases/download/PakePlus/PakePlus-0.0.1.ipa",
+          "size": 707136,
+          "minOSVersion": "15.6",
+          "buildVersion": "1"
+        }
+      ]
+    },
+    {
       "name": "Delta",
       "bundleIdentifier": "com.rileytestut.Delta",
       "developerName": "Riley Testut",
       "type": 1,
       "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
       "version": "1.6",
       "versionDate": "2024-07-11T01:08:23Z",
       "versionDescription": "经典游戏模拟器，支持多个平台。仅运行您有权使用的游戏文件。",
@@ -112,6 +224,8 @@
       "developerName": "Samara",
       "type": 1,
       "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
       "version": "2.10.0",
       "versionDate": "2026-12-09T05:49:34Z",
       "versionDescription": "使用合法 Apple 开发者证书的开源 iOS 应用管理与签名工具。",
@@ -125,7 +239,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v2.10.1",
       "stars": 5522,
-      "downloads": 28623,
+      "downloads": 28634,
       "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
       "versions": [
         {
@@ -145,6 +259,8 @@
       "developerName": "Yattee",
       "type": 1,
       "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
       "version": "1.5.1",
       "versionDate": "2024-01-28T14:45:07Z",
       "versionDescription": "开源视频播放器，支持本地文件及兼容媒体服务器。",
@@ -178,6 +294,8 @@
       "developerName": "XITRIX",
       "type": 1,
       "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
       "version": "2.3.0",
       "versionDate": "2026-12-01T13:25:01Z",
       "versionDescription": "开源 BitTorrent 客户端，可用于您有权下载或分享的文件。",
@@ -211,6 +329,8 @@
       "developerName": "rrroyal",
       "type": 1,
       "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
       "version": "4.2.9",
       "versionDate": "2026-05-02T21:42:25Z",
       "versionDescription": "Docker 与 Portainer 容器管理客户端。",
@@ -239,5 +359,7 @@
       ]
     }
   ],
-  "news": []
+  "news": [],
+  "updatedAt": "2026-12-30T01:33:48+08:00",
+  "Time": "2026-12-30 01:33:48"
 }
