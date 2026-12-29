@@ -1,19 +1,29 @@
 {
+  "checkedAt": "2026-12-30T01:45:11+08:00",
+  "autoPublishedTotal": 1,
+  "autoPublished": [
+    {
+      "repository": "https://github.com/czy0729/Bangumi",
+      "bundleIdentifier": "tv.bangumi.czy0729",
+      "name": "Bangumi",
+      "publisherSource": "alt_store.json"
+    }
+  ],
   "candidates": [
     {
       "repository": "https://github.com/MetrolistGroup/Metrolist",
-      "stars": 16865,
+      "stars": 16866,
       "license": "GPL-3.0",
       "release": "https://github.com/MetrolistGroup/Metrolist/releases/tag/v14.2.1",
       "assets": [
         {
           "name": "Metrolist.ipa",
           "size": 44597400,
-          "downloads": 3693
+          "downloads": 3701
         }
       ],
       "status": "pending-review",
-      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力"
     },
     {
       "repository": "https://github.com/czy0729/Bangumi",
@@ -24,11 +34,11 @@
         {
           "name": "bangumi_v8.42.4.ipa",
           "size": 30154735,
-          "downloads": 1381
+          "downloads": 1382
         }
       ],
-      "status": "pending-review",
-      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+      "status": "auto-published",
+      "reason": "官方源、许可证、稳定 IPA、哈希、Bundle ID、平台、图标及基础隐私能力核验通过，已自动加入应用库"
     },
     {
       "repository": "https://github.com/mengangs/ipadn",
@@ -39,16 +49,16 @@
         {
           "name": "iPadn-2.3.5-lite-unsigned.ipa",
           "size": 49971723,
-          "downloads": 34941
+          "downloads": 34943
         },
         {
           "name": "iPadn-2.3.5-unsigned.ipa",
           "size": 50052300,
-          "downloads": 51449
+          "downloads": 51456
         }
       ],
       "status": "pending-review",
-      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+      "reason": "仓库历史短于 365 天"
     },
     {
       "repository": "https://github.com/biolend83/tubehaus",
@@ -59,11 +69,11 @@
         {
           "name": "TubeHaus-3.1.0-ipad.ipa",
           "size": 27213149,
-          "downloads": 764
+          "downloads": 766
         }
       ],
       "status": "pending-review",
-      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+      "reason": "仓库历史短于 365 天"
     },
     {
       "repository": "https://github.com/Apps2Samsung/Apps2Samsung",
@@ -78,7 +88,7 @@
         }
       ],
       "status": "pending-review",
-      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力"
     },
     {
       "repository": "https://github.com/JosssphZhou/poki",
@@ -89,11 +99,11 @@
         {
           "name": "Poki-external-0.5.7-3214.ipa",
           "size": 156170360,
-          "downloads": 396
+          "downloads": 397
         }
       ],
       "status": "pending-review",
-      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+      "reason": "仓库历史短于 365 天"
     },
     {
       "repository": "https://github.com/7788dev/PandaTv",
@@ -108,7 +118,7 @@
         }
       ],
       "status": "pending-review",
-      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+      "reason": "仓库历史短于 365 天"
     },
     {
       "repository": "https://github.com/raoxwup/haka_comic",
@@ -123,7 +133,7 @@
         }
       ],
       "status": "pending-review",
-      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-30T01:33:48+08:00",
-  "verifiedCount": 10,
+  "checkedAt": "2026-12-30T01:45:11+08:00",
+  "verifiedCount": 21,
   "apps": {
     "com.utmapp.UTM-SE": {
       "stamp": [
@@ -221,7 +221,359 @@
         "zipMagic": true
       },
       "iconHTTP": 206
+    },
+    "com.lollipopkit.toolbox": {
+      "stamp": [
+        959621785,
+        "2026-12-28T16:38:41Z",
+        "1dc4493a7b2d939e9dc2c4cf98a3c643bc9cb5d211635be6c8dac25b607f31b2",
+        76177467
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.lollipopkit.toolbox",
+        "version": "1.0.2304",
+        "buildVersion": "2304",
+        "minOSVersion": "15.0",
+        "sha256": "1dc4493a7b2d939e9dc2c4cf98a3c643bc9cb5d211635be6c8dac25b607f31b2",
+        "size": 76177467,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSFaceIDUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "fetch"
+        ],
+        "extensionPoints": [
+          "com.apple.fileprovider-nonui",
+          "com.apple.widgetkit-extension"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 76177467,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "thebaselab.VS-Code": {
+      "stamp": [
+        782439016,
+        "2026-11-23T10:08:11Z",
+        "142ab0666af1db91ffbc0ea90d72153f1033a2172c7ad35c5e46698dfc4083bd",
+        386723038
+      ],
+      "inspection": {
+        "bundleIdentifier": "thebaselab.VS-Code",
+        "version": "1.12.4",
+        "buildVersion": "336",
+        "minOSVersion": "16.0",
+        "sha256": "142ab0666af1db91ffbc0ea90d72153f1033a2172c7ad35c5e46698dfc4083bd",
+        "size": 386723038,
+        "privacyKeys": [
+          "NSFaceIDUsageDescription",
+          "NSPhotoLibraryAddUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [
+          "com.apple.ui-services"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 386723038,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "app.aidoku.Aidoku": {
+      "stamp": [
+        814196707,
+        "2026-11-30T19:53:45Z",
+        "565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
+        15039389
+      ],
+      "inspection": {
+        "bundleIdentifier": "app.aidoku.Aidoku",
+        "version": "0.9.1",
+        "buildVersion": "2",
+        "minOSVersion": "15.0",
+        "sha256": "565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
+        "size": 15039389,
+        "privacyKeys": [
+          "NSFaceIDUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "fetch",
+          "processing",
+          "remote-notification"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 15039389,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "nl.jknaapen.fladder": {
+      "stamp": [
+        772730058,
+        "2026-11-20T17:37:47Z",
+        "16b138f43fd0b690c58e5a855d3e07027975e9e8b8ba50f9632cced99faa8ffa",
+        36768050
+      ],
+      "inspection": {
+        "bundleIdentifier": "nl.jknaapen.fladder",
+        "version": "0.12.1",
+        "buildVersion": "884",
+        "minOSVersion": "15.0",
+        "sha256": "16b138f43fd0b690c58e5a855d3e07027975e9e8b8ba50f9632cced99faa8ffa",
+        "size": 36768050,
+        "privacyKeys": [],
+        "backgroundModes": [
+          "audio",
+          "fetch"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 36768050,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "com.weiranzhang.Hackers": {
+      "stamp": [
+        952138748,
+        "2026-12-27T12:28:55Z",
+        "dc2c35f80b45fd801286d1191d8a3ba303a6c9284ae2503b77de5aabecc74735",
+        12372784
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.weiranzhang.Hackers",
+        "version": "5.7.0",
+        "buildVersion": "183",
+        "minOSVersion": "26.0",
+        "sha256": "dc2c35f80b45fd801286d1191d8a3ba303a6c9284ae2503b77de5aabecc74735",
+        "size": 12372784,
+        "privacyKeys": [
+          "NSPhotoLibraryAddUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [
+          "com.apple.ui-services",
+          "com.apple.widgetkit-extension"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 12372784,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "com.g8row.photosbackup": {
+      "stamp": [
+        800555796,
+        "2026-11-27T13:13:41Z",
+        "10a86463ddf78a1e42dc925ee7b583696cf2bc51989906ed85dd904c99f97568",
+        2973509
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.g8row.photosbackup",
+        "version": "0.4.1",
+        "buildVersion": "18",
+        "minOSVersion": "15.0",
+        "sha256": "10a86463ddf78a1e42dc925ee7b583696cf2bc51989906ed85dd904c99f97568",
+        "size": 2973509,
+        "privacyKeys": [
+          "NSLocationAlwaysAndWhenInUseUsageDescription",
+          "NSLocationWhenInUseUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio",
+          "fetch",
+          "location",
+          "processing"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 2973509,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "MikeMichael225.qBitControl": {
+      "stamp": [
+        487497945,
+        "2026-07-23T18:28:15Z",
+        "4a218f22120e5251fac7383c36169adbbf0503453aac339cc5573df4bb6dc6c3",
+        4777720
+      ],
+      "inspection": {
+        "bundleIdentifier": "MikeMichael225.qBitControl",
+        "version": "1.4.1",
+        "buildVersion": "21",
+        "minOSVersion": "16.0",
+        "sha256": "4a218f22120e5251fac7383c36169adbbf0503453aac339cc5573df4bb6dc6c3",
+        "size": 4777720,
+        "privacyKeys": [],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 4777720,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "com.epiboly.legado": {
+      "stamp": [
+        955623924,
+        "2026-12-28T02:06:05Z",
+        "d2bd381a7824fd3fcbf8a2276906c5a5f0da2ab989d4f46d18a89a1fbbfce7d1",
+        33691930
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.epiboly.legado",
+        "version": "0.1.30",
+        "buildVersion": "45",
+        "minOSVersion": "15.0",
+        "sha256": "d2bd381a7824fd3fcbf8a2276906c5a5f0da2ab989d4f46d18a89a1fbbfce7d1",
+        "size": 33691930,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryAddUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 33691930,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "com.github.cyrilpeng.veneranext": {
+      "stamp": [
+        921435810,
+        "2026-12-22T12:13:37Z",
+        "d4a51c0d8f45a74828362796a48b0c1a144bcadf04a744d15c8232c2c1805125",
+        22276471
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+        "version": "1.21.0",
+        "buildVersion": "260",
+        "minOSVersion": "14.0",
+        "sha256": "d4a51c0d8f45a74828362796a48b0c1a144bcadf04a744d15c8232c2c1805125",
+        "size": 22276471,
+        "privacyKeys": [
+          "NSFaceIDUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 22276471,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "com.suwayomi.tachideskSorayomi": {
+      "stamp": [
+        964540886,
+        "2026-12-29T10:56:47Z",
+        "e1ffb941e1a0c4ab1735cebc6a74a577864e86cadf192b2a9e9d88ac9ffc4565",
+        17655346
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
+        "version": "1.8.1",
+        "buildVersion": "5010",
+        "minOSVersion": "15.0",
+        "sha256": "e1ffb941e1a0c4ab1735cebc6a74a577864e86cadf192b2a9e9d88ac9ffc4565",
+        "size": 17655346,
+        "privacyKeys": [
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryAddUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "fetch"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 17655346,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "tv.bangumi.czy0729": {
+      "stamp": [
+        824191649,
+        "2026-12-02T21:32:56Z",
+        "86cf59dcc8d82f3ce5a4fc9448c01ef35f2116d9847a87445832f08d9d18a336",
+        30154735
+      ],
+      "inspection": {
+        "bundleIdentifier": "tv.bangumi.czy0729",
+        "version": "8.42.4",
+        "buildVersion": "1",
+        "minOSVersion": "16.4",
+        "sha256": "86cf59dcc8d82f3ce5a4fc9448c01ef35f2116d9847a87445832f08d9d18a336",
+        "size": 30154735,
+        "privacyKeys": [
+          "NSCalendarsFullAccessUsageDescription",
+          "NSCalendarsUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSRemindersFullAccessUsageDescription",
+          "NSRemindersUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 30154735,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
     }
   },
-  "errors": []
+  "errors": [
+    {
+      "app": "Prisim Browser",
+      "reason": "invalid IPA version"
+    }
+  ]
 }

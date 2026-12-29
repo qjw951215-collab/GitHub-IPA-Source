@@ -1,7 +1,8 @@
 {
   "name": "越狱相关官方项目资料目录",
   "type": "information-only",
-  "warning": "不是 IPA 软件源；不提供利用包或使用方法；不承诺 iOS 27.3.1 兼容。",
+  "checkedAt": "2026-12-30T01:45:11+08:00",
+  "warning": "仅供了解项目来源及历史设备兼容；不是 IPA 软件源，不能使用全能签直接安装。未确认 iPhone 15 Pro Max（A17 Pro）/ iOS 27.3.1 支持。越狱可能导致系统安全降低、失去数据、支付和账户功能异常。这里只提供官方项目主页，不提供利用包、绕过方法、签名证书或安装指令。",
   "projects": [
     {
       "name": "TrollStore",
@@ -11,7 +12,11 @@
       "compatibility": "官方 README：iOS 14.0 beta 2–16.6.1、16.7 RC、17.0；不应视为支持 17.0.1 或更新。",
       "note": "涉及系统信任机制；仅列官方资料，不提供 IPA/TIPA 或任何越权安装流程。",
       "installable": false,
-      "metadataStatus": "initial-reference"
+      "metadataStatus": "verified",
+      "stars": 23061,
+      "license": "NOASSERTION",
+      "lastCodeUpdate": "2026-04-01T09:43:17Z",
+      "archived": false
     },
     {
       "name": "Dopamine",
@@ -21,7 +26,11 @@
       "compatibility": "官方 README 按具体处理器和 iOS 版本分别列出支持范围，涉及历史 iOS 15–18 及部分老芯片的 iOS 26.0–26.0.1；不代表现代设备兼容。",
       "note": "涉及 OS 安全机制，不进入普通 IPA 应用库。",
       "installable": false,
-      "metadataStatus": "initial-reference"
+      "metadataStatus": "verified",
+      "stars": 7772,
+      "license": "MIT",
+      "lastCodeUpdate": "2026-12-24T22:36:24Z",
+      "archived": false
     },
     {
       "name": "palera1n",
@@ -31,7 +40,11 @@
       "compatibility": "官方：A8–A11 / T2 设备，iOS/iPadOS/tvOS 15.0 等条件；不支持 A17 Pro。",
       "note": "设备条件、安全风险及数据损失提示以官方项目为准，不提供使用流程或下载包。",
       "installable": false,
-      "metadataStatus": "initial-reference"
+      "metadataStatus": "verified",
+      "stars": 6791,
+      "license": "MIT",
+      "lastCodeUpdate": "2026-12-29T03:38:06Z",
+      "archived": false
     },
     {
       "name": "unc0ver",
@@ -41,27 +54,11 @@
       "compatibility": "上游公开仓库说明涉及早期 iOS，并非当前系统兼容声明，不应尝试在新版系统使用。",
       "note": "仅保留历史公开项目资料。",
       "installable": false,
-      "metadataStatus": "initial-reference"
-    },
-    {
-      "name": "Taurine",
-      "category": "越狱相关（仅资料）",
-      "projectURL": "https://github.com/Odyssey-Team/Taurine",
-      "purpose": "历史 iOS 14 越狱项目。",
-      "compatibility": "官方 README：A8–A14，iOS 14.0–14.3。",
-      "note": "旧设备研究项目，不是普通签名应用。",
-      "installable": false,
-      "metadataStatus": "initial-reference"
-    },
-    {
-      "name": "Odyssey",
-      "category": "越狱相关（仅资料）",
-      "projectURL": "https://github.com/Odyssey-Team/Odyssey",
-      "purpose": "历史 iOS 13 越狱项目。",
-      "compatibility": "官方 README：A9–A13，iOS 13.0–13.7。",
-      "note": "旧设备研究项目，不是普通签名应用。",
-      "installable": false,
-      "metadataStatus": "initial-reference"
+      "metadataStatus": "verified",
+      "stars": 6602,
+      "license": "BSD-3-Clause",
+      "lastCodeUpdate": "2021-08-01T20:20:34Z",
+      "archived": false
     },
     {
       "name": "Sileo",
@@ -71,7 +68,11 @@
       "compatibility": "通常依赖其支持的越狱和软件包管理环境；并非普通 IPA 客户端。",
       "note": "不列入签名软件源。",
       "installable": false,
-      "metadataStatus": "initial-reference"
+      "metadataStatus": "verified",
+      "stars": 1507,
+      "license": "BSD-4-Clause",
+      "lastCodeUpdate": "2025-12-08T20:34:01Z",
+      "archived": false
     },
     {
       "name": "Zebra",
@@ -81,7 +82,11 @@
       "compatibility": "官方 README 历史说明涉及 iOS 9–14，具体新版支持需查官方发行说明。",
       "note": "依赖其支持环境，不当作签名安装 IPA。",
       "installable": false,
-      "metadataStatus": "initial-reference"
+      "metadataStatus": "verified",
+      "stars": 1297,
+      "license": "GPL-3.0",
+      "lastCodeUpdate": "2026-11-15T02:20:24Z",
+      "archived": false
     },
     {
       "name": "Procursus",
@@ -91,7 +96,39 @@
       "compatibility": "设备及系统适配依赖相应环境，不能作为一般 iOS App 安装。",
       "note": "软件包基础设施，仅资料。",
       "installable": false,
-      "metadataStatus": "initial-reference"
+      "metadataStatus": "verified",
+      "stars": 1036,
+      "license": "0BSD",
+      "lastCodeUpdate": "2026-12-29T06:41:07Z",
+      "archived": false
+    },
+    {
+      "name": "Odyssey",
+      "category": "越狱相关（仅资料）",
+      "projectURL": "https://github.com/Odyssey-Team/Odyssey",
+      "purpose": "历史 iOS 13 越狱项目。",
+      "compatibility": "官方 README：A9–A13，iOS 13.0–13.7。",
+      "note": "旧设备研究项目，不是普通签名应用。",
+      "installable": false,
+      "metadataStatus": "verified",
+      "stars": 610,
+      "license": "BSD-3-Clause",
+      "lastCodeUpdate": "2023-04-04T04:01:02Z",
+      "archived": false
+    },
+    {
+      "name": "Taurine",
+      "category": "越狱相关（仅资料）",
+      "projectURL": "https://github.com/Odyssey-Team/Taurine",
+      "purpose": "历史 iOS 14 越狱项目。",
+      "compatibility": "官方 README：A8–A14，iOS 14.0–14.3。",
+      "note": "旧设备研究项目，不是普通签名应用。",
+      "installable": false,
+      "metadataStatus": "verified",
+      "stars": 578,
+      "license": "BSD-4-Clause",
+      "lastCodeUpdate": "2023-10-23T18:57:48Z",
+      "archived": false
     }
   ]
 }
