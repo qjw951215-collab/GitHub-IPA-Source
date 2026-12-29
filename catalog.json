@@ -1,0 +1,95 @@
+[
+  {
+    "repo": "utmapp/UTM",
+    "name": "UTM SE",
+    "bundleIdentifier": "com.utmapp.UTM-SE",
+    "developer": "UTM",
+    "pattern": "^UTM-SE\\.ipa$",
+    "iconPath": "Platform/Assets.xcassets/AppIcon.appiconset/Icon.png",
+    "description": "在 iPhone/iPad 上模拟电脑系统，无需 JIT 的 SE 版本。",
+    "minOSVersion": "15.0",
+    "versionPattern": "^v?(\\d+\\.\\d+(?:\\.\\d+)?)",
+    "category": "utilities"
+  },
+  {
+    "repo": "utmapp/UTM",
+    "name": "UTM Remote",
+    "bundleIdentifier": "com.utmapp.UTM-Remote",
+    "developer": "UTM",
+    "pattern": "^UTM-Remote\\.ipa$",
+    "iconPath": "Platform/Assets.xcassets/AppIcon-Remote.appiconset/Icon.png",
+    "description": "远程访问并控制兼容的 UTM 虚拟机。",
+    "versionPattern": "^v?(\\d+\\.\\d+(?:\\.\\d+)?)",
+    "category": "utilities"
+  },
+  {
+    "repo": "hrydgard/ppsspp",
+    "name": "PPSSPP",
+    "bundleIdentifier": "org.ppsspp.ppsspp-free",
+    "developer": "Henrik Rydgård",
+    "pattern": "^PPSSPP-iOS-v[\\d.]+\\.ipa$",
+    "iconPath": "ios/assets.xcassets/AppIcon.appiconset/icon_backfill_1024.png",
+    "description": "开源 PSP 游戏模拟器。仅供运行您有权使用的游戏文件，不包含游戏 ROM。",
+    "licenseOverride": {
+      "spdx": "GPL-2.0",
+      "path": "LICENSE.TXT",
+      "contains": "GNU GENERAL PUBLIC LICENSE"
+    },
+    "category": "games"
+  },
+  {
+    "repo": "rileytestut/Delta",
+    "name": "Delta",
+    "bundleIdentifier": "com.rileytestut.Delta",
+    "developer": "Riley Testut",
+    "pattern": "^Delta_[\\d_]+\\.ipa$",
+    "iconPath": "Resources/Icons.xcassets/AppIcon.appiconset/Icon1024.png",
+    "description": "经典游戏模拟器，支持多个平台。仅运行您有权使用的游戏文件。",
+    "minOSVersion": "14.0",
+    "category": "games"
+  },
+  {
+    "repo": "claration/feather",
+    "name": "Feather",
+    "bundleIdentifier": "thewonderofyou.Feather",
+    "developer": "Samara",
+    "pattern": "^Feather\\.ipa$",
+    "iconPath": "Feather/Resources/Assets.xcassets/AppIcon.appiconset/feather.png",
+    "description": "使用合法 Apple 开发者证书的开源 iOS 应用管理与签名工具。",
+    "category": "utilities"
+  },
+  {
+    "repo": "rrroyal/Harbour",
+    "name": "Harbour",
+    "bundleIdentifier": "xyz.shameful.Harbour",
+    "developer": "rrroyal",
+    "pattern": "^Harbour-v[\\d.]+-\\d+\\.ipa$",
+    "iconPath": "Harbour/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "description": "Docker 与 Portainer 容器管理客户端。",
+    "minOSVersion": "18.0",
+    "category": "developer"
+  },
+  {
+    "repo": "XITRIX/iTorrent",
+    "name": "iTorrent",
+    "bundleIdentifier": "com.xitrix.iTorrent2",
+    "developer": "XITRIX",
+    "pattern": "^iTorrent\\.ipa$",
+    "iconPath": "iTorrent/Core/Assets/Assets.xcassets/AppIcons/AppIcon.appiconset/Frame 18.png",
+    "description": "开源 BitTorrent 客户端，可用于您有权下载或分享的文件。",
+    "minOSVersion": "16.0",
+    "versionPattern": "^v?(\\d+\\.\\d+(?:\\.\\d+)?)",
+    "category": "utilities"
+  },
+  {
+    "repo": "yattee/yattee",
+    "name": "Yattee",
+    "bundleIdentifier": "stream.yattee.app",
+    "developer": "Yattee",
+    "pattern": "^Yattee-[\\d.]+-iOS\\.ipa$",
+    "iconURL": "https://raw.githubusercontent.com/yattee/yattee/main/assets/yattee-icon-512.png",
+    "description": "开源视频播放器，支持本地文件及兼容媒体服务器。",
+    "minOSVersion": "14.0",
+    "category": "entertainment"
+  }
+]

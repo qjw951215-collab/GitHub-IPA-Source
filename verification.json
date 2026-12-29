@@ -1,0 +1,6 @@
+{
+  "verifiedCount": 0,
+  "apps": {},
+  "errors": [],
+  "note": "初始表来自各官方 GitHub Release API，实际 HTTP/IPA 包核验由首次 Actions 完成。"
+}

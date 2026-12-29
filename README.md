@@ -1,2 +1,37 @@
-# GitHub-IPA-Source
-GitHub 热门开源 iOS IPA 软件源 · 全能签 / AltStore / Feather · 官方 Release 直链 · 自动发现与同步更新
+# GitHub 开源 IPA 软件源
+
+**只收录上游开发者公开发布的正版、开源、原始 IPA 文件；不重打包、不提供游戏 ROM、不提供破解/解锁软件及证书。**
+
+## 在全能签中添加
+
+复制以下地址（不要打开或复制 GitHub 网页地址）：
+
+```
+https://raw.githubusercontent.com/qjw951215-collab/GitHub-IPA-Source/main/source.json
+```
+
+打开全能签 → **资源** → **软件源** → **添加第三方软件源** → 粘贴链接 → 切换至 **应用库** 下拉刷新。应用条目包含图标、版本、大小、更新日期及官方 IPA 下载地址。点击下载，完成后进入 **资源 → App**，选择你自己的有效签名证书及匹配描述文件，通过应用内签名安装。软件源不提供或收集任何证书、密码、Apple ID、UDID 和兑换码。
+
+Feather / 支持传统 AltStore JSON 格式的工具也可尝试添加同一地址。我们同时提供 `bundleIdentifier`、`developerName`、`localizedDescription` 和 `versions` 字段。**新版 AltStore Classic 可能要求开发者提供真实权限清单，因此不能保证所有应用都能从 AltStore 安装；优先推荐全能签和 Feather 的下载导入功能。** 源不执行远程安装、不绕过签名和平台限制，不保证新版 iOS 支持所有第三方应用。
+
+## 自动更新与发现
+
+- GitHub Actions 每天北京时间 08:12 自动同步（也可在 Actions 手动运行）；GitHub 可能推迟计划任务。
+- 已收录应用同步 GitHub 官方 Releases 的稳定版，并更新 Star、下载次数、图标及版本数据。按 Star 数量从高到低排序；相同 Star 时看下载量。
+- 主发布路径始终是同一个 `source.json`；签名工具打开或下拉刷新时拉取新数据。签名工具自身缓存和网络决定何时显示，不是服务器主动推送。
+- 每次限定搜索 GitHub 的 iOS 相关主题，检查上游许可证、来源、Stars、稳定版、IPA 直链，自动生成 [新发现候选](discovered.json)。未知/有风险项目不直接进入下载源；人工核对后可加入 `catalog.json`，已审查发布者的官方软件源且同版资产符合条件时才允许自动收录。拒绝砸壳、破解、越狱、绕过安全限制、不明确来源、测试版和非 iOS 设备包。不会调用任何 AI 服务。
+- 仅链接 GitHub 官方 Release assets，校验 HTTPS、实际下载 Range、ZIP 文件头、字节数、官方包内 Info.plist 的 Bundle ID 和目标平台、新文件完整 SHA-256、存在主程序。图标也实际读取文件头验证。校验失败进入报告；临时网络异常只保留此前验证过的记录，拒绝空目录覆盖。
+- 初始图标和版本依据上游源代码/Release API 核对；首次成功运行 Actions 后以 IPA 内部真实元数据为准。如果某个版本未能验证，就不会声称它已通过测试。
+- [核验报告](verification.json) 包含每个成功核验的下载状态、文件长度、Bundle ID、实际构建版本、SHA-256 及失败项。
+- GitHub Runner 用公开仓库的官方免费 Actions 计划和系统提供的 `GITHUB_TOKEN`；无需另外付费，不使用用户 API Key。
+- 若 GitHub 在所在网络不可达，应用库也无法确保下载；本项目不承诺网络速度、不提供代理。
+
+## 兼容格式依据
+
+[全能签官方](https://sign.nuosike.com/signall) 介绍开发者软件源；兼容字段参考 [公开的全能签源码及其 JSON API 示例](https://github.com/XooUooX/iOS_AppStore#1-获取应用列表)，全能签使用 `name / message / identifier / sourceURL / apps` 与条目 `type: 1 / lock: 0 / versionDate / versionDescription / downloadURL / iconURL / size`。对传统 AltStore 格式参考 [官方文档](https://faq.altstore.io/developers/make-a-source)。
+
+## 许可与安全
+
+软件及图标版权归各自上游维护者。索引仅引用公开 Release 下载和原始图标地址，许可与代码在每条的 repository/license 字段。项目不储存或分发二次加工的 IPA 文件。任何下载仍需遵守上游许可和当地法律。所有源网址都不是 Apple 或 GitHub 官方商店，本项目没有获得这些公司背书。请自行核对上游权限说明并只使用你有权使用的应用、证书和内容。
+
+软件源兼容性需要在实际 iPhone 客户端最终确认，本仓库不会冒充已经完成实体设备安装测试。

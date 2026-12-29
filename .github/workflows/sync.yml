@@ -1,0 +1,42 @@
+name: IPA 官方源自动同步
+on:
+  push:
+    branches: [main]
+    paths:
+      - catalog.json
+      - scripts/**
+      - tests/**
+      - .github/workflows/sync.yml
+  schedule:
+    - cron: '12 0 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ipa-source-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 校验 schema 与规则
+        run: python3 -m unittest discover -s tests -v
+      - name: 搜索新项目并验证官方 IPA
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sync.py
+      - name: 再次校验生成目录
+        run: python3 -m unittest discover -s tests -v
+      - name: 发布稳定源
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add source.json discovered.json approved-discovered.json verification.json
+          if git diff --cached --quiet; then
+            echo "No source changes"
+          else
+            git commit -m "chore: 自动检查官方 IPA 与新增候选"
+            git push
+          fi
