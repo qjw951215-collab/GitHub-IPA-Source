@@ -520,5 +520,155 @@
     "description": "RPG Maker / PSDK 游戏解释器与启动器，仅用于有权使用的游戏文件。",
     "category": "games",
     "reviewedOrigin": true
+  },
+  {
+    "repo": "brandonp2412/BlockDrop",
+    "name": "BlockDrop",
+    "developer": "brandonp2412",
+    "pattern": "^block_drop_ios_[\\d.]+_unsigned\\.ipa$",
+    "iconPath": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+    "description": "开源落块益智小游戏，支持主题、分数统计和方块预览。",
+    "category": "games",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "fzn0x/getman",
+    "name": "Getman",
+    "developer": "fzn0x",
+    "pattern": "^Getman-ios\\.ipa$",
+    "iconPath": "crates/getman-mobile/icons/icon.png",
+    "description": "开源 API 客户端，支持开发者测试自己授权的 HTTP 等接口。",
+    "category": "developer",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "kimikr/peek",
+    "name": "Peek",
+    "developer": "kimikr",
+    "pattern": "^Peek-[\\d.]+\\.ipa$",
+    "iconPath": "host/AppIcon.png",
+    "description": "用于在实际 iPhone 上查看 SwiftUI 开发预览的工具。",
+    "category": "developer",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "silentprovider423/HomeRoll",
+    "name": "HomeRoll",
+    "developer": "silentprovider423",
+    "pattern": "^HomeRoll\\.ipa$",
+    "iconPath": "Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "description": "个人 Immich 自托管相册客户端。",
+    "category": "productivity",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "Arrnav/photos-app",
+    "name": "Photos for Immich",
+    "developer": "Arrnav",
+    "pattern": "^Photos\\.ipa$",
+    "iconPath": "App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "description": "基于 Immich 的个人相册浏览应用，使用自己的服务器。",
+    "category": "productivity",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "Ender-Wang/Remmich",
+    "name": "Remmich",
+    "developer": "Ender-Wang",
+    "pattern": "^Remmich-v[\\d.]+-unsigned\\.ipa$",
+    "iconPath": ".github/assets/sidestore-icon.png",
+    "description": "只读 Immich 相册客户端，支持 iPhone 与 iPad。",
+    "category": "productivity",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "TareqAmeer/Chroma-App",
+    "name": "Chromasmith",
+    "developer": "TareqAmeer",
+    "pattern": "^Chromasmith\\.ipa$",
+    "iconPath": "ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+    "description": "离线开源图片编辑器，支持胶片模拟、颗粒与 RAW 编辑。",
+    "category": "productivity",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "obbyworld/obby",
+    "name": "Obby",
+    "developer": "obbyworld",
+    "pattern": "^Obby-[\\d.]+-unsigned\\.ipa$",
+    "iconPath": "src-tauri/icons/icon.png",
+    "description": "现代跨平台 IRC 聊天客户端，连接您有权使用的 IRC 服务。",
+    "category": "social",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "daveragos/gramx",
+    "name": "GramX",
+    "developer": "daveragos",
+    "pattern": "^gramx-[\\d.]+\\.ipa$",
+    "iconPath": "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "description": "开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。",
+    "category": "news",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "jotalac/git-writer",
+    "name": "GitWriter",
+    "developer": "jotalac",
+    "pattern": "^GitWriter-[\\d.]+-ios\\.ipa$",
+    "iconPath": "iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/git-writer-apple-icon-iOS-Default-1024x1024@1x.png",
+    "description": "Git 支持的本地 Markdown 笔记工具。",
+    "category": "productivity",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "ha-dashboard/ios-app",
+    "name": "HA Dashboard",
+    "developer": "ha-dashboard",
+    "pattern": "^HADashboard-[\\d.]+-universal-armv7-arm64\\.ipa$",
+    "iconPath": "HADashboard/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+    "description": "面向较旧 iPad 的 Home Assistant 控制面板；仅用于自己的智能家居，不保证新版系统兼容。",
+    "category": "lifestyle",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "gccammelli/pandy",
+    "name": "Pandy",
+    "developer": "gccammelli",
+    "pattern": "^pandy\\.ipa$",
+    "iconPath": "iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+    "description": "个人 Bambu 3D 打印机局域网管理客户端。",
+    "category": "utilities",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "3ll3d00d/ezbeq",
+    "name": "ezBEQ",
+    "developer": "3ll3d00d",
+    "pattern": "^ezbeq-mobile-ios-unsigned\\.ipa$",
+    "iconPath": "mobile/assets/icon.png",
+    "description": "自己的 ezBEQ 音频处理设备与服务器控制客户端。",
+    "category": "utilities",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "yigit4451/YDrive-Emulator",
+    "name": "YDrive",
+    "developer": "yigit4451",
+    "pattern": "^YDrive-[\\d.]+\\.ipa$",
+    "iconPath": "YDrive.iOS.Native/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
+    "description": "SEGA 掌机和主机模拟器，仅运行您有权使用的游戏文件。",
+    "category": "games",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "PepoTechYT/PepoMote",
+    "name": "PepoMote",
+    "developer": "PepoTechYT",
+    "pattern": "^PepoMote\\.ipa$",
+    "iconPath": "ios/PepoMote/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+    "description": "把自己的 iPhone 用作电脑游戏的运动传感控制器。",
+    "category": "games",
+    "reviewedOrigin": true
   }
 ]
