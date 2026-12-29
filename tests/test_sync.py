@@ -28,6 +28,15 @@ class SourceTests(unittest.TestCase):
     def test_untrusted_candidate_stays_quarantined(self):
         m={"full_name":"unknown/app","owner":{"login":"unknown"},"topics":["ios-app"]}
         self.assertIsNone(sync.publisher_entry(m,{},[]))
+    def test_official_publisher_discovery_can_promote(self):
+        import io, json
+        a=asset("Example.ipa","https://github.com/rrroyal/example/releases/download/v1.0/Example.ipa")
+        m={"full_name":"rrroyal/example","owner":{"login":"rrroyal"},"topics":["ios-app"],"default_branch":"main"}
+        feed={"apps":[{"name":"Example","bundleIdentifier":"org.example.app","developerName":"rrroyal","iconURL":"https://raw.githubusercontent.com/rrroyal/example/main/icon.png","localizedDescription":"Example notes","versions":[{"downloadURL":a["browser_download_url"]}]}]}
+        with patch.object(sync,"open_public",return_value=io.BytesIO(json.dumps(feed).encode())):
+            e=sync.publisher_entry(m,{},[a])
+        self.assertEqual(e["bundleIdentifier"],"org.example.app")
+        self.assertEqual(e["publisherSource"],"altstore-source.json")
     def test_seed_feed(self):
         data=sync.read_json(sync.ROOT/"source.json")
         sync.validate(data)

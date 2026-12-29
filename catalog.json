@@ -25,7 +25,7 @@
   {
     "repo": "hrydgard/ppsspp",
     "name": "PPSSPP",
-    "bundleIdentifier": "org.ppsspp.ppsspp-free",
+    "bundleIdentifier": "org.ppsspp.ppsspp",
     "developer": "Henrik Rydgård",
     "pattern": "^PPSSPP-iOS-v[\\d.]+\\.ipa$",
     "iconPath": "ios/assets.xcassets/AppIcon.appiconset/icon_backfill_1024.png",
@@ -91,5 +91,25 @@
     "description": "开源视频播放器，支持本地文件及兼容媒体服务器。",
     "minOSVersion": "14.0",
     "category": "entertainment"
+  },
+  {
+    "repo": "Sjj1024/PakePlus-iOS",
+    "name": "PakePlus",
+    "bundleIdentifier": "com.xiaoshen.pakeplus.ios",
+    "developer": "Sjj1024",
+    "pattern": "^PakePlus-[\\d.]+\\.ipa$",
+    "iconPath": "PakePlus/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.0x1024.0@1x.png",
+    "description": "开源网页应用封装工具的 iOS 客户端。",
+    "category": "developer"
+  },
+  {
+    "repo": "altstoreio/AltStore",
+    "name": "AltStore Classic",
+    "bundleIdentifier": "com.rileytestut.AltStore",
+    "developer": "AltStore",
+    "pattern": "^AltStore_Classic_Notarized_[\\d_]+\\.ipa$",
+    "iconPath": "AltStore/Resources/Icons.xcassets/AppIcon.appiconset/AltStore-2.0.png",
+    "description": "开源 iOS 应用管理工具；须使用自己的合法开发者账户和证书，按上游要求安装。",
+    "category": "utilities"
   }
 ]

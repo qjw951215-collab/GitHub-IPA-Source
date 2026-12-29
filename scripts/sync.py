@@ -27,7 +27,7 @@ SAFE_TOPICS = {"ios-app","ios-apps","swiftui","utility","utilities","productivit
 TRUSTED_OWNERS = {"rileytestut","utmapp","claration","rrroyal","xitrix","hrydgard"}
 PROFILES = ("altstore-source.json","app-repo.json","source.json","altsource.json","appstore.json")
 MAX_SIZE = 400_000_000
-MAX_CANDIDATES = 30
+MAX_CANDIDATES = 75
 
 def read_json(path, default=None):
     try:
@@ -181,7 +181,7 @@ def entry_from_release(e,m,r,previous):
         inspection=inspect_ipa(a["browser_download_url"],a["size"],upstream_sha,e["bundleIdentifier"])
     version=inspection["version"]
     row={"name":e["name"],"bundleIdentifier":e["bundleIdentifier"],"developerName":e["developer"],
-         "type":1,"lock":0,"version":version,"versionDate":r["published_at"],
+         "type":1,"lock":0,"isLanZouCloud":"0","tintColor":"2563EB","version":version,"versionDate":r["published_at"],
          "versionDescription":e["description"],"localizedDescription":e["description"],
          "subtitle":e["description"],"iconURL":raw_icon,"downloadURL":a["browser_download_url"],
          "size":a["size"],"category":e.get("category","utilities"),
@@ -231,19 +231,21 @@ def publisher_entry(m,r,assets):
                 return {"repo":repo,"name":app["name"],"bundleIdentifier":bid,
                         "developer":app.get("developerName") or m["owner"]["login"],"pattern":re.escape(asset["name"]),
                         "iconURL":icon,"description":desc[:350] or "上游开发者发布的开源 iOS 应用（官方安装包）。",
-                        "category":"utilities",
+                        "category":"utilities","publisherSource":path,
                         **({"appPermissions":app["appPermissions"]} if isinstance(app.get("appPermissions"),dict) else {})}
     return None
 
 def discover(existing_repos):
     seen={}
-    for query in ("topic:ios-app stars:>=250","topic:iphone stars:>=250","topic:ios stars:>=500 language:Swift"):
+    for query in ("topic:ios-app stars:>=250","topic:iphone stars:>=250","topic:ios stars:>=500 language:Swift","topic:ipad stars:>=250","topic:altstore stars:>=250","topic:sidestore stars:>=250"):
         q=u.urlencode({"q":query+" fork:false archived:false","sort":"stars","order":"desc","per_page":30})
         data=api("/search/repositories?"+q)
         for m in data.get("items",[]):
             if m["full_name"].lower() not in existing_repos and safe_discovery(m):
                 seen[m["full_name"]]=m
     candidate=[]; automatic=[]
+    # Inspect each bounded query together; popularity orders but does not
+    # eliminate less famous verified official-release results in this window.
     for m in sorted(seen.values(),key=lambda a:(-a["stargazers_count"],a["full_name"].lower()))[:MAX_CANDIDATES]:
         repo=m["full_name"]
         try:
@@ -270,7 +272,7 @@ def source(apps):
     return {"name":"GitHub 开源 IPA 软件源","identifier":"org.github.opensource.ipa.source",
             "message":"免费软件源 · 官方 Release 直链 · 使用合法证书签名 · 添加后下拉刷新",
             "sourceURL":URL,"website":WEB,
-            "iconURL":"https://avatars.githubusercontent.com/u/359839135?v=4",
+            "iconURL":"https://avatars.githubusercontent.com/u/359839135?v=4","sourceicon":"https://avatars.githubusercontent.com/u/359839135?v=4",
             "localizedDescription":"开源 iOS IPA，按 GitHub Star 排序，引用上游官方发布。",
             "apps":apps,"news":[]}
 
@@ -311,6 +313,12 @@ def main():
             if m.get("fork") or (e in list(auto_by_id.values()) and not safe_discovery(m)):
                 raise ValueError("not an eligible upstream project")
             r=latest(e["repo"])
+            if e.get("publisherSource"):
+                fresh=publisher_entry(m,r,[a for a in r.get("assets",[]) if official(a,e["repo"],r["tag_name"])])
+                if not fresh or fresh["bundleIdentifier"]!=bid:
+                    raise ValueError("publisher no longer provides matching app metadata")
+                e=fresh
+                auto_by_id[bid]=fresh
             row,check=entry_from_release(e,m,r,previous)
             accepted.append(row)
             checks[bid]=check
@@ -327,11 +335,15 @@ def main():
         raise RuntimeError("no checked IPA; previous catalog remains untouched")
     accepted.sort(key=lambda a:(-a["stars"],-a["downloads"],a["name"].casefold()))
     s=source(accepted)
+    checked=dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).replace(microsecond=0)
+    s["updatedAt"]=checked.isoformat()
+    s["Time"]=checked.strftime("%Y-%m-%d %H:%M:%S")
+    s["message"]+=" · 核验于 "+checked.strftime("%Y-%m-%d %H:%M")+" 北京时间"
     validate(s)
     write_json(ROOT/"source.json",s)
     write_json(ROOT/"approved-discovered.json",[x for x in auto_by_id.values() if x["bundleIdentifier"] in checks or x in prior_auto])
     write_json(ROOT/"discovered.json",{"candidates":candidates})
-    write_json(ROOT/"verification.json",{"verifiedCount":len(checks),"apps":checks,"errors":errors})
+    write_json(ROOT/"verification.json",{"checkedAt":checked.isoformat(),"verifiedCount":len(checks),"apps":checks,"errors":errors})
     print("RESULT",len(accepted),"published;",len(candidates),"discovered;",len(errors),"errors",flush=True)
 
 if __name__=="__main__":
