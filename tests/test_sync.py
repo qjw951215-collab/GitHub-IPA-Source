@@ -28,15 +28,39 @@ class SourceTests(unittest.TestCase):
     def test_untrusted_candidate_stays_quarantined(self):
         m={"full_name":"unknown/app","owner":{"login":"unknown"},"topics":["ios-app"]}
         self.assertIsNone(sync.publisher_entry(m,{},[]))
-    def test_official_publisher_discovery_can_promote(self):
+    def test_unknown_publisher_can_safely_promote(self):
         import io, json
-        a=asset("Example.ipa","https://github.com/rrroyal/example/releases/download/v1.0/Example.ipa")
-        m={"full_name":"rrroyal/example","owner":{"login":"rrroyal"},"topics":["ios-app"],"default_branch":"main"}
-        feed={"apps":[{"name":"Example","bundleIdentifier":"org.example.app","developerName":"rrroyal","iconURL":"https://raw.githubusercontent.com/rrroyal/example/main/icon.png","localizedDescription":"Example notes","versions":[{"downloadURL":a["browser_download_url"]}]}]}
+        a=asset("Example.ipa","https://github.com/unknown/example/releases/download/v1.0/Example.ipa")
+        a["digest"]="sha256:"+"a"*64
+        m={"full_name":"unknown/example","owner":{"login":"unknown"},"topics":["ios-app"],"default_branch":"main","description":"An iOS notes app","license":{"spdx_id":"MIT"},"stargazers_count":5000,"created_at":"2020-01-01T00:00:00Z"}
+        rel={"tag_name":"v1.0","published_at":"2026-12-01T00:00:00Z"}
+        feed={"apps":[{"name":"Example","bundleIdentifier":"org.example.app","developerName":"unknown","iconURL":"https://raw.githubusercontent.com/unknown/example/main/icon.png","localizedDescription":"Example notes","versions":[{"downloadURL":a["browser_download_url"],"size":100,"version":"1.0","sha256":"a"*64}]}]}
         with patch.object(sync,"open_public",return_value=io.BytesIO(json.dumps(feed).encode())):
-            e=sync.publisher_entry(m,{},[a])
+            e=sync.publisher_entry(m,rel,[a])
         self.assertEqual(e["bundleIdentifier"],"org.example.app")
         self.assertEqual(e["publisherSource"],"altstore-source.json")
+        self.assertEqual(e["publisherSHA256"],"a"*64)
+    def test_unsafe_and_low_trust_auto_review(self):
+        m={"full_name":"unknown/example","topics":["ios-app"],"description":"An iOS notes app","license":{"spdx_id":"MIT"},"stargazers_count":5000,"created_at":"2020-01-01T00:00:00Z"}
+        self.assertIsNone(sync.auto_metadata_reason(m))
+        for change in [{"description":"YouTube streaming downloader"},{"description":"notes app that uses jailbreak tools"},{"description":"a powerful app"},{"stargazers_count":500},{"fork":True},{"created_at":"2026-12-25T00:00:00Z"},{"topics":["windows"]}]:
+            self.assertIsNotNone(sync.auto_metadata_reason({**m,**change}))
+    def test_manifest_hash_cannot_disagree(self):
+        x={"digest":"sha256:"+"a"*64}
+        self.assertEqual(sync.manifest_hash({"sha256":"a"*64},x),"a"*64)
+        self.assertIsNone(sync.manifest_hash({"sha256":"b"*64},x))
+        self.assertIsNone(sync.manifest_hash({},{}))
+    def test_auto_binary_privacy_checks(self):
+        fixture={"privacyKeys":["NSCalendarsUsageDescription"],"backgroundModes":[],"extensionPoints":[],"containsConfigurationProfiles":False}
+        self.assertTrue(sync.low_risk_binary(fixture))
+        for change in [{"privacyKeys":["NSContactsUsageDescription"]},{"backgroundModes":["location"]},{"extensionPoints":["com.apple.keyboard-service"]},{"containsConfigurationProfiles":True}]:
+            self.assertFalse(sync.low_risk_binary({**fixture,**change}))
+        self.assertFalse(sync.low_risk_binary({}))
+    def test_native_client_categories(self):
+        self.assertEqual(sync.category_info("games")[0],2)
+        self.assertEqual(sync.category_info("entertainment")[0],3)
+        self.assertEqual(sync.category_info("utilities")[0],4)
+        self.assertEqual(sync.category_info("books")[0],1)
     def test_seed_feed(self):
         data=sync.read_json(sync.ROOT/"source.json")
         sync.validate(data)

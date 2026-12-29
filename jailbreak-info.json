@@ -1,0 +1,97 @@
+{
+  "name": "越狱相关官方项目资料目录",
+  "type": "information-only",
+  "warning": "不是 IPA 软件源；不提供利用包或使用方法；不承诺 iOS 27.3.1 兼容。",
+  "projects": [
+    {
+      "name": "TrollStore",
+      "category": "越狱相关（仅资料）",
+      "projectURL": "https://github.com/opa334/TrollStore",
+      "purpose": "历史 iOS 应用安装及系统权限研究项目，并非普通签名工具。",
+      "compatibility": "官方 README：iOS 14.0 beta 2–16.6.1、16.7 RC、17.0；不应视为支持 17.0.1 或更新。",
+      "note": "涉及系统信任机制；仅列官方资料，不提供 IPA/TIPA 或任何越权安装流程。",
+      "installable": false,
+      "metadataStatus": "initial-reference"
+    },
+    {
+      "name": "Dopamine",
+      "category": "越狱相关（仅资料）",
+      "projectURL": "https://github.com/opa334/Dopamine",
+      "purpose": "rootless 越狱研究项目。",
+      "compatibility": "官方 README 按具体处理器和 iOS 版本分别列出支持范围，涉及历史 iOS 15–18 及部分老芯片的 iOS 26.0–26.0.1；不代表现代设备兼容。",
+      "note": "涉及 OS 安全机制，不进入普通 IPA 应用库。",
+      "installable": false,
+      "metadataStatus": "initial-reference"
+    },
+    {
+      "name": "palera1n",
+      "category": "越狱相关（仅资料）",
+      "projectURL": "https://github.com/palera1n/palera1n",
+      "purpose": "历史 Apple 设备的越狱研究工具。",
+      "compatibility": "官方：A8–A11 / T2 设备，iOS/iPadOS/tvOS 15.0 等条件；不支持 A17 Pro。",
+      "note": "设备条件、安全风险及数据损失提示以官方项目为准，不提供使用流程或下载包。",
+      "installable": false,
+      "metadataStatus": "initial-reference"
+    },
+    {
+      "name": "unc0ver",
+      "category": "越狱相关（仅资料）",
+      "projectURL": "https://github.com/pwn20wndstuff/Undecimus",
+      "purpose": "历史 iOS 越狱研究项目。",
+      "compatibility": "上游公开仓库说明涉及早期 iOS，并非当前系统兼容声明，不应尝试在新版系统使用。",
+      "note": "仅保留历史公开项目资料。",
+      "installable": false,
+      "metadataStatus": "initial-reference"
+    },
+    {
+      "name": "Taurine",
+      "category": "越狱相关（仅资料）",
+      "projectURL": "https://github.com/Odyssey-Team/Taurine",
+      "purpose": "历史 iOS 14 越狱项目。",
+      "compatibility": "官方 README：A8–A14，iOS 14.0–14.3。",
+      "note": "旧设备研究项目，不是普通签名应用。",
+      "installable": false,
+      "metadataStatus": "initial-reference"
+    },
+    {
+      "name": "Odyssey",
+      "category": "越狱相关（仅资料）",
+      "projectURL": "https://github.com/Odyssey-Team/Odyssey",
+      "purpose": "历史 iOS 13 越狱项目。",
+      "compatibility": "官方 README：A9–A13，iOS 13.0–13.7。",
+      "note": "旧设备研究项目，不是普通签名应用。",
+      "installable": false,
+      "metadataStatus": "initial-reference"
+    },
+    {
+      "name": "Sileo",
+      "category": "越狱相关（仅资料）",
+      "projectURL": "https://github.com/Sileo/Sileo",
+      "purpose": "iOS 软件包管理器。",
+      "compatibility": "通常依赖其支持的越狱和软件包管理环境；并非普通 IPA 客户端。",
+      "note": "不列入签名软件源。",
+      "installable": false,
+      "metadataStatus": "initial-reference"
+    },
+    {
+      "name": "Zebra",
+      "category": "越狱相关（仅资料）",
+      "projectURL": "https://github.com/zbrateam/Zebra",
+      "purpose": "iOS 软件包管理器。",
+      "compatibility": "官方 README 历史说明涉及 iOS 9–14，具体新版支持需查官方发行说明。",
+      "note": "依赖其支持环境，不当作签名安装 IPA。",
+      "installable": false,
+      "metadataStatus": "initial-reference"
+    },
+    {
+      "name": "Procursus",
+      "category": "越狱相关（仅资料）",
+      "projectURL": "https://github.com/ProcursusTeam/Procursus",
+      "purpose": "开源 *OS 软件包基础环境。",
+      "compatibility": "设备及系统适配依赖相应环境，不能作为一般 iOS App 安装。",
+      "note": "软件包基础设施，仅资料。",
+      "installable": false,
+      "metadataStatus": "initial-reference"
+    }
+  ]
+}

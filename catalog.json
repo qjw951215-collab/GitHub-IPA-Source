@@ -111,5 +111,115 @@
     "iconPath": "AltStore/Resources/Icons.xcassets/AppIcon.appiconset/AltStore-2.0.png",
     "description": "开源 iOS 应用管理工具；须使用自己的合法开发者账户和证书，按上游要求安装。",
     "category": "utilities"
+  },
+  {
+    "repo": "lollipopkit/ServerBox",
+    "name": "ServerBox",
+    "bundleIdentifier": "com.lollipopkit.toolbox",
+    "developer": "lollipopkit",
+    "pattern": "^ServerBox_v[\\d.]+_NoSign\\.ipa$",
+    "iconPath": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
+    "description": "跨平台服务器监控和管理，支持您有权操作的 SSH、SFTP、容器与自托管服务。",
+    "category": "developer"
+  },
+  {
+    "repo": "thebaselab/codeapp",
+    "name": "Code App",
+    "bundleIdentifier": "thebaselab.VS-Code",
+    "developer": "thebaselab",
+    "pattern": "^Code\\.ipa$",
+    "iconURL": "https://raw.githubusercontent.com/thebaselab/codeapp/1.10.0/CodeApp/Assets.xcassets/AppIcon.appiconset/ItunesArtwork%402x.png",
+    "description": "桌面式 iPad 代码编辑器，支持 Git、本地编程运行环境和终端。",
+    "category": "developer"
+  },
+  {
+    "repo": "Aidoku/Aidoku",
+    "name": "Aidoku",
+    "bundleIdentifier": "app.aidoku.Aidoku",
+    "developer": "Aidoku",
+    "pattern": "^Aidoku\\.ipa$",
+    "iconPath": "Aidoku/App/Resources/Assets.xcassets/AppIcon.appiconset/Icon.png",
+    "description": "漫画阅读器，支持本地 CBZ 与合法自托管阅读服务。软件本身不提供漫画资源。",
+    "category": "books"
+  },
+  {
+    "repo": "DonutWare/Fladder",
+    "name": "Fladder",
+    "bundleIdentifier": "nl.jknaapen.fladder",
+    "developer": "DonutWare",
+    "pattern": "^Fladder-iOS-[\\d.]+\\.ipa$",
+    "iconPath": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+    "description": "Jellyfin 媒体服务器客户端，用于自己的合法影音库。",
+    "category": "entertainment"
+  },
+  {
+    "repo": "weiran/Hackers",
+    "name": "Hackers",
+    "bundleIdentifier": "com.weiranzhang.Hackers",
+    "developer": "Weiran Zhang",
+    "pattern": "^Hackers\\.ipa$",
+    "iconPath": "Assets/Images.xcassets/LaunchIcon.imageset/launchimage.png",
+    "description": "SwiftUI 原生 Hacker News 新闻阅读器，支持讨论、收藏与搜索。",
+    "category": "news"
+  },
+  {
+    "repo": "g8row/PhotosBackup",
+    "name": "Photos Backup",
+    "bundleIdentifier": "com.g8row.photosbackup",
+    "developer": "g8row",
+    "pattern": "^PhotosBackup\\.ipa$",
+    "iconPath": "App/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "description": "照片和视频备份工具，需授权使用自己的账户和相册。",
+    "category": "productivity"
+  },
+  {
+    "repo": "Michael-128/qBitControl",
+    "name": "qBitControl",
+    "bundleIdentifier": "MikeMichael225.qBitControl",
+    "developer": "Michael-128",
+    "pattern": "^qBitControl\\.ipa$",
+    "iconPath": "qBitControl/Assets.xcassets/AppIcon.appiconset/logo1.png",
+    "description": "用于管理自己 qBittorrent 服务的客户端，请仅下载和分享有权使用的内容。",
+    "category": "utilities"
+  },
+  {
+    "repo": "Aminark/legado-ios",
+    "name": "小浣熊阅读",
+    "bundleIdentifier": "com.epiboly.legado",
+    "developer": "Aminark",
+    "pattern": "^legado-ios-v[\\d.]+-build\\d+-unsigned\\.ipa$",
+    "iconPath": "App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "description": "中文电子书阅读器，支持本地 TXT / EPUB、朗读和 RSS；不内置网络书库。",
+    "category": "books"
+  },
+  {
+    "repo": "CyrilPeng/Venera-Next",
+    "name": "VeneraNext",
+    "bundleIdentifier": "com.github.cyrilpeng.veneranext",
+    "developer": "CyrilPeng",
+    "pattern": "^VeneraNext-ios-[\\d.]+\\+\\d+\\.ipa$",
+    "iconPath": "assets/app_icon.png",
+    "description": "本地漫画阅读与个人 WebDAV 漫画库客户端。请仅访问有权使用的内容。",
+    "category": "books"
+  },
+  {
+    "repo": "Suwayomi/Suwayomi-Tsumiru",
+    "name": "Tsumiru",
+    "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
+    "developer": "Suwayomi",
+    "pattern": "^tsumiru-v[\\d.]+-ios\\.ipa$",
+    "iconPath": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+    "description": "连接自己的 Suwayomi 服务，管理并阅读合法的个人漫画书库。",
+    "category": "books"
+  },
+  {
+    "repo": "Alzaden/PrisimBrowser",
+    "name": "Prisim Browser",
+    "bundleIdentifier": "com.alzaden.prisim",
+    "developer": "Alzaden",
+    "pattern": "^Prisim-v[\\d.]+\\.ipa$",
+    "iconPath": "Prisim/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "description": "开源原生 iOS 浏览器，支持阅读、网页存档及可选隐私保护功能。",
+    "category": "utilities"
   }
 ]

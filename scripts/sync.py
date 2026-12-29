@@ -24,8 +24,19 @@ SPDX = {"MIT","Apache-2.0","BSD-2-Clause","BSD-3-Clause","GPL-2.0","GPL-3.0","LG
 UNSAFE = re.compile(r"crack|pirat|decrypted|appdecrypt|jailbreak|exploit|trollstore|troll.?apps|bypass|unlock|modded|inject|tweak|patched|drm|cheat|hack|砸壳|破解|去广告|越狱",re.I)
 PLATFORM = re.compile(r"tvOS|visionOS|watchOS|macOS|simulator|jailbreak|trollstore|debug|nightly|alpha|beta|pre.?release|\.tipa|\.deb",re.I)
 SAFE_TOPICS = {"ios-app","ios-apps","swiftui","utility","utilities","productivity","file-manager","note-taking","rss","education","accessibility","developer-tools","open-source","opensource","game-emulator","emulator"}
-TRUSTED_OWNERS = {"rileytestut","utmapp","claration","rrroyal","xitrix","hrydgard"}
-PROFILES = ("altstore-source.json","app-repo.json","source.json","altsource.json","appstore.json")
+PROFILES = ("altstore-source.json","alt_store.json","altstore.json","app-repo.json","source.json","altsource.json","appstore.json","apps.json")
+# Unknown publishers can qualify without a manual allowlist, but only mature
+# original projects with a clearly low-risk utility purpose and a self-published
+# source manifest matching the exact upstream release asset.
+AUTO_MIN_STARS = 1000
+AUTO_MIN_AGE = 365
+AUTO_MAX_PER_RUN = 5
+IOS_TOPICS = {"ios","ios-app","ios-apps","iphone","iphone-app","ipad","ipados","swiftui"}
+AUTO_PURPOSE = re.compile(r"note.taking|notes app|todo|task.manager|calendar app|expense.tracker|password.generator|rss.reader|feed.reader|code.editor|text.editor|document.reader|ebook.reader|pdf.reader|photo.editor|drawing app|weather app|language.learning|accessibility|file.organiz|unit.converter|watchlist|anime.tracker|media.tracker|追番记录|观看记录|记账|待办事项|笔记工具|日历工具|代码编辑器|文本编辑器|文件整理|电子书阅读|天气预报",re.I)
+AUTO_RISK = re.compile(r"(?:app.?store.{0,24}(?:download|extract|decrypt)|ipa.?download|third.?party.{0,20}(?:store|installer)|streaming|youtube|spotify|music.player|comic|adult|porn|certificate|sideload|root access|remote.control|computer.use|screen.capture|screen.record|automation|surveillance|proxy|vpn|torrent|keyboard|jailbreak|malware|reverse.engineer|device.manage|inject|tv installer|installer|piracy|破解|砸壳|去广告|越狱|监控|证书|签名工具|远程控制|自动操控|影视|漫画)",re.I)
+AUTO_BLOCKED_PRIVACY = ("NSContacts","NSLocationAlways","NSHealth","NSMotion","NSBluetooth","NSSpeechRecognition","NSNearbyInteraction","NSHomeKit","NSFaceID")
+AUTO_BLOCKED_EXTENSIONS = ("keyboard","networkextension","vpn","packet-tunnel","app-proxy","content-filter","device-activity","app-shield")
+AUTO_BLOCKED_BACKGROUND = {"location","bluetooth-central","bluetooth-peripheral","external-accessory","voip"}
 MAX_SIZE = 400_000_000
 MAX_CANDIDATES = 75
 
@@ -158,7 +169,17 @@ def inspect_ipa(url, size, sha, expected_id):
             executable=info.get("CFBundleExecutable","")
             if not executable or "/" in executable or entries[0].filename.rsplit("/",1)[0]+"/"+executable not in z.namelist():
                 raise ValueError("missing executable")
-            return {"bundleIdentifier":bid,"version":version,"buildVersion":str(build) if build else None,"minOSVersion":info.get("MinimumOSVersion"),"sha256":digest.hexdigest(),"size":n}
+            privacy=sorted(k for k in info if k.startswith("NS") and k.endswith("UsageDescription"))
+            modes=sorted(x for x in info.get("UIBackgroundModes",[]) if isinstance(x,str))
+            extensions=[]
+            for item in z.infolist():
+                if item.file_size<=512000 and re.fullmatch(r"Payload/[^/]+\.app/PlugIns/[^/]+\.appex/Info\.plist",item.filename):
+                    plugin=plistlib.loads(z.read(item))
+                    point=plugin.get("NSExtension",{}).get("NSExtensionPointIdentifier")
+                    if isinstance(point,str):
+                        extensions.append(point)
+            profiles=any(x.lower().endswith(".mobileconfig") for x in z.namelist())
+            return {"bundleIdentifier":bid,"version":version,"buildVersion":str(build) if build else None,"minOSVersion":info.get("MinimumOSVersion"),"sha256":digest.hexdigest(),"size":n,"privacyKeys":privacy,"backgroundModes":modes,"extensionPoints":sorted(extensions),"containsConfigurationProfiles":profiles}
 
 def entry_from_release(e,m,r,previous):
     tag=r["tag_name"]
@@ -173,18 +194,30 @@ def entry_from_release(e,m,r,previous):
     wire=probe_asset(a["browser_download_url"],a["size"])
     icon_status=probe_icon(raw_icon)
     upstream_sha=(a.get("digest") or "").removeprefix("sha256:") or None
+    declared=e.get("publisherSHA256")
+    if declared and upstream_sha and declared!=upstream_sha:
+        raise ValueError("publisher manifest hash differs from GitHub Release digest")
+    expected_sha=upstream_sha or declared
     old=previous.get(e["bundleIdentifier"],{})
-    stamp=[a["id"],a.get("updated_at"),upstream_sha,a["size"]]
-    if old.get("stamp")==stamp and old.get("inspection",{}).get("bundleIdentifier")==e["bundleIdentifier"]:
+    stamp=[a["id"],a.get("updated_at"),expected_sha,a["size"]]
+    if old.get("stamp")==stamp and old.get("inspection",{}).get("bundleIdentifier")==e["bundleIdentifier"] and (not e.get("publisherSource") or "privacyKeys" in old.get("inspection",{})):
         inspection=old["inspection"]
     else:
-        inspection=inspect_ipa(a["browser_download_url"],a["size"],upstream_sha,e["bundleIdentifier"])
+        inspection=inspect_ipa(a["browser_download_url"],a["size"],expected_sha,e["bundleIdentifier"])
+    if e.get("publisherSource"):
+        if not low_risk_binary(inspection):
+            raise ValueError("automatic review: privacy-sensitive capabilities require review")
+        if declared and inspection["sha256"]!=declared:
+            raise ValueError("actual IPA hash differs from publisher manifest")
+        if e.get("publisherVersion") and inspection["version"]!=e["publisherVersion"]:
+            raise ValueError("publisher manifest version differs from IPA Info.plist")
     version=inspection["version"]
+    native_type,category_label=category_info(e.get("category","utilities"))
     row={"name":e["name"],"bundleIdentifier":e["bundleIdentifier"],"developerName":e["developer"],
-         "type":1,"lock":0,"isLanZouCloud":"0","tintColor":"2563EB","version":version,"versionDate":r["published_at"],
-         "versionDescription":e["description"],"localizedDescription":e["description"],
+         "type":native_type,"lock":0,"isLanZouCloud":"0","tintColor":"2563EB","version":version,"versionDate":r["published_at"],
+         "versionDescription":"分类："+category_label+"\n"+e["description"]+"\n官方 Release："+tag,"localizedDescription":e["description"],
          "subtitle":e["description"],"iconURL":raw_icon,"downloadURL":a["browser_download_url"],
-         "size":a["size"],"category":e.get("category","utilities"),
+         "size":a["size"],"category":e.get("category","utilities"),"categoryName":category_label,
          "repository":"https://github.com/"+e["repo"],"license":spdx,"releaseTag":tag,
          "stars":m["stargazers_count"],"downloads":a["download_count"],"sha256":inspection["sha256"]}
     v={"version":version,"date":r["published_at"],"localizedDescription":e["description"],
@@ -205,33 +238,100 @@ def safe_discovery(m):
     text=" ".join([m.get("full_name",""),m.get("description") or "", " ".join(m.get("topics",[]))])
     return not m.get("fork") and not m.get("archived") and not m.get("private") and license in SPDX and m.get("stargazers_count",0)>=250 and not UNSAFE.search(text)
 
+def auto_metadata_reason(m):
+    if not safe_discovery(m):
+        return "不符合原始公开仓库、合法开源许可或安全筛选要求"
+    if m.get("stargazers_count",0)<AUTO_MIN_STARS:
+        return f"未达到自动发布门槛（{AUTO_MIN_STARS} Stars）"
+    try:
+        created=dt.datetime.fromisoformat(m["created_at"].replace("Z","+00:00"))
+        if dt.datetime.now(dt.timezone.utc)-created<dt.timedelta(days=AUTO_MIN_AGE):
+            return f"仓库历史短于 {AUTO_MIN_AGE} 天"
+    except (TypeError,KeyError,ValueError):
+        return "仓库创建日期不明确"
+    if not IOS_TOPICS.intersection(m.get("topics",[])):
+        return "缺少明确 iOS 项目分类"
+    desc=m.get("description") or ""
+    text=" ".join([m.get("full_name",""),desc," ".join(m.get("topics",[]))])
+    if AUTO_RISK.search(text):
+        return "项目用途存在需审查的版权、隐私、签名或安全敏感能力"
+    if not AUTO_PURPOSE.search(desc):
+        return "缺少可明确判断的低风险应用用途"
+    return None
+
+def low_risk_binary(info):
+    if not all(k in info for k in ("privacyKeys","backgroundModes","extensionPoints","containsConfigurationProfiles")):
+        return False
+    return not (
+        any(x.startswith(AUTO_BLOCKED_PRIVACY) for x in info["privacyKeys"])
+        or AUTO_BLOCKED_BACKGROUND.intersection(info["backgroundModes"])
+        or any(any(restricted in p.lower() for restricted in AUTO_BLOCKED_EXTENSIONS) for p in info["extensionPoints"])
+        or info["containsConfigurationProfiles"]
+    )
+
+def manifest_hash(v,asset):
+    value=v.get("sha256")
+    api_hash=(asset.get("digest") or "").removeprefix("sha256:")
+    if value is not None and (not isinstance(value,str) or not re.fullmatch(r"[0-9a-fA-F]{64}",value)):
+        return None
+    if api_hash and not re.fullmatch(r"[0-9a-fA-F]{64}",api_hash):
+        return None
+    value=value.lower() if value else None
+    api_hash=api_hash.lower() if api_hash else None
+    if value and api_hash and value!=api_hash:
+        return None
+    return value or api_hash
+
 def publisher_entry(m,r,assets):
-    """Promote only a pre-vetted publisher with explicit official source
-    metadata referring to this exact original release. Unknowns stay pending."""
+    """Automatically qualify a new mature, low-risk, open-source upstream only
+    when it publishes its own matching source manifest and hash."""
+    if auto_metadata_reason(m):
+        return None
     repo=m["full_name"]
-    if m["owner"]["login"].lower() not in TRUSTED_OWNERS or not SAFE_TOPICS.intersection(m.get("topics",[])):
+    if r.get("draft") or r.get("prerelease") or not r.get("published_at"):
         return None
     for path in PROFILES:
         try:
             with open_public(raw_url(repo,m["default_branch"],path)) as h:
                 source=json.loads(h.read(1_000_000))
-        except (urllib.error.HTTPError, urllib.error.URLError, ValueError, OSError):
+        except (urllib.error.HTTPError,urllib.error.URLError,ValueError,OSError):
             continue
-        for app in source.get("apps",[]):
-            matches=[v for v in app.get("versions",[]) if isinstance(v,dict)]+[app]
-            for v in matches:
-                asset=next((a for a in assets if a["browser_download_url"]==v.get("downloadURL")),None)
-                if not asset:
+        if not isinstance(source,dict) or not isinstance(source.get("apps"),list):
+            continue
+        for app in source["apps"][:100]:
+            if not isinstance(app,dict):
+                continue
+            versions=app.get("versions") or []
+            if not isinstance(versions,list):
+                continue
+            matches=[v for v in versions if isinstance(v,dict)]+[app]
+            for v in matches[:100]:
+                asset=next((a for a in assets if a["browser_download_url"]==v.get("downloadURL") and official(a,repo,r["tag_name"])),None)
+                if not asset or v.get("size")!=asset["size"]:
+                    continue
+                sha=manifest_hash(v,asset)
+                version=v.get("version")
+                if not sha or not isinstance(version,str) or not re.fullmatch(r"\d+(?:\.\d+){0,2}",version):
                     continue
                 bid=app.get("bundleIdentifier","")
                 icon=app.get("iconURL","")
                 desc=app.get("localizedDescription") or ""
-                if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9.-]+\.[A-Za-z0-9.-]+",bid) or not icon.startswith("https://raw.githubusercontent.com/"+repo+"/") or UNSAFE.search(desc+" "+app.get("name","")):
+                name=app.get("name","")
+                if not all(isinstance(x,str) for x in (bid,icon,desc,name)):
                     continue
-                return {"repo":repo,"name":app["name"],"bundleIdentifier":bid,
-                        "developer":app.get("developerName") or m["owner"]["login"],"pattern":re.escape(asset["name"]),
+                if not name or len(name)>100 or len(desc)>20000 or re.search(r"[\x00-\x1f]",name):
+                    continue
+                if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9.-]+\.[A-Za-z0-9.-]+",bid) or not icon.lower().startswith(("https://raw.githubusercontent.com/"+repo+"/").lower()) or UNSAFE.search(desc+" "+name) or AUTO_RISK.search(desc+" "+name):
+                    continue
+                developer=app.get("developerName")
+                if not isinstance(developer,str) or not developer or len(developer)>100 or re.search(r"[\x00-\x1f]",developer):
+                    developer=m["owner"]["login"]
+                return {"repo":repo,"name":name,"bundleIdentifier":bid,
+                        "developer":developer,"pattern":re.escape(asset["name"]),
                         "iconURL":icon,"description":desc[:350] or "上游开发者发布的开源 iOS 应用（官方安装包）。",
-                        "category":"utilities","publisherSource":path,
+                        "category":("entertainment" if re.search(r"追番记录|watchlist|anime.tracker|media.tracker",m.get("description",""),re.I) else "productivity"),"publisherSource":path,
+                        "publisherSHA256":sha,"publisherVersion":version,
+                        "qualification":"mature-original-oss-ios-self-published-manifest",
                         **({"appPermissions":app["appPermissions"]} if isinstance(app.get("appPermissions"),dict) else {})}
     return None
 
@@ -260,13 +360,24 @@ def discover(existing_repos):
         record={"repository":"https://github.com/"+repo,"stars":m["stargazers_count"],"license":m["license"]["spdx_id"],
                 "release":"https://github.com/"+repo+"/releases/tag/"+u.quote(r["tag_name"],safe=""),
                 "assets":[{"name":a["name"],"size":a["size"],"downloads":a["download_count"]} for a in assets],
-                "status":"pending-review","reason":"未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"}
-        e=publisher_entry(m,r,assets)
+                "status":"pending-review","reason":auto_metadata_reason(m) or "没有与官方稳定版 IPA、大小、版本及 SHA-256 一致的自发布软件源清单"}
+        e=publisher_entry(m,r,assets) if len(automatic)<AUTO_MAX_PER_RUN else None
         if e:
-            record["status"]="eligible-reviewed-publisher"
+            record["status"]="eligible-for-binary-review"
+            record["reason"]="成熟原始开源项目、低风险用途、自发布软件源及官方 Release 元数据一致，等待真实二进制自动核验"
             automatic.append(e)
+        elif len(automatic)>=AUTO_MAX_PER_RUN and not auto_metadata_reason(m):
+            record["reason"]="达到本轮自动深度核验上限，后续同步继续评估"
         candidate.append(record)
     return candidate,automatic
+
+def category_info(category):
+    return {
+        "games":(2,"游戏／模拟器"),"entertainment":(3,"影音"),"music":(3,"音乐"),
+        "developer":(4,"开发与服务器"),"utilities":(4,"实用工具"),
+        "books":(1,"阅读"),"news":(1,"资讯"),"productivity":(1,"效率"),
+        "social":(1,"社交"),"lifestyle":(1,"生活"),"education":(1,"学习"),
+    }.get(category,(1,"应用"))
 
 def source(apps):
     return {"name":"GitHub 开源 IPA 软件源","identifier":"org.github.opensource.ipa.source",
@@ -274,6 +385,7 @@ def source(apps):
             "sourceURL":URL,"website":WEB,
             "iconURL":"https://avatars.githubusercontent.com/u/359839135?v=4","sourceicon":"https://avatars.githubusercontent.com/u/359839135?v=4",
             "localizedDescription":"开源 iOS IPA，按 GitHub Star 排序，引用上游官方发布。",
+            "categories":[{"type":1,"name":"应用"},{"type":2,"name":"游戏"},{"type":3,"name":"影音"},{"type":4,"name":"工具"}],
             "apps":apps,"news":[]}
 
 def validate(s):
@@ -283,7 +395,7 @@ def validate(s):
     for a in s["apps"]:
         for k in ("name","bundleIdentifier","developerName","version","versionDate","versionDescription","localizedDescription","iconURL","downloadURL","size","versions","repository","license"):
             assert a.get(k),k
-        assert a["type"]==1 and a["lock"]==0 and isinstance(a["size"],int) and a["size"]>0
+        assert a["type"] in (1,2,3,4) and a["lock"]==0 and isinstance(a["size"],int) and a["size"]>0
         assert a["bundleIdentifier"] not in bids and a["downloadURL"] not in urls
         assert a["downloadURL"].startswith(a["repository"]+"/releases/download/") or a["downloadURL"].lower().startswith((a["repository"]+"/releases/download/").lower())
         assert a["downloadURL"].lower().endswith(".ipa")
@@ -291,6 +403,29 @@ def validate(s):
         assert (v["version"],v["downloadURL"],v["size"],v["date"])==(a["version"],a["downloadURL"],a["size"],a["versionDate"])
         assert dt.datetime.fromisoformat(a["versionDate"].replace("Z","+00:00")).tzinfo
         bids.add(a["bundleIdentifier"]);urls.add(a["downloadURL"])
+
+def update_jailbreak_info(checked):
+    """Metadata index only, never an installable source or a binary link."""
+    projects=read_json(ROOT/"jailbreak-projects.json",[])
+    records=[]
+    for p in projects:
+        row={"name":p["name"],"category":"越狱相关（仅资料）",
+             "projectURL":"https://github.com/"+p["repo"],"purpose":p["purpose"],
+             "compatibility":p["compatibility"],"note":p["note"],"installable":False,
+             "metadataStatus":"pending"}
+        try:
+            m=api("/repos/"+p["repo"])
+            if m.get("full_name","").lower()!=p["repo"].lower():
+                raise ValueError("repository identity mismatch")
+            row.update({"stars":m["stargazers_count"],"license":(m.get("license") or {}).get("spdx_id"),
+                        "lastCodeUpdate":m.get("pushed_at"),"archived":m.get("archived",False),"metadataStatus":"verified"})
+        except (urllib.error.URLError, ValueError, KeyError, TimeoutError):
+            row["metadataStatus"]="unverified-this-run"
+        records.append(row)
+    records.sort(key=lambda x:(-x.get("stars",0),x["name"].lower()))
+    write_json(ROOT/"jailbreak-info.json",{"name":"越狱相关官方项目资料目录","type":"information-only","checkedAt":checked.isoformat(),
+               "warning":"仅供了解项目来源及历史设备兼容；不是 IPA 软件源，不能使用全能签直接安装。未确认 iPhone 15 Pro Max（A17 Pro）/ iOS 27.3.1 支持。越狱可能导致系统安全降低、失去数据、支付和账户功能异常。这里只提供官方项目主页，不提供利用包、绕过方法、签名证书或安装指令。",
+               "projects":records})
 
 def main():
     seeds=read_json(ROOT/"catalog.json",[])
@@ -301,7 +436,12 @@ def main():
     prior_auto=read_json(ROOT/"approved-discovered.json",[])
     known.update(x["repo"].lower() for x in prior_auto)
     candidates,auto=discover(known)
-    auto_by_id={x["bundleIdentifier"]:x for x in prior_auto+auto}
+    seed_ids={x["bundleIdentifier"] for x in seeds}
+    auto_by_id={x["bundleIdentifier"]:x for x in prior_auto if x["bundleIdentifier"] not in seed_ids}
+    for x in auto:
+        bid=x["bundleIdentifier"]
+        if bid not in seed_ids and (bid not in auto_by_id or auto_by_id[bid]["repo"].lower()==x["repo"].lower()):
+            auto_by_id[bid]=x
     accepted=[]; checks={}; errors=[]; seen=set()
     for e in seeds+list(auto_by_id.values()):
         bid=e["bundleIdentifier"]
@@ -328,7 +468,7 @@ def main():
             print("QUARANTINE",e["name"],str(exc),file=sys.stderr,flush=True)
             # Network errors do not silently delete a previously checked app;
             # a permanent metadata mismatch or denied license removes it.
-            transient=isinstance(exc,(urllib.error.URLError,TimeoutError,OSError)) and not isinstance(exc,urllib.error.HTTPError)
+            transient=(isinstance(exc,urllib.error.HTTPError) and exc.code in (429,500,502,503,504)) or (isinstance(exc,(urllib.error.URLError,TimeoutError,OSError)) and not isinstance(exc,urllib.error.HTTPError))
             if transient and bid in old_rows and bid in previous:
                 accepted.append(old_rows[bid]); checks[bid]=previous[bid]
     if not accepted:
@@ -338,13 +478,27 @@ def main():
     checked=dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).replace(microsecond=0)
     s["updatedAt"]=checked.isoformat()
     s["Time"]=checked.strftime("%Y-%m-%d %H:%M:%S")
-    s["message"]+=" · 核验于 "+checked.strftime("%Y-%m-%d %H:%M")+" 北京时间"
+    s["message"]+=f" · {len(accepted)} 款 · 核验于 "+checked.strftime("%Y-%m-%d %H:%M")+" 北京时间"
     validate(s)
     write_json(ROOT/"source.json",s)
-    write_json(ROOT/"approved-discovered.json",[x for x in auto_by_id.values() if x["bundleIdentifier"] in checks or x in prior_auto])
-    write_json(ROOT/"discovered.json",{"candidates":candidates})
+    published_auto=[x for x in auto_by_id.values() if x["bundleIdentifier"] in checks]
+    accepted_repos={x["repo"].lower() for x in published_auto}
+    errors_by_name={x["app"]:x["reason"] for x in errors}
+    for record in candidates:
+        repo=record["repository"].removeprefix("https://github.com/").lower()
+        if record["status"]=="eligible-for-binary-review":
+            e=next((x for x in auto if x["repo"].lower()==repo),None)
+            if repo in accepted_repos:
+                record["status"]="auto-published"
+                record["reason"]="官方源、许可证、稳定 IPA、哈希、Bundle ID、平台、图标及基础隐私能力核验通过，已自动加入应用库"
+            else:
+                record["status"]="pending-review"
+                record["reason"]="真实包核验未通过或 Bundle ID 重复："+errors_by_name.get((e or {}).get("name",""),"需审查")
+    write_json(ROOT/"approved-discovered.json",published_auto)
+    write_json(ROOT/"discovered.json",{"checkedAt":checked.isoformat(),"autoPublishedTotal":len(published_auto),"autoPublished":[{"repository":"https://github.com/"+x["repo"],"bundleIdentifier":x["bundleIdentifier"],"name":x["name"],"publisherSource":x["publisherSource"]} for x in published_auto],"candidates":candidates})
     write_json(ROOT/"verification.json",{"checkedAt":checked.isoformat(),"verifiedCount":len(checks),"apps":checks,"errors":errors})
-    print("RESULT",len(accepted),"published;",len(candidates),"discovered;",len(errors),"errors",flush=True)
+    update_jailbreak_info(checked)
+    print("RESULT",len(accepted),"published;",len(published_auto),"auto-published;",len(candidates),"discovered;",len(errors),"errors",flush=True)
 
 if __name__=="__main__":
     main()
