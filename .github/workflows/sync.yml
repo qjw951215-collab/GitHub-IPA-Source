@@ -9,7 +9,7 @@ on:
       - tests/**
       - .github/workflows/sync.yml
   schedule:
-    - cron: '12 0 * * *'
+    - cron: '12 */6 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add source.json discovered.json approved-discovered.json verification.json jailbreak-info.json
+          git add source.json discovered.json approved-discovered.json verification.json jailbreak-info.json crawl-state.json
           if git diff --cached --quiet; then
             echo "No source changes"
           else

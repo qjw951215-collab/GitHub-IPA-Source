@@ -221,5 +221,304 @@
     "iconPath": "Prisim/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
     "description": "开源原生 iOS 浏览器，支持阅读、网页存档及可选隐私保护功能。",
     "category": "utilities"
+  },
+  {
+    "repo": "ssttkkl/mahjong-utils-app",
+    "name": "Mahjong Utils",
+    "developer": "ssttkkl",
+    "pattern": "^iosApp-unsigned\\.ipa$",
+    "iconPath": "iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/sun-mahjong-icon.png",
+    "description": "日式立直麻将番数和分数计算工具，适合学习规则。",
+    "category": "games",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "goduni/unissh",
+    "name": "UniSSH",
+    "developer": "goduni",
+    "pattern": "^UniSSH_[\\d.]+_ios-sideload\\.ipa$",
+    "iconPath": "client/src-tauri/app-icon.png",
+    "description": "开源 SSH 客户端，使用自己的服务器与加密凭据库。",
+    "category": "developer",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "termoso/termoso",
+    "name": "Termoso",
+    "developer": "termoso",
+    "pattern": "^termoso-[\\d.]+-ios\\.ipa$",
+    "iconPath": "apps/ios/Termoso/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "description": "SSH / SFTP 终端，支持自托管同步。仅管理有权访问的主机。",
+    "category": "developer",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "tsix2019/RouteLink",
+    "name": "RouteLink",
+    "developer": "tsix2019",
+    "pattern": "^RouteLink-unsigned\\.ipa$",
+    "iconPath": "assets/images/icon.png",
+    "description": "中文 OpenWrt 路由器管理工具。仅用于您自己的路由器。",
+    "category": "developer",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "Jellify-Music/App",
+    "name": "Jellify",
+    "bundleIdentifier": "com.cosmonautical.jellify",
+    "developer": "Jellify-Music",
+    "pattern": "^Jellify-[\\d.]+\\.ipa$",
+    "iconPath": "ios/JellifyStickers/Stickers.xcassets/iMessage App Icon.stickersiconset/icon-1024.png",
+    "description": "开源 Jellyfin 音乐客户端，用于个人授权音乐库。",
+    "category": "music",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "Loriage/Minidisc",
+    "name": "Minidisc",
+    "bundleIdentifier": "com.nohitdev.minidisc",
+    "developer": "Loriage",
+    "pattern": "^Minidisc\\.ipa$",
+    "iconPath": "docs/app-icon.png",
+    "description": "iOS 原生 Subsonic / OpenSubsonic 私人音乐播放器。",
+    "category": "music",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "adrbn/aura",
+    "name": "Aura",
+    "developer": "adrbn",
+    "pattern": "^Aura-v[\\d.]+-build\\.\\d+\\.ipa$",
+    "iconPath": "Aura/Aura/Assets.xcassets/AppIcon-preview.imageset/AppIcon.png",
+    "description": "用于 Navidrome / Subsonic 自托管音乐服务的客户端。",
+    "category": "music",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "juananzzz/resonus",
+    "name": "Resonus",
+    "developer": "juananzzz",
+    "pattern": "^resonus-v[\\d.]+\\.ipa$",
+    "iconPath": "assets/images/icon.png",
+    "description": "本地音乐及自托管音乐服务器客户端。",
+    "category": "music",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "adeeteya/Classipod",
+    "name": "Classipod",
+    "bundleIdentifier": "com.adeeteya.classipod",
+    "developer": "adeeteya",
+    "pattern": "^Classipod-iOS\\.ipa$",
+    "iconPath": "ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+    "description": "带复古转轮交互的本地音乐播放器。",
+    "category": "music",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "dupitydumb/Audion",
+    "name": "Audion",
+    "developer": "dupitydumb",
+    "pattern": "^Audion-[\\d.]+-\\d+-ios-unsigned\\.ipa$",
+    "iconPath": "src-tauri/icons/icon.png",
+    "description": "开源本地音乐库播放器，支持同步歌词和主题。",
+    "category": "music",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "UserJoo9/Shaghal",
+    "name": "Shaghal",
+    "developer": "UserJoo9",
+    "pattern": "^Shaghal\\.ipa$",
+    "iconPath": "assets/icon/icon.png",
+    "description": "iPhone 本地音频与视频播放器，支持多种音视频格式。",
+    "category": "entertainment",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "Moonfin-Client/Moonfin-Core",
+    "name": "Moonfin",
+    "developer": "Moonfin-Client",
+    "pattern": "^Moonfin_iOS_v[\\d.]+\\.ipa$",
+    "iconPath": "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+    "description": "Jellyfin / 个人影视库客户端，仅访问有权观看的内容。",
+    "category": "entertainment",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "edde746/plezy",
+    "name": "Plezy",
+    "bundleIdentifier": "com.edde746.plezy",
+    "developer": "edde746",
+    "pattern": "^plezy-ios\\.ipa$",
+    "iconPath": "ios/Runner/AlternateAppIcons.xcassets/AppIcon-glass.appiconset/icon.png",
+    "description": "跨平台个人媒体服务器客户端。",
+    "category": "entertainment",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "xheiop/Peerdeck",
+    "name": "Peerdeck",
+    "developer": "xheiop",
+    "pattern": "^Peerdeck-[\\d.]+-unsigned\\.ipa$",
+    "iconPath": "assets/icon.png",
+    "description": "远程管理自己的 qBittorrent、Transmission、Flood 等下载服务；仅分享授权内容。",
+    "category": "utilities",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "dancancer/RawLab",
+    "name": "RawLab",
+    "bundleIdentifier": "com.example.RawLab",
+    "developer": "dancancer",
+    "pattern": "^RawLab-iOS-[\\d.]+-unsigned\\.ipa$",
+    "iconPath": "RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024@1x.png",
+    "description": "开源 RAW、HDR 相片处理工具，提供胶片模拟、局部调整与导出。",
+    "category": "productivity",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "Megageorgio/mlabeler",
+    "name": "mLabeler",
+    "developer": "Megageorgio",
+    "pattern": "^mLabeler-[\\d.]+-ios-unsigned\\.ipa$",
+    "iconPath": "iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+    "description": "歌声语音标注编辑器，支持音素、音高等数据编辑。",
+    "category": "productivity",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "huacnlee/omasend",
+    "name": "Omasend",
+    "developer": "huacnlee",
+    "pattern": "^omasend-[\\d.]+-aarch64-apple-ios-unsigned\\.ipa$",
+    "iconPath": "website/public/icon.png",
+    "description": "使用 LocalSend 协议在自己的局域网内传输文件与文本。",
+    "category": "utilities",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "GigaionLLC/Airclone",
+    "name": "Airclone",
+    "bundleIdentifier": "com.gigaionllc.airclone",
+    "developer": "GigaionLLC",
+    "pattern": "^airclone-ios-unsigned\\.ipa$",
+    "iconPath": "app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+    "description": "基于 rclone 的开源文件管理器，连接自己授权的云存储。",
+    "category": "utilities",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "inokoru/yuyue",
+    "name": "Yuyue 阅读",
+    "developer": "inokoru",
+    "pattern": "^Yuyue-ios-unsigned\\.ipa$",
+    "iconPath": "apple/Yuyue/Assets.xcassets/AppIcon.appiconset/icon_1024.png",
+    "description": "本地电子书阅读器，支持 EPUB、PDF 和听书；无需账号。",
+    "category": "books",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "WZR0821/Jerreader",
+    "name": "读鼠 Jerreader",
+    "bundleIdentifier": "com.raydon.Jerreader",
+    "developer": "WZR0821",
+    "pattern": "^Jerreader-[\\d.]+-\\d+\\.ipa$",
+    "iconPath": "Jerreader/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "description": "中、英、日文电子书阅读和语言学习工具。",
+    "category": "books",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "GabrieleTrovato01/KoreShelf",
+    "name": "KoreShelf",
+    "developer": "GabrieleTrovato01",
+    "pattern": "^KoreShelf-[\\d.]+-ios-unsigned\\.ipa$",
+    "iconPath": "mobile/app-icon.png",
+    "description": "自托管个人 EPUB / PDF 书库阅读客户端，支持阅读进度记录。",
+    "category": "books",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "talebook/moke",
+    "name": "墨客 Moke",
+    "developer": "talebook",
+    "pattern": "^Moke\\.ipa$",
+    "iconPath": "src-tauri/icons/icon.png",
+    "description": "连接自托管 Talebook 个人电子书库的开源客户端。",
+    "category": "books",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "Macro002/AnkiBase",
+    "name": "AnkiBase",
+    "developer": "Macro002",
+    "pattern": "^AnkiBase-v[\\d.]+\\.ipa$",
+    "iconPath": "frontend/public/apple-touch-icon.png",
+    "description": "开源记忆卡片工具，学习自己的 Anki 集合。",
+    "category": "education",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "lei-ctyh/MacroHardTodo",
+    "name": "MacroHard Todo",
+    "developer": "lei-ctyh",
+    "pattern": "^MacroHard-Todo_[\\d.]+_ios_unsigned\\.ipa$",
+    "iconPath": "apps/mobile/assets/icon.png",
+    "description": "本地优先待办事项和任务管理工具，支持自有 WebDAV 同步。",
+    "category": "productivity",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "TheHolyOneZ/ZCashflow",
+    "name": "ZCashflow",
+    "developer": "TheHolyOneZ",
+    "pattern": "^ZCashflow_[\\d.]+_ios_unsigned\\.ipa$",
+    "iconPath": "src-tauri/icons/icon.png",
+    "description": "开源个人记账、收据扫描和预算记录工具（本地优先）。",
+    "category": "productivity",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "jevonlipsey/pico-ios",
+    "name": "Pocket8",
+    "bundleIdentifier": "com.jevon.pocket8",
+    "developer": "jevonlipsey",
+    "pattern": "^pocket8\\.ipa$",
+    "iconPath": "ios/App/App/Assets.xcassets/AppIcon.appiconset/icon.png",
+    "description": "开源 PICO-8 兼容游戏播放器，使用有权运行的卡带文件。",
+    "category": "games",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "minh-ton/reynard-browser",
+    "name": "Reynard Browser",
+    "bundleIdentifier": "com.minh-ton.Reynard",
+    "developer": "minh-ton",
+    "pattern": "^Reynard\\.ipa$",
+    "iconPath": "browser/Reynard/Resources/Assets.xcassets/AppIcon.appiconset/icon.png",
+    "description": "开源 Gecko 浏览器；这里仅收录普通非越狱 IPA。",
+    "category": "utilities",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "OpenD2K/opend2k",
+    "name": "OpenD2K",
+    "developer": "OpenD2K",
+    "pattern": "^OpenD2K-[\\d.]+-ios-unsigned\\.ipa$",
+    "iconPath": "cmake/ios/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+    "description": "开源经典即时战略游戏引擎，需要您合法拥有的原版游戏数据；不附游戏资源。",
+    "category": "games",
+    "reviewedOrigin": true
+  },
+  {
+    "repo": "mateo-m/empo-app",
+    "name": "Empo",
+    "developer": "mateo-m",
+    "pattern": "^Empo-ios\\.ipa$",
+    "iconPath": "ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
+    "description": "RPG Maker / PSDK 游戏解释器与启动器，仅用于有权使用的游戏文件。",
+    "category": "games",
+    "reviewedOrigin": true
   }
 ]
