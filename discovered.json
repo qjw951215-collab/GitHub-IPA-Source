@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T01:56:30+08:00",
+  "checkedAt": "2026-12-30T02:02:17+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -12,61 +12,77 @@
   "crawl": {
     "queries": [
       {
-        "query": "topic:ios-app stars:>=100",
+        "query": "topic:ipados stars:>=100",
         "page": 1,
-        "total": 275,
+        "total": 118,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:iphone stars:>=100",
+        "query": "topic:sideloading stars:>=100",
         "page": 1,
-        "total": 285,
+        "total": 45,
+        "returned": 45,
+        "status": "ok"
+      },
+      {
+        "query": "ipa in:description stars:>=100",
+        "page": 1,
+        "total": 123,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:ios stars:>=100 language:Swift",
+        "query": "altstore in:readme stars:>=100 language:Swift",
         "page": 1,
-        "total": 1964,
+        "total": 102,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:ipad stars:>=100",
+        "query": "ios ipa in:readme stars:>=100 language:Swift",
         "page": 1,
-        "total": 155,
+        "total": 217,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:altstore stars:>=100",
+        "query": "ios ipa in:readme stars:>=100 language:Dart",
         "page": 1,
-        "total": 20,
-        "returned": 20,
-        "status": "ok"
-      },
-      {
-        "query": "topic:sidestore stars:>=100",
-        "page": 1,
-        "total": 23,
-        "returned": 23,
+        "total": 137,
+        "returned": 50,
         "status": "ok"
       }
     ],
-    "newRepositories": 139,
+    "newRepositories": 136,
     "scanned": 60,
     "deferred": 0,
-    "queuedRepositories": 139,
-    "pendingDue": 79,
-    "checkedRepositories": 60,
-    "apiCalls": 229,
-    "deepDownloadedBytes": 1200798273,
-    "fullInspections": 29,
-    "catalogCheckedThisRun": 49,
+    "queuedRepositories": 275,
+    "pendingDue": 155,
+    "checkedRepositories": 120,
+    "apiCalls": 259,
+    "deepDownloadedBytes": 263658385,
+    "fullInspections": 16,
+    "catalogCheckedThisRun": 64,
     "catalogDeferred": 0
   },
   "candidates": [
+    {
+      "repository": "https://github.com/getlantern/lantern",
+      "stars": 17406,
+      "license": "GPL-3.0",
+      "release": "https://github.com/getlantern/lantern/releases/tag/v11.0.1",
+      "assets": [
+        {
+          "name": "lantern-installer.ipa",
+          "size": 92688162,
+          "downloads": 1510
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-29T17:59:47+00:00"
+    },
     {
       "repository": "https://github.com/MetrolistGroup/Metrolist",
       "stars": 16866,
@@ -84,6 +100,27 @@
       "checkedAt": "2026-12-29T17:54:49+00:00"
     },
     {
+      "repository": "https://github.com/LiveContainer/LiveContainer",
+      "stars": 16178,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/LiveContainer/LiveContainer/releases/tag/3.8.0",
+      "assets": [
+        {
+          "name": "LiveContainer+SideStore.ipa",
+          "size": 35403538,
+          "downloads": 909689
+        },
+        {
+          "name": "LiveContainer.ipa",
+          "size": 4707271,
+          "downloads": 295530
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-29T17:59:48+00:00"
+    },
+    {
       "repository": "https://github.com/czy0729/Bangumi",
       "stars": 6384,
       "license": "MIT",
@@ -97,6 +134,70 @@
       ],
       "status": "auto-published",
       "reason": "官方源、许可证、稳定 IPA、哈希、Bundle ID、平台、图标及基础隐私能力核验通过，已自动加入应用库"
+    },
+    {
+      "repository": "https://github.com/jiangtian616/JHenTai",
+      "stars": 6067,
+      "license": "Apache-2.0",
+      "release": "https://github.com/jiangtian616/JHenTai/releases/tag/v8.0.18%2B348",
+      "assets": [
+        {
+          "name": "JHenTai_8.0.18+348.ipa",
+          "size": 12906377,
+          "downloads": 447
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-29T17:59:53+00:00"
+    },
+    {
+      "repository": "https://github.com/jhaizhou-ops/S2Arm",
+      "stars": 5369,
+      "license": "Apache-2.0",
+      "release": "https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.6",
+      "assets": [
+        {
+          "name": "S2Arm.ipa",
+          "size": 76236666,
+          "downloads": 588
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（5369 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T17:59:54+00:00"
+    },
+    {
+      "repository": "https://github.com/Chevey339/kelivo",
+      "stars": 5235,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/Chevey339/kelivo/releases/tag/v1.3.11",
+      "assets": [
+        {
+          "name": "Kelivo_ios_1.3.11+96.ipa",
+          "size": 56257328,
+          "downloads": 128
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-29T17:59:55+00:00"
+    },
+    {
+      "repository": "https://github.com/Xanerix/guoapp",
+      "stars": 5183,
+      "license": "GPL-3.0",
+      "release": "https://github.com/Xanerix/guoapp/releases/tag/app-v2.0.6-118",
+      "assets": [
+        {
+          "name": "guoapp-2.0.6+118-ios-unsigned.ipa",
+          "size": 49682434,
+          "downloads": 9674
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（5183 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T17:59:56+00:00"
     },
     {
       "repository": "https://github.com/mengangs/ipadn",
@@ -120,6 +221,52 @@
       "checkedAt": "2026-12-29T17:55:15+00:00"
     },
     {
+      "repository": "https://github.com/EhPanda-Team/EhPanda",
+      "stars": 4142,
+      "license": "MIT",
+      "release": "https://github.com/EhPanda-Team/EhPanda/releases/tag/3.1.0",
+      "assets": [
+        {
+          "name": "EhPanda-AltStore.ipa",
+          "size": 21045449,
+          "downloads": 5192
+        },
+        {
+          "name": "EhPanda-AltStorePAL-a671a9ea-75f5-3394-a04b-e5d07a685143.ipa",
+          "size": 11704564,
+          "downloads": 443
+        },
+        {
+          "name": "EhPanda-AltStorePAL-d69423af-b784-33ec-a6f9-9bb93560771a.ipa",
+          "size": 17522893,
+          "downloads": 168
+        },
+        {
+          "name": "EhPanda-AltStorePAL-de28dd0c-12b7-354a-b801-ddd7ccd37d2e.ipa",
+          "size": 11704308,
+          "downloads": 87
+        },
+        {
+          "name": "EhPanda-AltStorePAL-fbd2a0ec-5470-3fbe-9bb7-afe5939543d3.ipa",
+          "size": 17523454,
+          "downloads": 115
+        },
+        {
+          "name": "EhPanda-GitHub.ipa",
+          "size": 21045434,
+          "downloads": 1333
+        },
+        {
+          "name": "EhPanda-SideStore.ipa",
+          "size": 21045443,
+          "downloads": 992
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-29T17:59:58+00:00"
+    },
+    {
       "repository": "https://github.com/biolend83/tubehaus",
       "stars": 3755,
       "license": "AGPL-3.0",
@@ -136,6 +283,54 @@
       "checkedAt": "2026-12-29T17:55:16+00:00"
     },
     {
+      "repository": "https://github.com/breeze-project-org/Breeze",
+      "stars": 3519,
+      "license": "MPL-2.0",
+      "release": "https://github.com/breeze-project-org/Breeze/releases/tag/v3.1.5",
+      "assets": [
+        {
+          "name": "Breeze-iOS-v3.1.5.ipa",
+          "size": 29619872,
+          "downloads": 2087
+        }
+      ],
+      "status": "pending-review",
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力",
+      "checkedAt": "2026-12-29T18:00:02+00:00"
+    },
+    {
+      "repository": "https://github.com/onekb/OpenUU",
+      "stars": 3465,
+      "license": "MIT",
+      "release": "https://github.com/onekb/OpenUU/releases/tag/v0.13.1",
+      "assets": [
+        {
+          "name": "OpenUU-v0.13.1-iOS-unsigned.ipa",
+          "size": 13290243,
+          "downloads": 29
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（3465 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T18:00:05+00:00"
+    },
+    {
+      "repository": "https://github.com/z7786/wenxi",
+      "stars": 3131,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260",
+      "assets": [
+        {
+          "name": "asterlink-2.6.0+260-ios-arm64-unsigned.ipa",
+          "size": 40347377,
+          "downloads": 2084
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（3131 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T18:00:07+00:00"
+    },
+    {
       "repository": "https://github.com/Apps2Samsung/Apps2Samsung",
       "stars": 3098,
       "license": "GPL-3.0",
@@ -144,11 +339,28 @@
         {
           "name": "Apps2Samsung-v3.3.1-ios-unsigned.ipa",
           "size": 44584719,
-          "downloads": 2509
+          "downloads": 2510
         }
       ],
       "status": "pending-review",
-      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力"
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力",
+      "checkedAt": "2026-12-29T18:00:08+00:00"
+    },
+    {
+      "repository": "https://github.com/xiaoyaocz/flutter_dmzj",
+      "stars": 3054,
+      "license": "GPL-3.0",
+      "release": "https://github.com/xiaoyaocz/flutter_dmzj/releases/tag/v2.1.2",
+      "assets": [
+        {
+          "name": "ios_no_sign.ipa",
+          "size": 26385059,
+          "downloads": 3451
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-29T18:00:09+00:00"
     },
     {
       "repository": "https://github.com/JosssphZhou/poki",
@@ -159,11 +371,76 @@
         {
           "name": "Poki-external-0.5.7-3214.ipa",
           "size": 156170360,
-          "downloads": 397
+          "downloads": 398
         }
       ],
       "status": "pending-review",
-      "reason": "仓库历史短于 365 天"
+      "reason": "仓库热度与历史未达成熟门槛（2965 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T18:00:11+00:00"
+    },
+    {
+      "repository": "https://github.com/Lingyan000/fluxdo",
+      "stars": 2751,
+      "license": "GPL-3.0",
+      "release": "https://github.com/Lingyan000/fluxdo/releases/tag/v0.2.33",
+      "assets": [
+        {
+          "name": "fluxdo-unsigned.ipa",
+          "size": 52373657,
+          "downloads": 407
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-29T18:00:14+00:00"
+    },
+    {
+      "repository": "https://github.com/Wow-CaiCai/Coda",
+      "stars": 2443,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/Wow-CaiCai/Coda/releases/tag/v0.1.7",
+      "assets": [
+        {
+          "name": "Coda-iOS-0.1.7.ipa",
+          "size": 11253583,
+          "downloads": 19381
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（2443 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T18:00:24+00:00"
+    },
+    {
+      "repository": "https://github.com/Mak5er/AirCard-iOS",
+      "stars": 2209,
+      "license": "MIT",
+      "release": "https://github.com/Mak5er/AirCard-iOS/releases/tag/v1.3.2",
+      "assets": [
+        {
+          "name": "AirCard-iOS.ipa",
+          "size": 4638147,
+          "downloads": 56887
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（2209 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T18:00:27+00:00"
+    },
+    {
+      "repository": "https://github.com/fossasia/pslab-app",
+      "stars": 2154,
+      "license": "Apache-2.0",
+      "release": "https://github.com/fossasia/pslab-app/releases/tag/v4.67.41",
+      "assets": [
+        {
+          "name": "pslab-unsigned.ipa",
+          "size": 40784131,
+          "downloads": 49
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-29T18:00:29+00:00"
     },
     {
       "repository": "https://github.com/7788dev/PandaTv",
@@ -174,11 +451,12 @@
         {
           "name": "Panda-iOS-1.2.21-unsigned.ipa",
           "size": 4117948,
-          "downloads": 142
+          "downloads": 143
         }
       ],
       "status": "pending-review",
-      "reason": "仓库历史短于 365 天"
+      "reason": "仓库热度与历史未达成熟门槛（2052 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T18:00:33+00:00"
     },
     {
       "repository": "https://github.com/raoxwup/haka_comic",

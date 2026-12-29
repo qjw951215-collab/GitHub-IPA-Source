@@ -1,7 +1,7 @@
 {
   "name": "GitHub 开源 IPA 软件源",
   "identifier": "org.github.opensource.ipa.source",
-  "message": "免费软件源 · 官方 Release 直链 · 使用合法证书签名 · 添加后下拉刷新 · 49 款 · 核验于 2026-12-30 01:56 北京时间",
+  "message": "免费软件源 · 官方 Release 直链 · 使用合法证书签名 · 添加后下拉刷新 · 64 款 · 核验于 2026-12-30 02:02 北京时间",
   "sourceURL": "https://raw.githubusercontent.com/qjw951215-collab/GitHub-IPA-Source/main/source.json",
   "website": "https://github.com/qjw951215-collab/GitHub-IPA-Source",
   "iconURL": "https://avatars.githubusercontent.com/u/359839135?v=4",
@@ -155,8 +155,8 @@
       "repository": "https://github.com/altstoreio/AltStore",
       "license": "AGPL-3.0",
       "releaseTag": "v2.3",
-      "stars": 15415,
-      "downloads": 41211,
+      "stars": 15416,
+      "downloads": 41220,
       "sha256": "3cffaf3045f34a6728f51f1462fa14de7555130a4342c62837604563bdabef34",
       "versions": [
         {
@@ -660,7 +660,7 @@
       "license": "MIT",
       "releaseTag": "2.0.0",
       "stars": 1903,
-      "downloads": 450,
+      "downloads": 451,
       "sha256": "42b0d2017e8a258867f4943ad2a5dcd80ff2a29d728b05e84226d3765b8c7374",
       "versions": [
         {
@@ -1035,6 +1035,114 @@
       ]
     },
     {
+      "name": "Obby",
+      "bundleIdentifier": "com.obsidianirc.dev",
+      "developerName": "obbyworld",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "0.4.3",
+      "versionDate": "2026-12-14T10:38:14Z",
+      "versionDescription": "分类：社交\n现代跨平台 IRC 聊天客户端，连接您有权使用的 IRC 服务。\n官方 Release：v0.4.3",
+      "localizedDescription": "现代跨平台 IRC 聊天客户端，连接您有权使用的 IRC 服务。",
+      "subtitle": "现代跨平台 IRC 聊天客户端，连接您有权使用的 IRC 服务。",
+      "iconURL": "https://raw.githubusercontent.com/obbyworld/obby/v0.4.3/src-tauri/icons/icon.png",
+      "downloadURL": "https://github.com/obbyworld/obby/releases/download/v0.4.3/Obby-0.4.3-unsigned.ipa",
+      "size": 11804928,
+      "category": "social",
+      "categoryName": "社交",
+      "repository": "https://github.com/obbyworld/obby",
+      "license": "GPL-3.0",
+      "releaseTag": "v0.4.3",
+      "stars": 248,
+      "downloads": 214,
+      "sha256": "e6808bf01fb00506c749f0d93e2fd7a5e2dc619853fee85c8c751ca48a6e2616",
+      "versions": [
+        {
+          "version": "0.4.3",
+          "date": "2026-12-14T10:38:14Z",
+          "localizedDescription": "现代跨平台 IRC 聊天客户端，连接您有权使用的 IRC 服务。",
+          "downloadURL": "https://github.com/obbyworld/obby/releases/download/v0.4.3/Obby-0.4.3-unsigned.ipa",
+          "size": 11804928,
+          "minOSVersion": "16.0",
+          "buildVersion": "0.3.3"
+        }
+      ]
+    },
+    {
+      "name": "PepoMote",
+      "bundleIdentifier": "dev.pepotech.pepomote",
+      "developerName": "PepoTechYT",
+      "type": 2,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.13.3",
+      "versionDate": "2026-09-24T18:26:28Z",
+      "versionDescription": "分类：游戏／模拟器\n把自己的 iPhone 用作电脑游戏的运动传感控制器。\n官方 Release：v1.13.3",
+      "localizedDescription": "把自己的 iPhone 用作电脑游戏的运动传感控制器。",
+      "subtitle": "把自己的 iPhone 用作电脑游戏的运动传感控制器。",
+      "iconURL": "https://raw.githubusercontent.com/PepoTechYT/PepoMote/v1.13.3/ios/PepoMote/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "downloadURL": "https://github.com/PepoTechYT/PepoMote/releases/download/v1.13.3/PepoMote.ipa",
+      "size": 1221907,
+      "category": "games",
+      "categoryName": "游戏／模拟器",
+      "repository": "https://github.com/PepoTechYT/PepoMote",
+      "license": "GPL-3.0",
+      "releaseTag": "v1.13.3",
+      "stars": 231,
+      "downloads": 484,
+      "sha256": "466d3d5a835f014b1731ca28b26c04439609960f3d97873bdbf7ae75c433ba4c",
+      "versions": [
+        {
+          "version": "1.13.3",
+          "date": "2026-09-24T18:26:28Z",
+          "localizedDescription": "把自己的 iPhone 用作电脑游戏的运动传感控制器。",
+          "downloadURL": "https://github.com/PepoTechYT/PepoMote/releases/download/v1.13.3/PepoMote.ipa",
+          "size": 1221907,
+          "minOSVersion": "15.0",
+          "buildVersion": "22"
+        }
+      ]
+    },
+    {
+      "name": "HomeRoll",
+      "bundleIdentifier": "org.homeroll.app",
+      "developerName": "silentprovider423",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.0.38",
+      "versionDate": "2026-12-26T22:13:04Z",
+      "versionDescription": "分类：效率\n个人 Immich 自托管相册客户端。\n官方 Release：v1.0.38",
+      "localizedDescription": "个人 Immich 自托管相册客户端。",
+      "subtitle": "个人 Immich 自托管相册客户端。",
+      "iconURL": "https://raw.githubusercontent.com/silentprovider423/HomeRoll/v1.0.38/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.38/HomeRoll.ipa",
+      "size": 3246958,
+      "category": "productivity",
+      "categoryName": "效率",
+      "repository": "https://github.com/silentprovider423/HomeRoll",
+      "license": "GPL-3.0",
+      "releaseTag": "v1.0.38",
+      "stars": 202,
+      "downloads": 160,
+      "sha256": "fc57198156cddaaee66c380c23f4838aa77bac834105a4587f2274ed4139cbec",
+      "versions": [
+        {
+          "version": "1.0.38",
+          "date": "2026-12-26T22:13:04Z",
+          "localizedDescription": "个人 Immich 自托管相册客户端。",
+          "downloadURL": "https://github.com/silentprovider423/HomeRoll/releases/download/v1.0.38/HomeRoll.ipa",
+          "size": 3246958,
+          "minOSVersion": "26.0",
+          "buildVersion": "39"
+        }
+      ]
+    },
+    {
       "name": "RawLab",
       "bundleIdentifier": "com.example.RawLab",
       "developerName": "dancancer",
@@ -1128,7 +1236,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v2.1.0",
       "stars": 182,
-      "downloads": 186,
+      "downloads": 188,
       "sha256": "12f0823f6277038c0e7618a7aeb1f3a73cb234ac0321d560aaebee0d04310f2f",
       "versions": [
         {
@@ -1139,6 +1247,42 @@
           "size": 5043400,
           "minOSVersion": "15.0",
           "buildVersion": "18"
+        }
+      ]
+    },
+    {
+      "name": "GitWriter",
+      "bundleIdentifier": "dev.jotalac.git-writer",
+      "developerName": "jotalac",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.2.6",
+      "versionDate": "2026-12-19T16:49:28Z",
+      "versionDescription": "分类：效率\nGit 支持的本地 Markdown 笔记工具。\n官方 Release：1.2.6",
+      "localizedDescription": "Git 支持的本地 Markdown 笔记工具。",
+      "subtitle": "Git 支持的本地 Markdown 笔记工具。",
+      "iconURL": "https://raw.githubusercontent.com/jotalac/git-writer/1.2.6/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/git-writer-apple-icon-iOS-Default-1024x1024%401x.png",
+      "downloadURL": "https://github.com/jotalac/git-writer/releases/download/1.2.6/GitWriter-1.2.6-ios.ipa",
+      "size": 35586279,
+      "category": "productivity",
+      "categoryName": "效率",
+      "repository": "https://github.com/jotalac/git-writer",
+      "license": "GPL-3.0",
+      "releaseTag": "1.2.6",
+      "stars": 171,
+      "downloads": 351,
+      "sha256": "3ffcf0fb6655faf5cc26e7212395ff2f76b2c977c5154ef63a589cffe41f3207",
+      "versions": [
+        {
+          "version": "1.2.6",
+          "date": "2026-12-19T16:49:28Z",
+          "localizedDescription": "Git 支持的本地 Markdown 笔记工具。",
+          "downloadURL": "https://github.com/jotalac/git-writer/releases/download/1.2.6/GitWriter-1.2.6-ios.ipa",
+          "size": 35586279,
+          "minOSVersion": "18.2",
+          "buildVersion": "1.2.6"
         }
       ]
     },
@@ -1272,7 +1416,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v0.14.2",
       "stars": 111,
-      "downloads": 470,
+      "downloads": 471,
       "sha256": "3311b1aa6e77b29a76ed85ffc6ff9105fd86ae2fceda49d8ad770d094ca34844",
       "versions": [
         {
@@ -1323,6 +1467,78 @@
       ]
     },
     {
+      "name": "BlockDrop",
+      "bundleIdentifier": "com.blockdrop.game",
+      "developerName": "brandonp2412",
+      "type": 2,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.0.83",
+      "versionDate": "2026-12-23T01:16:35Z",
+      "versionDescription": "分类：游戏／模拟器\n开源落块益智小游戏，支持主题、分数统计和方块预览。\n官方 Release：v1.0.83",
+      "localizedDescription": "开源落块益智小游戏，支持主题、分数统计和方块预览。",
+      "subtitle": "开源落块益智小游戏，支持主题、分数统计和方块预览。",
+      "iconURL": "https://raw.githubusercontent.com/brandonp2412/BlockDrop/v1.0.83/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "downloadURL": "https://github.com/brandonp2412/BlockDrop/releases/download/v1.0.83/block_drop_ios_1.0.83_unsigned.ipa",
+      "size": 12273809,
+      "category": "games",
+      "categoryName": "游戏／模拟器",
+      "repository": "https://github.com/brandonp2412/BlockDrop",
+      "license": "MIT",
+      "releaseTag": "v1.0.83",
+      "stars": 98,
+      "downloads": 239,
+      "sha256": "674d348c537b8e2daec6c4903d3f424c838644345cc783616739b38273fe4109",
+      "versions": [
+        {
+          "version": "1.0.83",
+          "date": "2026-12-23T01:16:35Z",
+          "localizedDescription": "开源落块益智小游戏，支持主题、分数统计和方块预览。",
+          "downloadURL": "https://github.com/brandonp2412/BlockDrop/releases/download/v1.0.83/block_drop_ios_1.0.83_unsigned.ipa",
+          "size": 12273809,
+          "minOSVersion": "15.0",
+          "buildVersion": "80"
+        }
+      ]
+    },
+    {
+      "name": "Getman",
+      "bundleIdentifier": "io.github.fzn0x.getman",
+      "developerName": "fzn0x",
+      "type": 4,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.0.0",
+      "versionDate": "2026-12-10T10:54:28Z",
+      "versionDescription": "分类：开发与服务器\n开源 API 客户端，支持开发者测试自己授权的 HTTP 等接口。\n官方 Release：v0.4.2",
+      "localizedDescription": "开源 API 客户端，支持开发者测试自己授权的 HTTP 等接口。",
+      "subtitle": "开源 API 客户端，支持开发者测试自己授权的 HTTP 等接口。",
+      "iconURL": "https://raw.githubusercontent.com/fzn0x/getman/v0.4.2/crates/getman-mobile/icons/icon.png",
+      "downloadURL": "https://github.com/fzn0x/getman/releases/download/v0.4.2/Getman-ios.ipa",
+      "size": 10016618,
+      "category": "developer",
+      "categoryName": "开发与服务器",
+      "repository": "https://github.com/fzn0x/getman",
+      "license": "GPL-3.0",
+      "releaseTag": "v0.4.2",
+      "stars": 81,
+      "downloads": 48,
+      "sha256": "f5bf45cead2bf28d92625acd07519201a545e7eaf492389a860c823d57eec7f5",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-10T10:54:28Z",
+          "localizedDescription": "开源 API 客户端，支持开发者测试自己授权的 HTTP 等接口。",
+          "downloadURL": "https://github.com/fzn0x/getman/releases/download/v0.4.2/Getman-ios.ipa",
+          "size": 10016618,
+          "minOSVersion": "15.0",
+          "buildVersion": "1.0.0"
+        }
+      ]
+    },
+    {
       "name": "Aura",
       "bundleIdentifier": "com.aura.goldian",
       "developerName": "adrbn",
@@ -1359,6 +1575,42 @@
       ]
     },
     {
+      "name": "Chromasmith",
+      "bundleIdentifier": "com.tareq.chromasmith",
+      "developerName": "TareqAmeer",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.2.10",
+      "versionDate": "2026-10-07T14:21:11Z",
+      "versionDescription": "分类：效率\n离线开源图片编辑器，支持胶片模拟、颗粒与 RAW 编辑。\n官方 Release：v1.2.11",
+      "localizedDescription": "离线开源图片编辑器，支持胶片模拟、颗粒与 RAW 编辑。",
+      "subtitle": "离线开源图片编辑器，支持胶片模拟、颗粒与 RAW 编辑。",
+      "iconURL": "https://raw.githubusercontent.com/TareqAmeer/Chroma-App/v1.2.11/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512%402x.png",
+      "downloadURL": "https://github.com/TareqAmeer/Chroma-App/releases/download/v1.2.11/Chromasmith.ipa",
+      "size": 41579319,
+      "category": "productivity",
+      "categoryName": "效率",
+      "repository": "https://github.com/TareqAmeer/Chroma-App",
+      "license": "GPL-3.0",
+      "releaseTag": "v1.2.11",
+      "stars": 76,
+      "downloads": 829,
+      "sha256": "dbec7c661198cb761ab8942ad5b09b07b21c4cb4ed11fb429021762f8b0517ba",
+      "versions": [
+        {
+          "version": "1.2.10",
+          "date": "2026-10-07T14:21:11Z",
+          "localizedDescription": "离线开源图片编辑器，支持胶片模拟、颗粒与 RAW 编辑。",
+          "downloadURL": "https://github.com/TareqAmeer/Chroma-App/releases/download/v1.2.11/Chromasmith.ipa",
+          "size": 41579319,
+          "minOSVersion": "15.0",
+          "buildVersion": "13"
+        }
+      ]
+    },
+    {
       "name": "KoreShelf",
       "bundleIdentifier": "io.github.gabrieletrovato01.koreshelf",
       "developerName": "GabrieleTrovato01",
@@ -1391,6 +1643,42 @@
           "size": 10301507,
           "minOSVersion": "14.0",
           "buildVersion": "4.0.0"
+        }
+      ]
+    },
+    {
+      "name": "GramX",
+      "bundleIdentifier": "dev.ragoose.gramx",
+      "developerName": "daveragos",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.1.0",
+      "versionDate": "2026-10-08T21:25:41Z",
+      "versionDescription": "分类：资讯\n开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。\n官方 Release：v1.1.0",
+      "localizedDescription": "开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。",
+      "subtitle": "开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。",
+      "iconURL": "https://raw.githubusercontent.com/daveragos/gramx/v1.1.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "downloadURL": "https://github.com/daveragos/gramx/releases/download/v1.1.0/gramx-1.1.0.ipa",
+      "size": 23791083,
+      "category": "news",
+      "categoryName": "资讯",
+      "repository": "https://github.com/daveragos/gramx",
+      "license": "Apache-2.0",
+      "releaseTag": "v1.1.0",
+      "stars": 74,
+      "downloads": 587,
+      "sha256": "4e25668034c7aab9cadd4597742a6ca258a1129b7ab1f1f1debd0fc1ec0b481b",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-10-08T21:25:41Z",
+          "localizedDescription": "开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。",
+          "downloadURL": "https://github.com/daveragos/gramx/releases/download/v1.1.0/gramx-1.1.0.ipa",
+          "size": 23791083,
+          "minOSVersion": "15.0",
+          "buildVersion": "3"
         }
       ]
     },
@@ -1575,6 +1863,78 @@
       ]
     },
     {
+      "name": "HA Dashboard",
+      "bundleIdentifier": "com.hadashboard.app",
+      "developerName": "ha-dashboard",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.4.2",
+      "versionDate": "2026-12-29T10:20:46Z",
+      "versionDescription": "分类：生活\n面向较旧 iPad 的 Home Assistant 控制面板；仅用于自己的智能家居，不保证新版系统兼容。\n官方 Release：v1.4.2",
+      "localizedDescription": "面向较旧 iPad 的 Home Assistant 控制面板；仅用于自己的智能家居，不保证新版系统兼容。",
+      "subtitle": "面向较旧 iPad 的 Home Assistant 控制面板；仅用于自己的智能家居，不保证新版系统兼容。",
+      "iconURL": "https://raw.githubusercontent.com/ha-dashboard/ios-app/v1.4.2/HADashboard/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "downloadURL": "https://github.com/ha-dashboard/ios-app/releases/download/v1.4.2/HADashboard-1.4.2-universal-armv7-arm64.ipa",
+      "size": 3792129,
+      "category": "lifestyle",
+      "categoryName": "生活",
+      "repository": "https://github.com/ha-dashboard/ios-app",
+      "license": "Apache-2.0",
+      "releaseTag": "v1.4.2",
+      "stars": 44,
+      "downloads": 11,
+      "sha256": "6221cc3c2ec1968d8cea8613c6559e3186dceccb936df758486e328f3b4a4fd8",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-29T10:20:46Z",
+          "localizedDescription": "面向较旧 iPad 的 Home Assistant 控制面板；仅用于自己的智能家居，不保证新版系统兼容。",
+          "downloadURL": "https://github.com/ha-dashboard/ios-app/releases/download/v1.4.2/HADashboard-1.4.2-universal-armv7-arm64.ipa",
+          "size": 3792129,
+          "minOSVersion": "9.0",
+          "buildVersion": "408"
+        }
+      ]
+    },
+    {
+      "name": "ezBEQ",
+      "bundleIdentifier": "com.ezbeq.mobile",
+      "developerName": "3ll3d00d",
+      "type": 4,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "2.13.5",
+      "versionDate": "2026-11-22T21:39:19Z",
+      "versionDescription": "分类：实用工具\n自己的 ezBEQ 音频处理设备与服务器控制客户端。\n官方 Release：2.13.5",
+      "localizedDescription": "自己的 ezBEQ 音频处理设备与服务器控制客户端。",
+      "subtitle": "自己的 ezBEQ 音频处理设备与服务器控制客户端。",
+      "iconURL": "https://raw.githubusercontent.com/3ll3d00d/ezbeq/2.13.5/mobile/assets/icon.png",
+      "downloadURL": "https://github.com/3ll3d00d/ezbeq/releases/download/2.13.5/ezbeq-mobile-ios-unsigned.ipa",
+      "size": 11181071,
+      "category": "utilities",
+      "categoryName": "实用工具",
+      "repository": "https://github.com/3ll3d00d/ezbeq",
+      "license": "MIT",
+      "releaseTag": "2.13.5",
+      "stars": 35,
+      "downloads": 334,
+      "sha256": "42ff37a4b30a2eda20eda56685b6217047f2dfbd18da464471393c5e860f61aa",
+      "versions": [
+        {
+          "version": "2.13.5",
+          "date": "2026-11-22T21:39:19Z",
+          "localizedDescription": "自己的 ezBEQ 音频处理设备与服务器控制客户端。",
+          "downloadURL": "https://github.com/3ll3d00d/ezbeq/releases/download/2.13.5/ezbeq-mobile-ios-unsigned.ipa",
+          "size": 11181071,
+          "minOSVersion": "16.4",
+          "buildVersion": "1"
+        }
+      ]
+    },
+    {
       "name": "RouteLink",
       "bundleIdentifier": "io.github.tsix2019.routelink",
       "developerName": "tsix2019",
@@ -1607,6 +1967,78 @@
           "size": 22595795,
           "minOSVersion": "17.0",
           "buildVersion": "10200"
+        }
+      ]
+    },
+    {
+      "name": "Photos for Immich",
+      "bundleIdentifier": "com.ethwood.photos",
+      "developerName": "Arrnav",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "0.8.8",
+      "versionDate": "2026-12-23T09:51:08Z",
+      "versionDescription": "分类：效率\n基于 Immich 的个人相册浏览应用，使用自己的服务器。\n官方 Release：v0.8.8",
+      "localizedDescription": "基于 Immich 的个人相册浏览应用，使用自己的服务器。",
+      "subtitle": "基于 Immich 的个人相册浏览应用，使用自己的服务器。",
+      "iconURL": "https://raw.githubusercontent.com/Arrnav/photos-app/v0.8.8/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "downloadURL": "https://github.com/Arrnav/photos-app/releases/download/v0.8.8/Photos.ipa",
+      "size": 52842929,
+      "category": "productivity",
+      "categoryName": "效率",
+      "repository": "https://github.com/Arrnav/photos-app",
+      "license": "GPL-3.0",
+      "releaseTag": "v0.8.8",
+      "stars": 31,
+      "downloads": 67,
+      "sha256": "ee1ae060936e72a4f7cc269dfaeb722e641c94d9f9ba175246295445ca8ecf7d",
+      "versions": [
+        {
+          "version": "0.8.8",
+          "date": "2026-12-23T09:51:08Z",
+          "localizedDescription": "基于 Immich 的个人相册浏览应用，使用自己的服务器。",
+          "downloadURL": "https://github.com/Arrnav/photos-app/releases/download/v0.8.8/Photos.ipa",
+          "size": 52842929,
+          "minOSVersion": "18.0",
+          "buildVersion": "1"
+        }
+      ]
+    },
+    {
+      "name": "Peek",
+      "bundleIdentifier": "kim.jihwan.peek",
+      "developerName": "kimikr",
+      "type": 4,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "0.3.0",
+      "versionDate": "2026-11-19T22:26:03Z",
+      "versionDescription": "分类：开发与服务器\n用于在实际 iPhone 上查看 SwiftUI 开发预览的工具。\n官方 Release：v0.3.0",
+      "localizedDescription": "用于在实际 iPhone 上查看 SwiftUI 开发预览的工具。",
+      "subtitle": "用于在实际 iPhone 上查看 SwiftUI 开发预览的工具。",
+      "iconURL": "https://raw.githubusercontent.com/kimikr/peek/v0.3.0/host/AppIcon.png",
+      "downloadURL": "https://github.com/kimikr/peek/releases/download/v0.3.0/Peek-0.3.0.ipa",
+      "size": 905361,
+      "category": "developer",
+      "categoryName": "开发与服务器",
+      "repository": "https://github.com/kimikr/peek",
+      "license": "MIT",
+      "releaseTag": "v0.3.0",
+      "stars": 30,
+      "downloads": 226,
+      "sha256": "46e60265f47e4e99fd0c4f1781e70d1e007d8541489594e1a02ff5faa809c916",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "date": "2026-11-19T22:26:03Z",
+          "localizedDescription": "用于在实际 iPhone 上查看 SwiftUI 开发预览的工具。",
+          "downloadURL": "https://github.com/kimikr/peek/releases/download/v0.3.0/Peek-0.3.0.ipa",
+          "size": 905361,
+          "minOSVersion": "17.0",
+          "buildVersion": "8"
         }
       ]
     },
@@ -1647,6 +2079,42 @@
       ]
     },
     {
+      "name": "Pandy",
+      "bundleIdentifier": "io.github.gccammelli.pandy",
+      "developerName": "gccammelli",
+      "type": 4,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.5.11",
+      "versionDate": "2026-12-28T19:07:16Z",
+      "versionDescription": "分类：实用工具\n个人 Bambu 3D 打印机局域网管理客户端。\n官方 Release：v1.5.11",
+      "localizedDescription": "个人 Bambu 3D 打印机局域网管理客户端。",
+      "subtitle": "个人 Bambu 3D 打印机局域网管理客户端。",
+      "iconURL": "https://raw.githubusercontent.com/gccammelli/pandy/v1.5.11/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "downloadURL": "https://github.com/gccammelli/pandy/releases/download/v1.5.11/pandy.ipa",
+      "size": 17346060,
+      "category": "utilities",
+      "categoryName": "实用工具",
+      "repository": "https://github.com/gccammelli/pandy",
+      "license": "MIT",
+      "releaseTag": "v1.5.11",
+      "stars": 27,
+      "downloads": 7,
+      "sha256": "254e139316d60f00729ff4ee4e3bf15daf0dd979825befc12568e1430aae6247",
+      "versions": [
+        {
+          "version": "1.5.11",
+          "date": "2026-12-28T19:07:16Z",
+          "localizedDescription": "个人 Bambu 3D 打印机局域网管理客户端。",
+          "downloadURL": "https://github.com/gccammelli/pandy/releases/download/v1.5.11/pandy.ipa",
+          "size": 17346060,
+          "minOSVersion": "14.1",
+          "buildVersion": "1.5.11"
+        }
+      ]
+    },
+    {
       "name": "mLabeler",
       "bundleIdentifier": "pw.msan.mlabeler",
       "developerName": "Megageorgio",
@@ -1679,6 +2147,42 @@
           "size": 23671141,
           "minOSVersion": "15.0",
           "buildVersion": "259"
+        }
+      ]
+    },
+    {
+      "name": "Remmich",
+      "bundleIdentifier": "io.github.ender-wang.Remmich",
+      "developerName": "Ender-Wang",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.2.0",
+      "versionDate": "2026-12-29T12:23:29Z",
+      "versionDescription": "分类：效率\n只读 Immich 相册客户端，支持 iPhone 与 iPad。\n官方 Release：v1.2.0",
+      "localizedDescription": "只读 Immich 相册客户端，支持 iPhone 与 iPad。",
+      "subtitle": "只读 Immich 相册客户端，支持 iPhone 与 iPad。",
+      "iconURL": "https://raw.githubusercontent.com/Ender-Wang/Remmich/v1.2.0/.github/assets/sidestore-icon.png",
+      "downloadURL": "https://github.com/Ender-Wang/Remmich/releases/download/v1.2.0/Remmich-v1.2.0-unsigned.ipa",
+      "size": 26119983,
+      "category": "productivity",
+      "categoryName": "效率",
+      "repository": "https://github.com/Ender-Wang/Remmich",
+      "license": "GPL-3.0",
+      "releaseTag": "v1.2.0",
+      "stars": 22,
+      "downloads": 6,
+      "sha256": "221d8402efded1f486093613883eb0f594f4584298f7b70c1b649965289a35d4",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-29T12:23:29Z",
+          "localizedDescription": "只读 Immich 相册客户端，支持 iPhone 与 iPad。",
+          "downloadURL": "https://github.com/Ender-Wang/Remmich/releases/download/v1.2.0/Remmich-v1.2.0-unsigned.ipa",
+          "size": 26119983,
+          "minOSVersion": "26.6",
+          "buildVersion": "11"
         }
       ]
     },
@@ -1755,6 +2259,42 @@
       ]
     },
     {
+      "name": "YDrive",
+      "bundleIdentifier": "com.yigit.ydrive",
+      "developerName": "yigit4451",
+      "type": 2,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.0.5",
+      "versionDate": "2026-12-26T17:21:51Z",
+      "versionDescription": "分类：游戏／模拟器\nSEGA 掌机和主机模拟器，仅运行您有权使用的游戏文件。\n官方 Release：ios-v1.0.5",
+      "localizedDescription": "SEGA 掌机和主机模拟器，仅运行您有权使用的游戏文件。",
+      "subtitle": "SEGA 掌机和主机模拟器，仅运行您有权使用的游戏文件。",
+      "iconURL": "https://raw.githubusercontent.com/yigit4451/YDrive-Emulator/ios-v1.0.5/YDrive.iOS.Native/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
+      "downloadURL": "https://github.com/yigit4451/YDrive-Emulator/releases/download/ios-v1.0.5/YDrive-1.0.5.ipa",
+      "size": 6363351,
+      "category": "games",
+      "categoryName": "游戏／模拟器",
+      "repository": "https://github.com/yigit4451/YDrive-Emulator",
+      "license": "MIT",
+      "releaseTag": "ios-v1.0.5",
+      "stars": 14,
+      "downloads": 41,
+      "sha256": "e10b275c750a99778ac61ca113f36a47dd074ccb8393cb8a3b87fae86c4e7cc2",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "date": "2026-12-26T17:21:51Z",
+          "localizedDescription": "SEGA 掌机和主机模拟器，仅运行您有权使用的游戏文件。",
+          "downloadURL": "https://github.com/yigit4451/YDrive-Emulator/releases/download/ios-v1.0.5/YDrive-1.0.5.ipa",
+          "size": 6363351,
+          "minOSVersion": "26.0",
+          "buildVersion": "16"
+        }
+      ]
+    },
+    {
       "name": "Peerdeck",
       "bundleIdentifier": "dev.peerdeck.ios",
       "developerName": "xheiop",
@@ -1792,6 +2332,6 @@
     }
   ],
   "news": [],
-  "updatedAt": "2026-12-30T01:56:30+08:00",
-  "Time": "2026-12-30 01:56:30"
+  "updatedAt": "2026-12-30T02:02:17+08:00",
+  "Time": "2026-12-30 02:02:17"
 }

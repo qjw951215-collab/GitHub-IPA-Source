@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-30T01:56:30+08:00",
-  "verifiedCount": 49,
-  "checkedThisRun": 49,
-  "fullInspections": 29,
-  "deepDownloadedBytes": 1200798273,
+  "checkedAt": "2026-12-30T02:02:17+08:00",
+  "verifiedCount": 64,
+  "checkedThisRun": 64,
+  "fullInspections": 16,
+  "deepDownloadedBytes": 263658385,
   "deferredCount": 0,
   "apps": {
     "com.utmapp.UTM-SE": {
@@ -27,7 +27,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:18+00:00"
+      "checkedAt": "2026-12-29T18:00:35+00:00"
     },
     "com.utmapp.UTM-Remote": {
       "stamp": [
@@ -50,7 +50,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:19+00:00"
+      "checkedAt": "2026-12-29T18:00:36+00:00"
     },
     "org.ppsspp.ppsspp": {
       "stamp": [
@@ -73,7 +73,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:20+00:00"
+      "checkedAt": "2026-12-29T18:00:38+00:00"
     },
     "com.rileytestut.Delta": {
       "stamp": [
@@ -96,7 +96,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:21+00:00"
+      "checkedAt": "2026-12-29T18:00:39+00:00"
     },
     "thewonderofyou.Feather": {
       "stamp": [
@@ -119,7 +119,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:21+00:00"
+      "checkedAt": "2026-12-29T18:00:41+00:00"
     },
     "xyz.shameful.Harbour": {
       "stamp": [
@@ -142,7 +142,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:22+00:00"
+      "checkedAt": "2026-12-29T18:00:42+00:00"
     },
     "com.xitrix.iTorrent2": {
       "stamp": [
@@ -165,7 +165,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:23+00:00"
+      "checkedAt": "2026-12-29T18:00:44+00:00"
     },
     "stream.yattee.app": {
       "stamp": [
@@ -188,7 +188,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:24+00:00"
+      "checkedAt": "2026-12-29T18:00:45+00:00"
     },
     "com.xiaoshen.pakeplus.ios": {
       "stamp": [
@@ -211,7 +211,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:25+00:00"
+      "checkedAt": "2026-12-29T18:00:46+00:00"
     },
     "com.rileytestut.AltStore": {
       "stamp": [
@@ -234,7 +234,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:26+00:00"
+      "checkedAt": "2026-12-29T18:00:47+00:00"
     },
     "com.lollipopkit.toolbox": {
       "stamp": [
@@ -271,7 +271,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:27+00:00"
+      "checkedAt": "2026-12-29T18:00:49+00:00"
     },
     "thebaselab.VS-Code": {
       "stamp": [
@@ -303,7 +303,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:28+00:00"
+      "checkedAt": "2026-12-29T18:00:50+00:00"
     },
     "app.aidoku.Aidoku": {
       "stamp": [
@@ -338,7 +338,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:29+00:00"
+      "checkedAt": "2026-12-29T18:00:52+00:00"
     },
     "nl.jknaapen.fladder": {
       "stamp": [
@@ -368,7 +368,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:30+00:00"
+      "checkedAt": "2026-12-29T18:00:54+00:00"
     },
     "com.weiranzhang.Hackers": {
       "stamp": [
@@ -400,7 +400,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:31+00:00"
+      "checkedAt": "2026-12-29T18:00:55+00:00"
     },
     "com.g8row.photosbackup": {
       "stamp": [
@@ -436,7 +436,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:32+00:00"
+      "checkedAt": "2026-12-29T18:00:56+00:00"
     },
     "MikeMichael225.qBitControl": {
       "stamp": [
@@ -463,7 +463,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:33+00:00"
+      "checkedAt": "2026-12-29T18:00:58+00:00"
     },
     "com.epiboly.legado": {
       "stamp": [
@@ -496,7 +496,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:34+00:00"
+      "checkedAt": "2026-12-29T18:00:59+00:00"
     },
     "com.github.cyrilpeng.veneranext": {
       "stamp": [
@@ -526,7 +526,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:35+00:00"
+      "checkedAt": "2026-12-29T18:01:01+00:00"
     },
     "com.suwayomi.tachideskSorayomi": {
       "stamp": [
@@ -559,40 +559,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:36+00:00"
-    },
-    "tv.bangumi.czy0729": {
-      "stamp": [
-        824191649,
-        "2026-12-02T21:32:56Z",
-        "86cf59dcc8d82f3ce5a4fc9448c01ef35f2116d9847a87445832f08d9d18a336",
-        30154735
-      ],
-      "inspection": {
-        "bundleIdentifier": "tv.bangumi.czy0729",
-        "version": "8.42.4",
-        "buildVersion": "1",
-        "minOSVersion": "16.4",
-        "sha256": "86cf59dcc8d82f3ce5a4fc9448c01ef35f2116d9847a87445832f08d9d18a336",
-        "size": 30154735,
-        "privacyKeys": [
-          "NSCalendarsFullAccessUsageDescription",
-          "NSCalendarsUsageDescription",
-          "NSLocalNetworkUsageDescription",
-          "NSRemindersFullAccessUsageDescription",
-          "NSRemindersUsageDescription"
-        ],
-        "backgroundModes": [],
-        "extensionPoints": [],
-        "containsConfigurationProfiles": false
-      },
-      "wire": {
-        "http": 206,
-        "bytes": 30154735,
-        "zipMagic": true
-      },
-      "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:38+00:00"
+      "checkedAt": "2026-12-29T18:01:02+00:00"
     },
     "io.ssttkkl.mahjongutils.app.mahjongutils": {
       "stamp": [
@@ -621,7 +588,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:40+00:00"
+      "checkedAt": "2026-12-29T18:01:03+00:00"
     },
     "me.goduni.unissh": {
       "stamp": [
@@ -648,7 +615,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:42+00:00"
+      "checkedAt": "2026-12-29T18:01:05+00:00"
     },
     "com.termoso.ios": {
       "stamp": [
@@ -677,7 +644,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:43+00:00"
+      "checkedAt": "2026-12-29T18:01:06+00:00"
     },
     "io.github.tsix2019.routelink": {
       "stamp": [
@@ -712,7 +679,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:44+00:00"
+      "checkedAt": "2026-12-29T18:01:08+00:00"
     },
     "com.cosmonautical.jellify": {
       "stamp": [
@@ -746,7 +713,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:46+00:00"
+      "checkedAt": "2026-12-29T18:01:09+00:00"
     },
     "com.nohitdev.minidisc": {
       "stamp": [
@@ -781,7 +748,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:47+00:00"
+      "checkedAt": "2026-12-29T18:01:11+00:00"
     },
     "com.aura.goldian": {
       "stamp": [
@@ -818,7 +785,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:49+00:00"
+      "checkedAt": "2026-12-29T18:01:12+00:00"
     },
     "com.juananzzz.resonus": {
       "stamp": [
@@ -855,7 +822,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:50+00:00"
+      "checkedAt": "2026-12-29T18:01:13+00:00"
     },
     "com.audionplayer.audion": {
       "stamp": [
@@ -889,7 +856,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:52+00:00"
+      "checkedAt": "2026-12-29T18:01:15+00:00"
     },
     "com.yalkhodary.shaghal": {
       "stamp": [
@@ -922,7 +889,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:54+00:00"
+      "checkedAt": "2026-12-29T18:01:16+00:00"
     },
     "org.moonfin.app": {
       "stamp": [
@@ -963,7 +930,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:57+00:00"
+      "checkedAt": "2026-12-29T18:01:18+00:00"
     },
     "com.edde746.plezy": {
       "stamp": [
@@ -998,7 +965,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:55:59+00:00"
+      "checkedAt": "2026-12-29T18:01:19+00:00"
     },
     "dev.peerdeck.ios": {
       "stamp": [
@@ -1029,7 +996,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:00+00:00"
+      "checkedAt": "2026-12-29T18:01:21+00:00"
     },
     "com.example.RawLab": {
       "stamp": [
@@ -1062,7 +1029,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:03+00:00"
+      "checkedAt": "2026-12-29T18:01:22+00:00"
     },
     "pw.msan.mlabeler": {
       "stamp": [
@@ -1092,7 +1059,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:04+00:00"
+      "checkedAt": "2026-12-29T18:01:24+00:00"
     },
     "com.huacnlee.omasend": {
       "stamp": [
@@ -1121,7 +1088,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:06+00:00"
+      "checkedAt": "2026-12-29T18:01:25+00:00"
     },
     "com.gigaionllc.airclone": {
       "stamp": [
@@ -1154,7 +1121,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:08+00:00"
+      "checkedAt": "2026-12-29T18:01:26+00:00"
     },
     "app.yuyue.Yuyue": {
       "stamp": [
@@ -1189,7 +1156,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:11+00:00"
+      "checkedAt": "2026-12-29T18:01:28+00:00"
     },
     "com.raydon.Jerreader": {
       "stamp": [
@@ -1216,7 +1183,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:13+00:00"
+      "checkedAt": "2026-12-29T18:01:29+00:00"
     },
     "io.github.gabrieletrovato01.koreshelf": {
       "stamp": [
@@ -1243,7 +1210,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:14+00:00"
+      "checkedAt": "2026-12-29T18:01:31+00:00"
     },
     "app.suyun3.test": {
       "stamp": [
@@ -1270,7 +1237,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:16+00:00"
+      "checkedAt": "2026-12-29T18:01:32+00:00"
     },
     "io.github.ankibase": {
       "stamp": [
@@ -1297,7 +1264,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:18+00:00"
+      "checkedAt": "2026-12-29T18:01:34+00:00"
     },
     "com.macrohardtodo.app": {
       "stamp": [
@@ -1332,7 +1299,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:19+00:00"
+      "checkedAt": "2026-12-29T18:01:35+00:00"
     },
     "dev.zcashflow.app": {
       "stamp": [
@@ -1363,7 +1330,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:21+00:00"
+      "checkedAt": "2026-12-29T18:01:36+00:00"
     },
     "com.jevon.pocket8": {
       "stamp": [
@@ -1394,7 +1361,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:21+00:00"
+      "checkedAt": "2026-12-29T18:01:37+00:00"
     },
     "com.minh-ton.Reynard": {
       "stamp": [
@@ -1435,7 +1402,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:24+00:00"
+      "checkedAt": "2026-12-29T18:01:39+00:00"
     },
     "com.opend2k.app": {
       "stamp": [
@@ -1466,7 +1433,7 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:27+00:00"
+      "checkedAt": "2026-12-29T18:01:41+00:00"
     },
     "sh.mateo.empo": {
       "stamp": [
@@ -1501,7 +1468,510 @@
         "zipMagic": true
       },
       "iconHTTP": 206,
-      "checkedAt": "2026-12-29T17:56:30+00:00"
+      "checkedAt": "2026-12-29T18:01:42+00:00"
+    },
+    "tv.bangumi.czy0729": {
+      "stamp": [
+        824191649,
+        "2026-12-02T21:32:56Z",
+        "86cf59dcc8d82f3ce5a4fc9448c01ef35f2116d9847a87445832f08d9d18a336",
+        30154735
+      ],
+      "inspection": {
+        "bundleIdentifier": "tv.bangumi.czy0729",
+        "version": "8.42.4",
+        "buildVersion": "1",
+        "minOSVersion": "16.4",
+        "sha256": "86cf59dcc8d82f3ce5a4fc9448c01ef35f2116d9847a87445832f08d9d18a336",
+        "size": 30154735,
+        "privacyKeys": [
+          "NSCalendarsFullAccessUsageDescription",
+          "NSCalendarsUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSRemindersFullAccessUsageDescription",
+          "NSRemindersUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 30154735,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:01:44+00:00"
+    },
+    "com.blockdrop.game": {
+      "stamp": [
+        924979994,
+        "2026-12-23T01:16:32Z",
+        "674d348c537b8e2daec6c4903d3f424c838644345cc783616739b38273fe4109",
+        12273809
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.blockdrop.game",
+        "version": "1.0.83",
+        "buildVersion": "80",
+        "minOSVersion": "15.0",
+        "sha256": "674d348c537b8e2daec6c4903d3f424c838644345cc783616739b38273fe4109",
+        "size": 12273809,
+        "privacyKeys": [
+          "NSCameraUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 12273809,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:01:48+00:00"
+    },
+    "io.github.fzn0x.getman": {
+      "stamp": [
+        859942190,
+        "2026-12-10T10:54:19Z",
+        "f5bf45cead2bf28d92625acd07519201a545e7eaf492389a860c823d57eec7f5",
+        10016618
+      ],
+      "inspection": {
+        "bundleIdentifier": "io.github.fzn0x.getman",
+        "version": "1.0.0",
+        "buildVersion": "1.0.0",
+        "minOSVersion": "15.0",
+        "sha256": "f5bf45cead2bf28d92625acd07519201a545e7eaf492389a860c823d57eec7f5",
+        "size": 10016618,
+        "privacyKeys": [],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 10016618,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:01:50+00:00"
+    },
+    "kim.jihwan.peek": {
+      "stamp": [
+        769502031,
+        "2026-11-19T22:26:02Z",
+        "46e60265f47e4e99fd0c4f1781e70d1e007d8541489594e1a02ff5faa809c916",
+        905361
+      ],
+      "inspection": {
+        "bundleIdentifier": "kim.jihwan.peek",
+        "version": "0.3.0",
+        "buildVersion": "8",
+        "minOSVersion": "17.0",
+        "sha256": "46e60265f47e4e99fd0c4f1781e70d1e007d8541489594e1a02ff5faa809c916",
+        "size": 905361,
+        "privacyKeys": [
+          "NSLocalNetworkUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 905361,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:01:52+00:00"
+    },
+    "org.homeroll.app": {
+      "stamp": [
+        948897005,
+        "2026-12-26T22:13:03Z",
+        "fc57198156cddaaee66c380c23f4838aa77bac834105a4587f2274ed4139cbec",
+        3246958
+      ],
+      "inspection": {
+        "bundleIdentifier": "org.homeroll.app",
+        "version": "1.0.38",
+        "buildVersion": "39",
+        "minOSVersion": "26.0",
+        "sha256": "fc57198156cddaaee66c380c23f4838aa77bac834105a4587f2274ed4139cbec",
+        "size": 3246958,
+        "privacyKeys": [
+          "NSFaceIDUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryAddUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "fetch",
+          "processing"
+        ],
+        "extensionPoints": [
+          "com.apple.share-services",
+          "com.apple.widgetkit-extension"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 3246958,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:01:54+00:00"
+    },
+    "com.ethwood.photos": {
+      "stamp": [
+        927143663,
+        "2026-12-23T09:51:07Z",
+        "ee1ae060936e72a4f7cc269dfaeb722e641c94d9f9ba175246295445ca8ecf7d",
+        52842929
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.ethwood.photos",
+        "version": "0.8.8",
+        "buildVersion": "1",
+        "minOSVersion": "18.0",
+        "sha256": "ee1ae060936e72a4f7cc269dfaeb722e641c94d9f9ba175246295445ca8ecf7d",
+        "size": 52842929,
+        "privacyKeys": [
+          "NSFaceIDUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryAddUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "fetch",
+          "processing"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 52842929,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:01:57+00:00"
+    },
+    "io.github.ender-wang.Remmich": {
+      "stamp": [
+        964944910,
+        "2026-12-29T12:23:01Z",
+        "221d8402efded1f486093613883eb0f594f4584298f7b70c1b649965289a35d4",
+        26119983
+      ],
+      "inspection": {
+        "bundleIdentifier": "io.github.ender-wang.Remmich",
+        "version": "1.2.0",
+        "buildVersion": "11",
+        "minOSVersion": "26.6",
+        "sha256": "221d8402efded1f486093613883eb0f594f4584298f7b70c1b649965289a35d4",
+        "size": 26119983,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio",
+          "fetch",
+          "processing"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 26119983,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:01:59+00:00"
+    },
+    "com.tareq.chromasmith": {
+      "stamp": [
+        618917807,
+        "2026-10-07T14:21:10Z",
+        "dbec7c661198cb761ab8942ad5b09b07b21c4cb4ed11fb429021762f8b0517ba",
+        41579319
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.tareq.chromasmith",
+        "version": "1.2.10",
+        "buildVersion": "13",
+        "minOSVersion": "15.0",
+        "sha256": "dbec7c661198cb761ab8942ad5b09b07b21c4cb4ed11fb429021762f8b0517ba",
+        "size": 41579319,
+        "privacyKeys": [
+          "NSPhotoLibraryAddUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [
+          "com.apple.share-services"
+        ],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 41579319,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:02:01+00:00"
+    },
+    "com.obsidianirc.dev": {
+      "stamp": [
+        879187023,
+        "2026-12-14T10:50:20Z",
+        "e6808bf01fb00506c749f0d93e2fd7a5e2dc619853fee85c8c751ca48a6e2616",
+        11804928
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.obsidianirc.dev",
+        "version": "0.4.3",
+        "buildVersion": "0.3.3",
+        "minOSVersion": "16.0",
+        "sha256": "e6808bf01fb00506c749f0d93e2fd7a5e2dc619853fee85c8c751ca48a6e2616",
+        "size": 11804928,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSLocationWhenInUseUsageDescription",
+          "NSMicrophoneUsageDescription"
+        ],
+        "backgroundModes": [
+          "audio",
+          "fetch"
+        ],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 11804928,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:02:03+00:00"
+    },
+    "dev.ragoose.gramx": {
+      "stamp": [
+        623051785,
+        "2026-10-08T21:25:31Z",
+        "4e25668034c7aab9cadd4597742a6ca258a1129b7ab1f1f1debd0fc1ec0b481b",
+        23791083
+      ],
+      "inspection": {
+        "bundleIdentifier": "dev.ragoose.gramx",
+        "version": "1.1.0",
+        "buildVersion": "3",
+        "minOSVersion": "15.0",
+        "sha256": "4e25668034c7aab9cadd4597742a6ca258a1129b7ab1f1f1debd0fc1ec0b481b",
+        "size": 23791083,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSLocationWhenInUseUsageDescription",
+          "NSMicrophoneUsageDescription",
+          "NSPhotoLibraryUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 23791083,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:02:05+00:00"
+    },
+    "dev.jotalac.git-writer": {
+      "stamp": [
+        906524025,
+        "2026-12-19T15:28:49Z",
+        "3ffcf0fb6655faf5cc26e7212395ff2f76b2c977c5154ef63a589cffe41f3207",
+        35586279
+      ],
+      "inspection": {
+        "bundleIdentifier": "dev.jotalac.git-writer",
+        "version": "1.2.6",
+        "buildVersion": "1.2.6",
+        "minOSVersion": "18.2",
+        "sha256": "3ffcf0fb6655faf5cc26e7212395ff2f76b2c977c5154ef63a589cffe41f3207",
+        "size": 35586279,
+        "privacyKeys": [],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 35586279,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:02:08+00:00"
+    },
+    "com.hadashboard.app": {
+      "stamp": [
+        964363881,
+        "2026-12-29T10:20:46Z",
+        "6221cc3c2ec1968d8cea8613c6559e3186dceccb936df758486e328f3b4a4fd8",
+        3792129
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.hadashboard.app",
+        "version": "1.4.2",
+        "buildVersion": "408",
+        "minOSVersion": "9.0",
+        "sha256": "6221cc3c2ec1968d8cea8613c6559e3186dceccb936df758486e328f3b4a4fd8",
+        "size": 3792129,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription",
+          "NSMicrophoneUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 3792129,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:02:10+00:00"
+    },
+    "io.github.gccammelli.pandy": {
+      "stamp": [
+        960345968,
+        "2026-12-28T19:07:15Z",
+        "254e139316d60f00729ff4ee4e3bf15daf0dd979825befc12568e1430aae6247",
+        17346060
+      ],
+      "inspection": {
+        "bundleIdentifier": "io.github.gccammelli.pandy",
+        "version": "1.5.11",
+        "buildVersion": "1.5.11",
+        "minOSVersion": "14.1",
+        "sha256": "254e139316d60f00729ff4ee4e3bf15daf0dd979825befc12568e1430aae6247",
+        "size": 17346060,
+        "privacyKeys": [
+          "NSLocalNetworkUsageDescription",
+          "NSPhotoLibraryAddUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 17346060,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:02:12+00:00"
+    },
+    "com.ezbeq.mobile": {
+      "stamp": [
+        780573311,
+        "2026-11-22T21:50:42Z",
+        "42ff37a4b30a2eda20eda56685b6217047f2dfbd18da464471393c5e860f61aa",
+        11181071
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.ezbeq.mobile",
+        "version": "2.13.5",
+        "buildVersion": "1",
+        "minOSVersion": "16.4",
+        "sha256": "42ff37a4b30a2eda20eda56685b6217047f2dfbd18da464471393c5e860f61aa",
+        "size": 11181071,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSMicrophoneUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 11181071,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:02:13+00:00"
+    },
+    "com.yigit.ydrive": {
+      "stamp": [
+        947676695,
+        "2026-12-26T17:21:50Z",
+        "e10b275c750a99778ac61ca113f36a47dd074ccb8393cb8a3b87fae86c4e7cc2",
+        6363351
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.yigit.ydrive",
+        "version": "1.0.5",
+        "buildVersion": "16",
+        "minOSVersion": "26.0",
+        "sha256": "e10b275c750a99778ac61ca113f36a47dd074ccb8393cb8a3b87fae86c4e7cc2",
+        "size": 6363351,
+        "privacyKeys": [
+          "NSPhotoLibraryAddUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 6363351,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:02:15+00:00"
+    },
+    "dev.pepotech.pepomote": {
+      "stamp": [
+        586554639,
+        "2026-09-24T18:26:12Z",
+        "466d3d5a835f014b1731ca28b26c04439609960f3d97873bdbf7ae75c433ba4c",
+        1221907
+      ],
+      "inspection": {
+        "bundleIdentifier": "dev.pepotech.pepomote",
+        "version": "1.13.3",
+        "buildVersion": "22",
+        "minOSVersion": "15.0",
+        "sha256": "466d3d5a835f014b1731ca28b26c04439609960f3d97873bdbf7ae75c433ba4c",
+        "size": 1221907,
+        "privacyKeys": [
+          "NSCameraUsageDescription",
+          "NSLocalNetworkUsageDescription"
+        ],
+        "backgroundModes": [],
+        "extensionPoints": [],
+        "containsConfigurationProfiles": false
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 1221907,
+        "zipMagic": true
+      },
+      "iconHTTP": 206,
+      "checkedAt": "2026-12-29T18:02:17+00:00"
     }
   },
   "errors": [
