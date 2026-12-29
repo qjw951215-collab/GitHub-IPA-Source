@@ -41,3 +41,16 @@ Feather / 支持传统 AltStore JSON 格式的工具也可尝试添加同一地�
 软件及图标版权归各自上游维护者。索引仅引用公开 Release 下载和原始图标地址，许可与代码在每条的 repository/license 字段。项目不储存或分发二次加工的 IPA 文件。任何下载仍需遵守上游许可和当地法律。所有源网址都不是 Apple 或 GitHub 官方商店，本项目没有获得这些公司背书。请自行核对上游权限说明并只使用你有权使用的应用、证书和内容。
 
 软件源兼容性需要在实际 iPhone 客户端最终确认，本仓库不会冒充已经完成实体设备安装测试。
+
+## 支持项目 / Support this project
+
+如果这个项目为你节省了时间、解决了实际问题，欢迎自愿请维护者喝杯咖啡，支持项目后续工作，包括官方 IPA 发现、来源校验、下载检查与软件源维护。每一份鼓励都能让持续维护多一份动力。
+
+| 支付宝 | 微信支付 |
+| :---: | :---: |
+| <a href="https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/alipay.jpg"><img src="https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/alipay.jpg" alt="支付宝自愿赞赏二维码" width="180"></a> | <a href="https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/wechat.jpg"><img src="https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/wechat.jpg" alt="微信自愿赞赏二维码" width="180"></a> |
+| [查看原图](https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/alipay.jpg) | [查看原图](https://raw.githubusercontent.com/qjw951215-collab/Solar-Multi-Model-MCP/main/docs/assets/support/wechat.jpg) |
+
+**赞赏完全自愿。** 本仓库现有免费功能和使用方式保持不变，是否赞赏不影响下载、订阅或更新，也不承诺额外服务。感谢每一位使用、反馈和支持此项目的朋友！
+
+欢迎 Star 或通过 [Issues](https://github.com/qjw951215-collab/GitHub-IPA-Source/issues) 提交问题；请不要附上账号、密码或私有订阅地址。
