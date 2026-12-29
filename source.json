@@ -22,6 +22,12 @@
       "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
       "size": 237418770,
       "category": "utilities",
+      "repository": "https://github.com/utmapp/UTM",
+      "license": "Apache-2.0",
+      "releaseTag": "v5.0.9-2",
+      "stars": 37684,
+      "downloads": 12693,
+      "sha256": "cb640d26b6edf710ef2469c05d88b3a19225ff3a3169fa7a966bd2031fe10330",
       "versions": [
         {
           "version": "5.0.9",
@@ -29,15 +35,10 @@
           "localizedDescription": "在 iPhone/iPad 上模拟电脑系统，无需 JIT 的 SE 版本。",
           "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-SE.ipa",
           "size": 237418770,
-          "minOSVersion": "15.0"
+          "minOSVersion": "15.0",
+          "buildVersion": "132"
         }
-      ],
-      "repository": "https://github.com/utmapp/UTM",
-      "license": "Apache-2.0",
-      "releaseTag": "v5.0.9-2",
-      "stars": 37684,
-      "downloads": 12693,
-      "sha256": "cb640d26b6edf710ef2469c05d88b3a19225ff3a3169fa7a966bd2031fe10330"
+      ]
     },
     {
       "name": "UTM Remote",
@@ -54,52 +55,23 @@
       "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-Remote.ipa",
       "size": 37685697,
       "category": "utilities",
+      "repository": "https://github.com/utmapp/UTM",
+      "license": "Apache-2.0",
+      "releaseTag": "v5.0.9-2",
+      "stars": 37684,
+      "downloads": 1050,
+      "sha256": "1b0911ebb7675312518c6e592a9d8d478688f893b5d500125ed2d5d434f69c0b",
       "versions": [
         {
           "version": "5.0.9",
           "date": "2026-11-18T09:03:04Z",
           "localizedDescription": "远程访问并控制兼容的 UTM 虚拟机。",
           "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM-Remote.ipa",
-          "size": 37685697
+          "size": 37685697,
+          "minOSVersion": "15.0",
+          "buildVersion": "132"
         }
-      ],
-      "repository": "https://github.com/utmapp/UTM",
-      "license": "Apache-2.0",
-      "releaseTag": "v5.0.9-2",
-      "stars": 37684,
-      "downloads": 1050,
-      "sha256": "1b0911ebb7675312518c6e592a9d8d478688f893b5d500125ed2d5d434f69c0b"
-    },
-    {
-      "name": "PPSSPP",
-      "bundleIdentifier": "org.ppsspp.ppsspp-free",
-      "developerName": "Henrik Rydgård",
-      "type": 1,
-      "lock": 0,
-      "version": "2.0.2",
-      "versionDate": "2026-12-22T18:07:30Z",
-      "versionDescription": "开源 PSP 游戏模拟器。仅供运行您有权使用的游戏文件，不包含游戏 ROM。",
-      "localizedDescription": "开源 PSP 游戏模拟器。仅供运行您有权使用的游戏文件，不包含游戏 ROM。",
-      "subtitle": "开源 PSP 游戏模拟器。仅供运行您有权使用的游戏文件，不包含游戏 ROM。",
-      "iconURL": "https://raw.githubusercontent.com/hrydgard/ppsspp/v2.0.2/ios/assets.xcassets/AppIcon.appiconset/icon_backfill_1024.png",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
-      "size": 20556282,
-      "category": "games",
-      "versions": [
-        {
-          "version": "2.0.2",
-          "date": "2026-12-22T18:07:30Z",
-          "localizedDescription": "开源 PSP 游戏模拟器。仅供运行您有权使用的游戏文件，不包含游戏 ROM。",
-          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
-          "size": 20556282
-        }
-      ],
-      "repository": "https://github.com/hrydgard/ppsspp",
-      "license": "GPL-2.0",
-      "releaseTag": "v2.0.2",
-      "stars": 15427,
-      "downloads": 2483,
-      "sha256": "01e05af4df05fe720560fd1de9c3044daaac49a4dd2cb26a4556805d6e5d0c11"
+      ]
     },
     {
       "name": "Delta",
@@ -116,6 +88,12 @@
       "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
       "size": 87734964,
       "category": "games",
+      "repository": "https://github.com/rileytestut/Delta",
+      "license": "AGPL-3.0",
+      "releaseTag": "v1.6",
+      "stars": 6346,
+      "downloads": 80309,
+      "sha256": "2e41f24f617b2e73618b786efadfd9d27a9c9de119e6576caa4b51dd36c2d07e",
       "versions": [
         {
           "version": "1.6",
@@ -123,15 +101,10 @@
           "localizedDescription": "经典游戏模拟器，支持多个平台。仅运行您有权使用的游戏文件。",
           "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
           "size": 87734964,
-          "minOSVersion": "14.0"
+          "minOSVersion": "14.0",
+          "buildVersion": "102"
         }
-      ],
-      "repository": "https://github.com/rileytestut/Delta",
-      "license": "AGPL-3.0",
-      "releaseTag": "v1.6",
-      "stars": 6346,
-      "downloads": 80308,
-      "sha256": null
+      ]
     },
     {
       "name": "Feather",
@@ -139,7 +112,7 @@
       "developerName": "Samara",
       "type": 1,
       "lock": 0,
-      "version": "2.10.1",
+      "version": "2.10.0",
       "versionDate": "2026-12-09T05:49:34Z",
       "versionDescription": "使用合法 Apple 开发者证书的开源 iOS 应用管理与签名工具。",
       "localizedDescription": "使用合法 Apple 开发者证书的开源 iOS 应用管理与签名工具。",
@@ -148,21 +121,23 @@
       "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
       "size": 14207944,
       "category": "utilities",
-      "versions": [
-        {
-          "version": "2.10.1",
-          "date": "2026-12-09T05:49:34Z",
-          "localizedDescription": "使用合法 Apple 开发者证书的开源 iOS 应用管理与签名工具。",
-          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
-          "size": 14207944
-        }
-      ],
       "repository": "https://github.com/claration/feather",
       "license": "GPL-3.0",
       "releaseTag": "v2.10.1",
       "stars": 5522,
       "downloads": 28623,
-      "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d"
+      "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
+      "versions": [
+        {
+          "version": "2.10.0",
+          "date": "2026-12-09T05:49:34Z",
+          "localizedDescription": "使用合法 Apple 开发者证书的开源 iOS 应用管理与签名工具。",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "minOSVersion": "16.0",
+          "buildVersion": "2.10.0"
+        }
+      ]
     },
     {
       "name": "Yattee",
@@ -179,6 +154,12 @@
       "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
       "size": 20792685,
       "category": "entertainment",
+      "repository": "https://github.com/yattee/yattee",
+      "license": "AGPL-3.0",
+      "releaseTag": "v1.5.1",
+      "stars": 3894,
+      "downloads": 13954,
+      "sha256": "92523775ad4b7c114ab79a23cf150d86cc5dc59a16f9006e6a4c31d8c463a589",
       "versions": [
         {
           "version": "1.5.1",
@@ -186,15 +167,10 @@
           "localizedDescription": "开源视频播放器，支持本地文件及兼容媒体服务器。",
           "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
           "size": 20792685,
-          "minOSVersion": "14.0"
+          "minOSVersion": "14.0",
+          "buildVersion": "174"
         }
-      ],
-      "repository": "https://github.com/yattee/yattee",
-      "license": "AGPL-3.0",
-      "releaseTag": "v1.5.1",
-      "stars": 3894,
-      "downloads": 13954,
-      "sha256": null
+      ]
     },
     {
       "name": "iTorrent",
@@ -211,6 +187,12 @@
       "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
       "size": 25073464,
       "category": "utilities",
+      "repository": "https://github.com/XITRIX/iTorrent",
+      "license": "MIT",
+      "releaseTag": "v2.3.0-1",
+      "stars": 3475,
+      "downloads": 14915,
+      "sha256": "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721",
       "versions": [
         {
           "version": "2.3.0",
@@ -218,15 +200,10 @@
           "localizedDescription": "开源 BitTorrent 客户端，可用于您有权下载或分享的文件。",
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
           "size": 25073464,
-          "minOSVersion": "16.0"
+          "minOSVersion": "16.0",
+          "buildVersion": "1"
         }
-      ],
-      "repository": "https://github.com/XITRIX/iTorrent",
-      "license": "MIT",
-      "releaseTag": "v2.3.0-1",
-      "stars": 3475,
-      "downloads": 14915,
-      "sha256": "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721"
+      ]
     },
     {
       "name": "Harbour",
@@ -243,6 +220,12 @@
       "downloadURL": "https://github.com/rrroyal/Harbour/releases/download/v4.2.9/Harbour-v4.2.9-63.ipa",
       "size": 8552473,
       "category": "developer",
+      "repository": "https://github.com/rrroyal/Harbour",
+      "license": "AGPL-3.0",
+      "releaseTag": "v4.2.9",
+      "stars": 774,
+      "downloads": 1334,
+      "sha256": "544e103224fc35508639f9cb75efbf2e8118e3d2e2e7eef115e65c3520d38482",
       "versions": [
         {
           "version": "4.2.9",
@@ -250,15 +233,10 @@
           "localizedDescription": "Docker 与 Portainer 容器管理客户端。",
           "downloadURL": "https://github.com/rrroyal/Harbour/releases/download/v4.2.9/Harbour-v4.2.9-63.ipa",
           "size": 8552473,
-          "minOSVersion": "18.0"
+          "minOSVersion": "18.0",
+          "buildVersion": "63"
         }
-      ],
-      "repository": "https://github.com/rrroyal/Harbour",
-      "license": "AGPL-3.0",
-      "releaseTag": "v4.2.9",
-      "stars": 774,
-      "downloads": 1334,
-      "sha256": "544e103224fc35508639f9cb75efbf2e8118e3d2e2e7eef115e65c3520d38482"
+      ]
     }
   ],
   "news": []

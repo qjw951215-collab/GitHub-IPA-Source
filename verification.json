@@ -1,6 +1,165 @@
 {
-  "verifiedCount": 0,
-  "apps": {},
-  "errors": [],
-  "note": "初始表来自各官方 GitHub Release API，实际 HTTP/IPA 包核验由首次 Actions 完成。"
+  "verifiedCount": 7,
+  "apps": {
+    "com.utmapp.UTM-SE": {
+      "stamp": [
+        762893604,
+        "2026-11-18T10:11:45Z",
+        "cb640d26b6edf710ef2469c05d88b3a19225ff3a3169fa7a966bd2031fe10330",
+        237418770
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.utmapp.UTM-SE",
+        "version": "5.0.9",
+        "buildVersion": "132",
+        "minOSVersion": "15.0",
+        "sha256": "cb640d26b6edf710ef2469c05d88b3a19225ff3a3169fa7a966bd2031fe10330",
+        "size": 237418770
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 237418770,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "com.utmapp.UTM-Remote": {
+      "stamp": [
+        762892512,
+        "2026-11-18T10:11:17Z",
+        "1b0911ebb7675312518c6e592a9d8d478688f893b5d500125ed2d5d434f69c0b",
+        37685697
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.utmapp.UTM-Remote",
+        "version": "5.0.9",
+        "buildVersion": "132",
+        "minOSVersion": "15.0",
+        "sha256": "1b0911ebb7675312518c6e592a9d8d478688f893b5d500125ed2d5d434f69c0b",
+        "size": 37685697
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 37685697,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "com.rileytestut.Delta": {
+      "stamp": [
+        178880081,
+        "2024-07-11T01:03:38Z",
+        null,
+        87734964
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.rileytestut.Delta",
+        "version": "1.6",
+        "buildVersion": "102",
+        "minOSVersion": "14.0",
+        "sha256": "2e41f24f617b2e73618b786efadfd9d27a9c9de119e6576caa4b51dd36c2d07e",
+        "size": 87734964
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 87734964,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "thewonderofyou.Feather": {
+      "stamp": [
+        853853739,
+        "2026-12-09T05:18:26Z",
+        "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
+        14207944
+      ],
+      "inspection": {
+        "bundleIdentifier": "thewonderofyou.Feather",
+        "version": "2.10.0",
+        "buildVersion": "2.10.0",
+        "minOSVersion": "16.0",
+        "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
+        "size": 14207944
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 14207944,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "xyz.shameful.Harbour": {
+      "stamp": [
+        410753992,
+        "2026-05-02T21:41:44Z",
+        "544e103224fc35508639f9cb75efbf2e8118e3d2e2e7eef115e65c3520d38482",
+        8552473
+      ],
+      "inspection": {
+        "bundleIdentifier": "xyz.shameful.Harbour",
+        "version": "4.2.9",
+        "buildVersion": "63",
+        "minOSVersion": "18.0",
+        "sha256": "544e103224fc35508639f9cb75efbf2e8118e3d2e2e7eef115e65c3520d38482",
+        "size": 8552473
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 8552473,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "com.xitrix.iTorrent2": {
+      "stamp": [
+        817536762,
+        "2026-12-01T13:25:01Z",
+        "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721",
+        25073464
+      ],
+      "inspection": {
+        "bundleIdentifier": "com.xitrix.iTorrent2",
+        "version": "2.3.0",
+        "buildVersion": "1",
+        "minOSVersion": "16.0",
+        "sha256": "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721",
+        "size": 25073464
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 25073464,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    },
+    "stream.yattee.app": {
+      "stamp": [
+        148329425,
+        "2024-01-28T14:44:03Z",
+        null,
+        20792685
+      ],
+      "inspection": {
+        "bundleIdentifier": "stream.yattee.app",
+        "version": "1.5.1",
+        "buildVersion": "174",
+        "minOSVersion": "14.0",
+        "sha256": "92523775ad4b7c114ab79a23cf150d86cc5dc59a16f9006e6a4c31d8c463a589",
+        "size": 20792685
+      },
+      "wire": {
+        "http": 206,
+        "bytes": 20792685,
+        "zipMagic": true
+      },
+      "iconHTTP": 206
+    }
+  },
+  "errors": [
+    {
+      "app": "PPSSPP",
+      "reason": "unexpected bundle identifier / platform: org.ppsspp.ppsspp"
+    }
+  ]
 }

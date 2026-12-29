@@ -1,1 +1,19 @@
-{"candidates":[]}
+{
+  "candidates": [
+    {
+      "repository": "https://github.com/MetrolistGroup/Metrolist",
+      "stars": 16865,
+      "license": "GPL-3.0",
+      "release": "https://github.com/MetrolistGroup/Metrolist/releases/tag/v14.2.1",
+      "assets": [
+        {
+          "name": "Metrolist.ipa",
+          "size": 44597400,
+          "downloads": 3685
+        }
+      ],
+      "status": "pending-review",
+      "reason": "未经过发布者、授权及功能审查；仅进入新发现清单，未进入签名软件下载源"
+    }
+  ]
+}
