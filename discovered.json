@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T02:02:17+08:00",
+  "checkedAt": "2026-12-30T07:31:43+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -12,61 +12,77 @@
   "crawl": {
     "queries": [
       {
-        "query": "topic:ipados stars:>=100",
+        "query": "topic:ios-apps stars:>=100",
         "page": 1,
-        "total": 118,
+        "total": 2,
+        "returned": 2,
+        "status": "ok"
+      },
+      {
+        "query": "topic:swiftui stars:>=100",
+        "page": 1,
+        "total": 1400,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:sideloading stars:>=100",
+        "query": "topic:ios topic:productivity stars:>=50",
         "page": 1,
-        "total": 45,
-        "returned": 45,
+        "total": 35,
+        "returned": 35,
         "status": "ok"
       },
       {
-        "query": "ipa in:description stars:>=100",
+        "query": "topic:ios topic:ebook-reader stars:>=40",
         "page": 1,
-        "total": 123,
+        "total": 10,
+        "returned": 10,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios topic:music-player stars:>=40",
+        "page": 1,
+        "total": 54,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "altstore in:readme stars:>=100 language:Swift",
+        "query": "topic:ios topic:photo-editor stars:>=40",
         "page": 1,
-        "total": 102,
-        "returned": 50,
-        "status": "ok"
-      },
-      {
-        "query": "ios ipa in:readme stars:>=100 language:Swift",
-        "page": 1,
-        "total": 217,
-        "returned": 50,
-        "status": "ok"
-      },
-      {
-        "query": "ios ipa in:readme stars:>=100 language:Dart",
-        "page": 1,
-        "total": 137,
-        "returned": 50,
+        "total": 5,
+        "returned": 5,
         "status": "ok"
       }
     ],
-    "newRepositories": 136,
+    "newRepositories": 77,
     "scanned": 60,
     "deferred": 0,
-    "queuedRepositories": 275,
-    "pendingDue": 155,
-    "checkedRepositories": 120,
+    "queuedRepositories": 352,
+    "pendingDue": 172,
+    "checkedRepositories": 180,
     "apiCalls": 259,
-    "deepDownloadedBytes": 263658385,
-    "fullInspections": 16,
-    "catalogCheckedThisRun": 64,
+    "deepDownloadedBytes": 5586600,
+    "fullInspections": 1,
+    "catalogCheckedThisRun": 63,
     "catalogDeferred": 0
   },
   "candidates": [
+    {
+      "repository": "https://github.com/team-spotube/spotube",
+      "stars": 51635,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/team-spotube/spotube/releases/tag/v6.3.0",
+      "assets": [
+        {
+          "name": "Spotube-ios.ipa",
+          "size": 49096748,
+          "downloads": 2166
+        }
+      ],
+      "status": "pending-review",
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力",
+      "checkedAt": "2026-12-29T23:30:23+00:00"
+    },
     {
       "repository": "https://github.com/getlantern/lantern",
       "stars": 17406,
@@ -119,6 +135,22 @@
       "status": "pending-review",
       "reason": "缺少明确 iOS 项目分类",
       "checkedAt": "2026-12-29T17:59:48+00:00"
+    },
+    {
+      "repository": "https://github.com/InukaAsith/TwinDesk",
+      "stars": 8425,
+      "license": "GPL-3.0",
+      "release": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.6.5",
+      "assets": [
+        {
+          "name": "TwinDesk.ipa",
+          "size": 7656922,
+          "downloads": 207
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（8425 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T23:30:30+00:00"
     },
     {
       "repository": "https://github.com/czy0729/Bangumi",
@@ -315,6 +347,22 @@
       "checkedAt": "2026-12-29T18:00:05+00:00"
     },
     {
+      "repository": "https://github.com/BlackHatDevX/openspot-music-app",
+      "stars": 3366,
+      "license": "MIT",
+      "release": "https://github.com/BlackHatDevX/openspot-music-app/releases/tag/v3.1.5",
+      "assets": [
+        {
+          "name": "OpenSpot-3.1.5-release.ipa",
+          "size": 10881816,
+          "downloads": 6850
+        }
+      ],
+      "status": "pending-review",
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力",
+      "checkedAt": "2026-12-29T23:30:40+00:00"
+    },
+    {
       "repository": "https://github.com/z7786/wenxi",
       "stars": 3131,
       "license": "AGPL-3.0",
@@ -459,19 +507,84 @@
       "checkedAt": "2026-12-29T18:00:33+00:00"
     },
     {
+      "repository": "https://github.com/xmz28/CarWithin",
+      "stars": 1986,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/xmz28/CarWithin/releases/tag/v1.4.0",
+      "assets": [
+        {
+          "name": "CarWithin-1.4.0-unsigned.ipa",
+          "size": 7551605,
+          "downloads": 2125
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1986 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T23:30:42+00:00"
+    },
+    {
       "repository": "https://github.com/raoxwup/haka_comic",
-      "stars": 1966,
+      "stars": 1968,
       "license": "GPL-3.0",
       "release": "https://github.com/raoxwup/haka_comic/releases/tag/1.2.10",
       "assets": [
         {
           "name": "no-codesign-ios-v1.2.10.ipa",
           "size": 12867424,
-          "downloads": 196
+          "downloads": 203
         }
       ],
       "status": "pending-review",
-      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力"
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力",
+      "checkedAt": "2026-12-29T23:30:43+00:00"
+    },
+    {
+      "repository": "https://github.com/aeharding/voyager",
+      "stars": 1849,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/aeharding/voyager/releases/tag/2.49.1",
+      "assets": [
+        {
+          "name": "Voyager-iOS-2.49.1.ipa",
+          "size": 8232319,
+          "downloads": 2422
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-29T23:30:45+00:00"
+    },
+    {
+      "repository": "https://github.com/FriesI23/mhabit",
+      "stars": 1782,
+      "license": "Apache-2.0",
+      "release": "https://github.com/FriesI23/mhabit/releases/tag/v1.27.30%2B219",
+      "assets": [
+        {
+          "name": "mhabit-unsigned.ipa",
+          "size": 17682136,
+          "downloads": 360
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-29T23:30:48+00:00"
+    },
+    {
+      "repository": "https://github.com/copymuse/iReloc",
+      "stars": 1659,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/copymuse/iReloc/releases/tag/1.1.0",
+      "assets": [
+        {
+          "name": "iReloc-v1.1.0.ipa",
+          "size": 6845016,
+          "downloads": 19585
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1659 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-29T23:30:52+00:00"
     }
   ]
 }
