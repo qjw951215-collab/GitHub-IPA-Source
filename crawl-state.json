@@ -1,10 +1,10 @@
 {
-  "queryCursor": 24,
+  "queryCursor": 4,
   "queryPages": {
-    "0": 2,
-    "1": 2,
-    "2": 2,
-    "3": 2,
+    "0": 3,
+    "1": 3,
+    "2": 3,
+    "3": 3,
     "4": 1,
     "5": 1,
     "6": 2,
@@ -24,7 +24,9 @@
     "20": 1,
     "21": 1,
     "22": 1,
-    "23": 1
+    "23": 1,
+    "24": 1,
+    "25": 2
   },
   "queue": {
     "beyonddimension/steamtools": {
@@ -63,15 +65,15 @@
       "repository": "kickstarter/ios-oss",
       "stars": 8678,
       "nextCheckAt": "2027-01-05T17:54:58+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:58+00:00",
       "status": "checked"
     },
     "parthjadhav/app-store-screenshots": {
       "repository": "ParthJadhav/app-store-screenshots",
-      "stars": 8437,
+      "stars": 8446,
       "nextCheckAt": "2027-01-05T17:54:59+00:00",
-      "lastSeenAt": "2026-12-29T23:30:19+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:59+00:00",
       "status": "no-stable-ipa"
     },
@@ -302,8 +304,10 @@
     "foqos-community/foqos": {
       "repository": "foqos-community/foqos",
       "stars": 1002,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:54:38+00:00"
+      "nextCheckAt": "2027-01-06T14:18:22+00:00",
+      "lastSeenAt": "2026-12-29T17:54:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:22+00:00",
+      "status": "checked"
     },
     "lnpandy/nx2apple": {
       "repository": "LNPANDY/NX2Apple",
@@ -331,9 +335,9 @@
     },
     "saffsanity/sill": {
       "repository": "Saffsanity/sill",
-      "stars": 5693,
+      "stars": 5702,
       "nextCheckAt": "2027-01-05T17:55:11+00:00",
-      "lastSeenAt": "2026-12-29T23:30:19+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
       "lastCheckedAt": "2026-12-29T17:55:11+00:00",
       "status": "checked"
     },
@@ -355,9 +359,9 @@
     },
     "mengangs/ipadn": {
       "repository": "mengangs/ipadn",
-      "stars": 4580,
+      "stars": 4636,
       "nextCheckAt": "2027-01-05T17:55:15+00:00",
-      "lastSeenAt": "2026-12-29T23:30:19+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
       "lastCheckedAt": "2026-12-29T17:55:15+00:00",
       "status": "checked"
     },
@@ -589,87 +593,87 @@
       "repository": "permissionlesstech/bitchat",
       "stars": 37434,
       "nextCheckAt": "2027-01-05T17:54:44+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:44+00:00",
       "status": "checked"
     },
     "airbnb/lottie-ios": {
       "repository": "airbnb/lottie-ios",
-      "stars": 27002,
+      "stars": 27000,
       "nextCheckAt": "2027-01-05T17:54:45+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:45+00:00",
       "status": "checked"
     },
     "reactivex/rxswift": {
       "repository": "ReactiveX/RxSwift",
-      "stars": 24625,
+      "stars": 24622,
       "nextCheckAt": "2027-01-05T17:54:46+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:46+00:00",
       "status": "checked"
     },
     "onevcat/kingfisher": {
       "repository": "onevcat/Kingfisher",
-      "stars": 24434,
+      "stars": 24433,
       "nextCheckAt": "2027-01-05T17:54:47+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:47+00:00",
       "status": "checked"
     },
     "codeeditapp/codeedit": {
       "repository": "CodeEditApp/CodeEdit",
-      "stars": 23166,
+      "stars": 23171,
       "nextCheckAt": "2027-01-05T17:54:47+00:00",
-      "lastSeenAt": "2026-12-29T23:30:19+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:47+00:00",
       "status": "checked"
     },
     "herotransitions/hero": {
       "repository": "HeroTransitions/Hero",
-      "stars": 22503,
+      "stars": 22502,
       "nextCheckAt": "2027-01-05T17:54:48+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:48+00:00",
       "status": "checked"
     },
     "xtool-org/xtool": {
       "repository": "xtool-org/xtool",
-      "stars": 20095,
+      "stars": 20161,
       "nextCheckAt": "2027-01-05T17:54:48+00:00",
-      "lastSeenAt": "2026-12-29T17:59:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:48+00:00",
       "status": "checked"
     },
     "swifterswift/swifterswift": {
       "repository": "SwifterSwift/SwifterSwift",
-      "stars": 15316,
+      "stars": 15317,
       "nextCheckAt": "2027-01-05T17:54:49+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:49+00:00",
       "status": "checked"
     },
     "altic-dev/fluidvoice": {
       "repository": "altic-dev/FluidVoice",
-      "stars": 13893,
+      "stars": 13911,
       "nextCheckAt": "2027-01-05T17:54:50+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:50+00:00",
       "status": "checked"
     },
     "cosmicmind/material": {
       "repository": "CosmicMind/Material",
-      "stars": 12039,
+      "stars": 12043,
       "nextCheckAt": "2027-01-05T17:54:51+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:51+00:00",
       "status": "checked"
     },
     "audiokit/audiokit": {
       "repository": "AudioKit/AudioKit",
-      "stars": 11524,
+      "stars": 11523,
       "nextCheckAt": "2027-01-05T17:54:52+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:52+00:00",
       "status": "checked"
     },
@@ -677,7 +681,7 @@
       "repository": "Ramotion/animated-tab-bar",
       "stars": 11077,
       "nextCheckAt": "2027-01-05T17:54:53+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:53+00:00",
       "status": "checked"
     },
@@ -685,7 +689,7 @@
       "repository": "ninjaprox/NVActivityIndicatorView",
       "stars": 10705,
       "nextCheckAt": "2027-01-05T17:54:53+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:53+00:00",
       "status": "checked"
     },
@@ -699,25 +703,25 @@
     },
     "ramotion/folding-cell": {
       "repository": "Ramotion/folding-cell",
-      "stars": 10175,
+      "stars": 10174,
       "nextCheckAt": "2027-01-05T17:54:54+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:54+00:00",
       "status": "checked"
     },
     "quick/quick": {
       "repository": "Quick/Quick",
-      "stars": 9822,
+      "stars": 9821,
       "nextCheckAt": "2027-01-05T17:54:55+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:55+00:00",
       "status": "checked"
     },
     "mac-cain13/r.swift": {
       "repository": "mac-cain13/R.swift",
-      "stars": 9543,
+      "stars": 9542,
       "nextCheckAt": "2027-01-05T17:54:56+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:56+00:00",
       "status": "checked"
     },
@@ -725,15 +729,15 @@
       "repository": "SwiftGen/SwiftGen",
       "stars": 9543,
       "nextCheckAt": "2027-01-05T17:54:56+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:56+00:00",
       "status": "checked"
     },
     "tw93/miaoyan": {
       "repository": "tw93/MiaoYan",
-      "stars": 8935,
+      "stars": 8938,
       "nextCheckAt": "2027-01-05T17:54:57+00:00",
-      "lastSeenAt": "2026-12-29T17:54:42+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:57+00:00",
       "status": "checked"
     },
@@ -741,7 +745,7 @@
       "repository": "IBAnimatable/IBAnimatable",
       "stars": 8644,
       "nextCheckAt": "2027-01-05T17:54:58+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:58+00:00",
       "status": "checked"
     },
@@ -749,7 +753,7 @@
       "repository": "soapyigu/Swift-30-Projects",
       "stars": 8283,
       "nextCheckAt": "2027-01-05T17:54:59+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:54:59+00:00",
       "status": "no-stable-ipa"
     },
@@ -757,7 +761,7 @@
       "repository": "SwiftUIX/SwiftUIX",
       "stars": 8218,
       "nextCheckAt": "2027-01-05T17:55:00+00:00",
-      "lastSeenAt": "2026-12-29T23:30:19+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:55:00+00:00",
       "status": "checked"
     },
@@ -765,15 +769,15 @@
       "repository": "krzysztofzablocki/Sourcery",
       "stars": 8032,
       "nextCheckAt": "2027-01-05T17:55:00+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:55:00+00:00",
       "status": "checked"
     },
     "louis-cfm/coucou": {
       "repository": "Louis-CFM/coucou",
-      "stars": 7782,
+      "stars": 7791,
       "nextCheckAt": "2027-01-05T17:55:01+00:00",
-      "lastSeenAt": "2026-12-29T23:30:19+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:55:01+00:00",
       "status": "checked"
     },
@@ -781,7 +785,7 @@
       "repository": "glushchenko/fsnotes",
       "stars": 7658,
       "nextCheckAt": "2027-01-05T17:55:01+00:00",
-      "lastSeenAt": "2026-12-30T06:09:46+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:55:01+00:00",
       "status": "checked"
     },
@@ -789,7 +793,7 @@
       "repository": "patchthecode/JTAppleCalendar",
       "stars": 7633,
       "nextCheckAt": "2027-01-05T17:55:02+00:00",
-      "lastSeenAt": "2026-12-29T17:54:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:55:02+00:00",
       "status": "no-stable-ipa"
     },
@@ -947,15 +951,17 @@
     },
     "zingerlittlebee/heeler": {
       "repository": "ZingerLittleBee/Heeler",
-      "stars": 1067,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:54:42+00:00"
+      "stars": 1071,
+      "nextCheckAt": "2027-01-06T14:18:16+00:00",
+      "lastSeenAt": "2026-12-30T14:17:36+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:16+00:00",
+      "status": "checked"
     },
     "burakgon/openscreens": {
       "repository": "burakgon/OpenScreens",
-      "stars": 893,
+      "stars": 898,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:34+00:00"
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
     },
     "zenvyzenshiro/zenlink": {
       "repository": "zenvyzenshiro/zenlink",
@@ -971,15 +977,15 @@
     },
     "iineva/ipa-server": {
       "repository": "iineva/ipa-server",
-      "stars": 804,
+      "stars": 805,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:38+00:00"
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
     },
     "chrissotraidis/kartpad": {
       "repository": "chrissotraidis/kartpad",
-      "stars": 796,
+      "stars": 797,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:34+00:00"
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
     },
     "wechaty/puppet-padlocal": {
       "repository": "wechaty/puppet-padlocal",
@@ -989,15 +995,15 @@
     },
     "bitwarden/ios": {
       "repository": "bitwarden/ios",
-      "stars": 761,
+      "stars": 760,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:54:42+00:00"
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
     },
     "chrissotraidis/bluewake": {
       "repository": "chrissotraidis/bluewake",
-      "stars": 751,
+      "stars": 752,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:34+00:00"
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
     },
     "bebound/altgallery": {
       "repository": "bebound/AltGallery",
@@ -1127,23 +1133,23 @@
       "repository": "gee1k/uPic",
       "stars": 3767,
       "nextCheckAt": "2027-01-05T17:59:59+00:00",
-      "lastSeenAt": "2026-12-29T17:59:34+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
       "lastCheckedAt": "2026-12-29T17:59:59+00:00",
       "status": "checked"
     },
     "0xcub3/wblock": {
       "repository": "0xCUB3/wBlock",
-      "stars": 3514,
+      "stars": 3518,
       "nextCheckAt": "2027-01-05T18:00:03+00:00",
-      "lastSeenAt": "2026-12-29T17:59:34+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
       "lastCheckedAt": "2026-12-29T18:00:03+00:00",
       "status": "checked"
     },
     "bleeez/amperfy": {
       "repository": "BLeeEZ/amperfy",
-      "stars": 1906,
+      "stars": 1905,
       "nextCheckAt": "2027-01-05T23:30:45+00:00",
-      "lastSeenAt": "2026-12-29T23:30:22+00:00",
+      "lastSeenAt": "2026-12-30T14:17:31+00:00",
       "lastCheckedAt": "2026-12-29T23:30:45+00:00",
       "status": "checked"
     },
@@ -1191,15 +1197,17 @@
       "repository": "MaxiHuHe04/iTunes-Backup-Explorer",
       "stars": 1095,
       "nextCheckAt": "2027-01-06T06:10:24+00:00",
-      "lastSeenAt": "2026-12-29T17:59:34+00:00",
+      "lastSeenAt": "2026-12-30T14:17:36+00:00",
       "lastCheckedAt": "2026-12-30T06:10:24+00:00",
       "status": "checked"
     },
     "rshankras/claude-code-apple-skills": {
       "repository": "rshankras/claude-code-apple-skills",
       "stars": 974,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:34+00:00"
+      "nextCheckAt": "2027-01-06T14:18:25+00:00",
+      "lastSeenAt": "2026-12-29T17:59:34+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:25+00:00",
+      "status": "no-stable-ipa"
     },
     "appium/appium-xcuitest-driver": {
       "repository": "appium/appium-xcuitest-driver",
@@ -1233,9 +1241,9 @@
     },
     "jiangnangenius/floe-agent": {
       "repository": "JiangNanGenius/floe-agent",
-      "stars": 625,
+      "stars": 630,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T23:30:20+00:00"
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
     },
     "kuscholar/ideck": {
       "repository": "kuscholar/iDeck",
@@ -1263,9 +1271,9 @@
     },
     "kda2495/ipa_downloader": {
       "repository": "kda2495/IPA_Downloader",
-      "stars": 490,
+      "stars": 492,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:34+00:00"
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
     },
     "cemolcay/musictheory": {
       "repository": "cemolcay/MusicTheory",
@@ -1303,9 +1311,9 @@
     },
     "second-light/sidelight": {
       "repository": "second-light/Sidelight",
-      "stars": 351,
+      "stars": 356,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:36+00:00"
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
     },
     "spoopyghosty0/frameport": {
       "repository": "spoopyghosty0/frameport",
@@ -1359,9 +1367,9 @@
     },
     "majd/ipatool": {
       "repository": "majd/ipatool",
-      "stars": 12970,
+      "stars": 12983,
       "nextCheckAt": "2027-01-05T17:59:49+00:00",
-      "lastSeenAt": "2026-12-29T17:59:38+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T17:59:49+00:00",
       "status": "checked"
     },
@@ -1533,9 +1541,9 @@
     },
     "stikdebug/stikdebug": {
       "repository": "StikDebug/StikDebug",
-      "stars": 3686,
+      "stars": 3695,
       "nextCheckAt": "2027-01-05T18:00:00+00:00",
-      "lastSeenAt": "2026-12-29T17:59:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
       "lastCheckedAt": "2026-12-29T18:00:00+00:00",
       "status": "checked"
     },
@@ -1582,14 +1590,18 @@
     "yangjiiii/3105": {
       "repository": "YangJiiii/3105",
       "stars": 1070,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:41+00:00"
+      "nextCheckAt": "2027-01-06T14:18:16+00:00",
+      "lastSeenAt": "2026-12-29T17:59:41+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:16+00:00",
+      "status": "checked"
     },
     "nearframe/openparsec": {
       "repository": "NearFrame/OpenParsec",
       "stars": 979,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:39+00:00"
+      "nextCheckAt": "2027-01-06T14:18:23+00:00",
+      "lastSeenAt": "2026-12-29T17:59:39+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:23+00:00",
+      "status": "checked"
     },
     "playportdev/playport": {
       "repository": "playportdev/playport",
@@ -1617,9 +1629,9 @@
     },
     "resistanceto/miniwatts": {
       "repository": "ResistanceTo/MiniWatts",
-      "stars": 733,
+      "stars": 737,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:39+00:00"
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
     },
     "bobsupra/nuviotvos": {
       "repository": "bobsupra/NuvioTVOS",
@@ -1764,8 +1776,10 @@
     "xweiba/location-spoofer": {
       "repository": "xweiba/location-spoofer",
       "stars": 1068,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:41+00:00"
+      "nextCheckAt": "2027-01-06T14:18:18+00:00",
+      "lastSeenAt": "2026-12-29T17:59:41+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:18+00:00",
+      "status": "checked"
     },
     "localsend/localsend": {
       "repository": "localsend/localsend",
@@ -1938,44 +1952,56 @@
     "thunder-app/thunder": {
       "repository": "thunder-app/thunder",
       "stars": 1035,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:43+00:00"
+      "nextCheckAt": "2027-01-06T14:18:19+00:00",
+      "lastSeenAt": "2026-12-29T17:59:43+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:19+00:00",
+      "status": "checked"
     },
     "g-ray/pikatorrent": {
       "repository": "G-Ray/pikatorrent",
       "stars": 1032,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:43+00:00"
+      "nextCheckAt": "2027-01-06T14:18:20+00:00",
+      "lastSeenAt": "2026-12-29T17:59:43+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:20+00:00",
+      "status": "checked"
     },
     "sxuan-coder/open-apex-drama": {
       "repository": "Sxuan-Coder/open-apex-drama",
       "stars": 988,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:43+00:00"
+      "nextCheckAt": "2027-01-06T14:18:22+00:00",
+      "lastSeenAt": "2026-12-29T17:59:43+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:22+00:00",
+      "status": "checked"
     },
     "hsuehly/xiaoyu": {
       "repository": "hsuehly/xiaoyu",
       "stars": 971,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:43+00:00"
+      "nextCheckAt": "2027-01-06T14:18:27+00:00",
+      "lastSeenAt": "2026-12-29T17:59:43+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:27+00:00",
+      "status": "no-stable-ipa"
     },
     "yuandevteam/onexray": {
       "repository": "YuanDevTeam/OneXray",
       "stars": 962,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:43+00:00"
+      "nextCheckAt": "2027-01-06T14:18:28+00:00",
+      "lastSeenAt": "2026-12-29T17:59:43+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:28+00:00",
+      "status": "checked"
     },
     "pounat/absorb": {
       "repository": "pounat/absorb",
       "stars": 951,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:43+00:00"
+      "nextCheckAt": "2027-01-06T14:18:29+00:00",
+      "lastSeenAt": "2026-12-29T17:59:43+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:29+00:00",
+      "status": "checked"
     },
     "pa-jesusf/kikoflu": {
       "repository": "pa-jesusf/KikoFlu",
-      "stars": 889,
+      "stars": 892,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T17:59:43+00:00"
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
     },
     "jellybookorg/jellybook": {
       "repository": "JellyBookOrg/JellyBook",
@@ -2067,9 +2093,9 @@
     },
     "nativescript/nativescript": {
       "repository": "NativeScript/NativeScript",
-      "stars": 25734,
+      "stars": 25733,
       "nextCheckAt": "2027-01-05T23:30:25+00:00",
-      "lastSeenAt": "2026-12-29T23:30:19+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
       "lastCheckedAt": "2026-12-29T23:30:25+00:00",
       "status": "checked"
     },
@@ -2195,9 +2221,9 @@
     },
     "amosgyamfi/open-swiftui-animations": {
       "repository": "amosgyamfi/open-swiftui-animations",
-      "stars": 5718,
+      "stars": 5717,
       "nextCheckAt": "2027-01-05T23:30:34+00:00",
-      "lastSeenAt": "2026-12-29T23:30:19+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
       "lastCheckedAt": "2026-12-29T23:30:34+00:00",
       "status": "no-stable-ipa"
     },
@@ -2205,7 +2231,7 @@
       "repository": "AppPear/ChartView",
       "stars": 5647,
       "nextCheckAt": "2027-01-05T23:30:34+00:00",
-      "lastSeenAt": "2026-12-29T23:30:19+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
       "lastCheckedAt": "2026-12-29T23:30:34+00:00",
       "status": "checked"
     },
@@ -2261,7 +2287,7 @@
       "repository": "EmergeTools/Pow",
       "stars": 4454,
       "nextCheckAt": "2027-01-05T23:30:38+00:00",
-      "lastSeenAt": "2026-12-29T23:30:19+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
       "lastCheckedAt": "2026-12-29T23:30:38+00:00",
       "status": "checked"
     },
@@ -2269,15 +2295,15 @@
       "repository": "SvenTiigi/WhatsNewKit",
       "stars": 4440,
       "nextCheckAt": "2027-01-05T23:30:38+00:00",
-      "lastSeenAt": "2026-12-29T23:30:19+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
       "lastCheckedAt": "2026-12-29T23:30:38+00:00",
       "status": "checked"
     },
     "jellyfin/swiftfin": {
       "repository": "jellyfin/Swiftfin",
-      "stars": 4361,
+      "stars": 4363,
       "nextCheckAt": "2027-01-05T23:30:39+00:00",
-      "lastSeenAt": "2026-12-30T06:09:47+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
       "lastCheckedAt": "2026-12-29T23:30:39+00:00",
       "status": "checked"
     },
@@ -2324,8 +2350,10 @@
     "davies-k/taskez": {
       "repository": "Davies-K/Taskez",
       "stars": 973,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T23:30:20+00:00"
+      "nextCheckAt": "2027-01-06T14:18:26+00:00",
+      "lastSeenAt": "2026-12-29T23:30:20+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:26+00:00",
+      "status": "no-stable-ipa"
     },
     "kevinjalbert/notion-toolbox": {
       "repository": "kevinjalbert/notion-toolbox",
@@ -2468,14 +2496,16 @@
     "losnoco/cog": {
       "repository": "losnoco/Cog",
       "stars": 1069,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T23:30:22+00:00"
+      "nextCheckAt": "2027-01-06T14:18:17+00:00",
+      "lastSeenAt": "2026-12-29T23:30:22+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:17+00:00",
+      "status": "no-stable-ipa"
     },
     "music-assistant/mobile-app": {
       "repository": "music-assistant/mobile-app",
       "stars": 827,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T23:30:22+00:00"
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
     },
     "rhine-music-database/rhine-music-database": {
       "repository": "Rhine-Music-Database/Rhine-Music-Database",
@@ -2499,7 +2529,7 @@
       "repository": "sawyerf/Castafiore",
       "stars": 383,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T23:30:22+00:00"
+      "lastSeenAt": "2026-12-30T14:17:31+00:00"
     },
     "kiok46/reactnative-animation-challenges": {
       "repository": "kiok46/ReactNative-Animation-Challenges",
@@ -2517,7 +2547,7 @@
       "repository": "timusus/Shuttle2",
       "stars": 235,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-30T06:09:47+00:00"
+      "lastSeenAt": "2026-12-30T14:17:31+00:00"
     },
     "mcdfsteve/enji": {
       "repository": "MCDFsteve/Enji",
@@ -2545,9 +2575,9 @@
     },
     "norifm/nori": {
       "repository": "norifm/nori",
-      "stars": 180,
+      "stars": 182,
       "nextCheckAt": null,
-      "lastSeenAt": "2026-12-29T23:30:22+00:00"
+      "lastSeenAt": "2026-12-30T14:17:31+00:00"
     },
     "dylfrancis/aurral-pocket": {
       "repository": "dylfrancis/aurral-pocket",
@@ -2684,8 +2714,10 @@
     "utopia-rise/godot-jvm": {
       "repository": "utopia-rise/godot-jvm",
       "stars": 1026,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-30T06:09:45+00:00"
+      "nextCheckAt": "2027-01-06T14:18:21+00:00",
+      "lastSeenAt": "2026-12-30T06:09:45+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:21+00:00",
+      "status": "checked"
     },
     "farice/arshooter": {
       "repository": "farice/ARShooter",
@@ -2848,8 +2880,10 @@
     "mudkipme/moememos": {
       "repository": "mudkipme/MoeMemos",
       "stars": 946,
-      "nextCheckAt": null,
-      "lastSeenAt": "2026-12-30T06:09:46+00:00"
+      "nextCheckAt": "2027-01-06T14:18:30+00:00",
+      "lastSeenAt": "2026-12-30T06:09:46+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:30+00:00",
+      "status": "checked"
     },
     "yangdai2003/kori": {
       "repository": "YangDai2003/Kori",
@@ -2894,6 +2928,760 @@
       "stars": 117,
       "nextCheckAt": null,
       "lastSeenAt": "2026-12-30T06:09:47+00:00"
+    },
+    "cassettelab/cassette": {
+      "repository": "CassetteLab/cassette",
+      "stars": 220,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:31+00:00"
+    },
+    "justjavac/free-programming-books-zh_cn": {
+      "repository": "justjavac/free-programming-books-zh_CN",
+      "stars": 119869,
+      "nextCheckAt": "2027-01-06T14:17:40+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:40+00:00",
+      "status": "checked"
+    },
+    "appwrite/appwrite": {
+      "repository": "appwrite/appwrite",
+      "stars": 59588,
+      "nextCheckAt": "2027-01-06T14:17:41+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:41+00:00",
+      "status": "checked"
+    },
+    "sdwebimage/sdwebimage": {
+      "repository": "SDWebImage/SDWebImage",
+      "stars": 25609,
+      "nextCheckAt": "2027-01-06T14:17:42+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:42+00:00",
+      "status": "checked"
+    },
+    "ionic-team/capacitor": {
+      "repository": "ionic-team/capacitor",
+      "stars": 17408,
+      "nextCheckAt": "2027-01-06T14:17:43+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:43+00:00",
+      "status": "checked"
+    },
+    "realm/realm-swift": {
+      "repository": "realm/realm-swift",
+      "stars": 16605,
+      "nextCheckAt": "2027-01-06T14:17:44+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:44+00:00",
+      "status": "checked"
+    },
+    "cocoalumberjack/cocoalumberjack": {
+      "repository": "CocoaLumberjack/CocoaLumberjack",
+      "stars": 13331,
+      "nextCheckAt": "2027-01-06T14:17:45+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:45+00:00",
+      "status": "checked"
+    },
+    "svprogresshud/svprogresshud": {
+      "repository": "SVProgressHUD/SVProgressHUD",
+      "stars": 12430,
+      "nextCheckAt": "2027-01-06T14:17:45+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:45+00:00",
+      "status": "no-stable-ipa"
+    },
+    "wenchaod/fscalendar": {
+      "repository": "WenchaoD/FSCalendar",
+      "stars": 10621,
+      "nextCheckAt": "2027-01-06T14:17:46+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:46+00:00",
+      "status": "checked"
+    },
+    "rorkai/app-store-connect-cli": {
+      "repository": "rorkai/App-Store-Connect-CLI",
+      "stars": 8735,
+      "nextCheckAt": "2027-01-06T14:17:47+00:00",
+      "lastSeenAt": "2026-12-30T14:17:32+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:47+00:00",
+      "status": "checked"
+    },
+    "mouredev/monthly-app-challenge-2022": {
+      "repository": "mouredev/Monthly-App-Challenge-2022",
+      "stars": 973,
+      "nextCheckAt": "2027-01-06T14:18:26+00:00",
+      "lastSeenAt": "2026-12-30T14:17:34+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:26+00:00",
+      "status": "no-stable-ipa"
+    },
+    "clarklevis1995/dsh-mobile": {
+      "repository": "Clarklevis1995/dsh-mobile",
+      "stars": 911,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "huamurui/zhihu-minus-minus": {
+      "repository": "huamurui/zhihu-minus-minus",
+      "stars": 891,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "openlistteam/openlist-mobile": {
+      "repository": "OpenListTeam/OpenList-Mobile",
+      "stars": 872,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "jphong1111/awesome-ios-developer": {
+      "repository": "jphong1111/awesome-ios-developer",
+      "stars": 847,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "azookey/azookey": {
+      "repository": "azooKey/azooKey",
+      "stars": 843,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "anerycoft/course_helper": {
+      "repository": "AneryCoft/course_helper",
+      "stars": 794,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "icepa/icepa": {
+      "repository": "iCepa/iCepa",
+      "stars": 771,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "amitshekhariitbhu/ios-viper-architecture": {
+      "repository": "amitshekhariitbhu/iOS-Viper-Architecture",
+      "stars": 734,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "merlos/ios-open-gpx-tracker": {
+      "repository": "merlos/iOS-Open-GPX-Tracker",
+      "stars": 727,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
+    },
+    "functionland/fx-fotos": {
+      "repository": "functionland/fx-fotos",
+      "stars": 690,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "evan361425/flutter-pos-system": {
+      "repository": "evan361425/flutter-pos-system",
+      "stars": 643,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "nymtech/nym-vpn-client": {
+      "repository": "nymtech/nym-vpn-client",
+      "stars": 642,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "appllama/top-welcome-screens": {
+      "repository": "Appllama/top-welcome-screens",
+      "stars": 625,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "creativetimofficial/material-kit-react-native": {
+      "repository": "creativetimofficial/material-kit-react-native",
+      "stars": 605,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "multi-os-engine/multi-os-engine": {
+      "repository": "multi-os-engine/multi-os-engine",
+      "stars": 598,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "sindresorhus/blear": {
+      "repository": "sindresorhus/Blear",
+      "stars": 578,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "2fast-team/2fast": {
+      "repository": "2fast-team/2fast",
+      "stars": 574,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "bennykok/omg.dev": {
+      "repository": "BennyKok/omg.dev",
+      "stars": 565,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "project-robius/robrix": {
+      "repository": "project-robius/robrix",
+      "stars": 555,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "justinfincher/githubcontributionsios": {
+      "repository": "JustinFincher/GitHubContributionsiOS",
+      "stars": 544,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "johnnwi/homelab-project": {
+      "repository": "JohnnWi/homelab-project",
+      "stars": 539,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "medformatik/crossdrop": {
+      "repository": "Medformatik/CrossDrop",
+      "stars": 526,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "jinleili/learn-wgpu-zh": {
+      "repository": "jinleili/learn-wgpu-zh",
+      "stars": 512,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "resistanceto/minibili-web": {
+      "repository": "ResistanceTo/MiniBili-WEB",
+      "stars": 488,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "fivestarsblog/codesamples": {
+      "repository": "FiveStarsBlog/CodeSamples",
+      "stars": 477,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:34+00:00"
+    },
+    "lixiang1994/leealert": {
+      "repository": "lixiang1994/LEEAlert",
+      "stars": 1305,
+      "nextCheckAt": "2027-01-06T14:18:11+00:00",
+      "lastSeenAt": "2026-12-30T14:17:36+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:11+00:00",
+      "status": "checked"
+    },
+    "react-everywhere/re-start": {
+      "repository": "react-everywhere/re-start",
+      "stars": 1293,
+      "nextCheckAt": "2027-01-06T14:18:11+00:00",
+      "lastSeenAt": "2026-12-30T14:17:36+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:11+00:00",
+      "status": "checked"
+    },
+    "sumimakito/mac-duo": {
+      "repository": "sumimakito/Mac-Duo",
+      "stars": 1256,
+      "nextCheckAt": "2027-01-06T14:18:12+00:00",
+      "lastSeenAt": "2026-12-30T14:17:36+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:12+00:00",
+      "status": "no-stable-ipa"
+    },
+    "staylamebro/backburner": {
+      "repository": "StayLameBro/backburner",
+      "stars": 1233,
+      "nextCheckAt": "2027-01-06T14:18:13+00:00",
+      "lastSeenAt": "2026-12-30T14:17:36+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:13+00:00",
+      "status": "no-stable-ipa"
+    },
+    "nicktoumpelis/hibeacons": {
+      "repository": "nicktoumpelis/HiBeacons",
+      "stars": 1147,
+      "nextCheckAt": "2027-01-06T14:18:14+00:00",
+      "lastSeenAt": "2026-12-30T14:17:36+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:14+00:00",
+      "status": "checked"
+    },
+    "applikeysolutions/gravityslider": {
+      "repository": "ApplikeySolutions/GravitySlider",
+      "stars": 1081,
+      "nextCheckAt": "2027-01-06T14:18:15+00:00",
+      "lastSeenAt": "2026-12-30T14:17:36+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:15+00:00",
+      "status": "checked"
+    },
+    "danielou1208/stardive": {
+      "repository": "DanielOu1208/stardive",
+      "stars": 976,
+      "nextCheckAt": "2027-01-06T14:18:24+00:00",
+      "lastSeenAt": "2026-12-30T14:17:36+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:24+00:00",
+      "status": "no-stable-ipa"
+    },
+    "phone-harness/mcp": {
+      "repository": "phone-harness/mcp",
+      "stars": 882,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
+    },
+    "nab138/crosscode": {
+      "repository": "nab138/CrossCode",
+      "stars": 782,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
+    },
+    "ivanvorobei/spindicator": {
+      "repository": "ivanvorobei/SPIndicator",
+      "stars": 757,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
+    },
+    "vinhnx/clendar": {
+      "repository": "vinhnx/Clendar",
+      "stars": 749,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "ofthewolf/ubottomsheet": {
+      "repository": "OfTheWolf/UBottomSheet",
+      "stars": 741,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
+    },
+    "leonickson1/swiftlet": {
+      "repository": "leonickson1/Swiftlet",
+      "stars": 706,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
+    },
+    "pluwen/apple-device-model-list": {
+      "repository": "pluwen/apple-device-model-list",
+      "stars": 681,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "metrodroid/metrodroid": {
+      "repository": "metrodroid/metrodroid",
+      "stars": 677,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
+    },
+    "belledonnecommunications/linphone-iphone": {
+      "repository": "BelledonneCommunications/linphone-iphone",
+      "stars": 669,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
+    },
+    "jfarcand/mirroir-mcp": {
+      "repository": "jfarcand/mirroir-mcp",
+      "stars": 624,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
+    },
+    "focuspointslrc/focus-points": {
+      "repository": "FocusPointsLrC/Focus-Points",
+      "stars": 587,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
+    },
+    "kanecheshire/showtime": {
+      "repository": "KaneCheshire/ShowTime",
+      "stars": 584,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "nathantannar4/engine": {
+      "repository": "nathantannar4/Engine",
+      "stars": 582,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:36+00:00"
+    },
+    "devsc/wsprogresshud": {
+      "repository": "devSC/WSProgressHUD",
+      "stars": 579,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "swiftybeaver/swiftybeaver": {
+      "repository": "SwiftyBeaver/SwiftyBeaver",
+      "stars": 6039,
+      "nextCheckAt": "2027-01-06T14:17:48+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:48+00:00",
+      "status": "no-stable-ipa"
+    },
+    "exyte/macaw": {
+      "repository": "exyte/Macaw",
+      "stars": 6036,
+      "nextCheckAt": "2027-01-06T14:17:49+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:49+00:00",
+      "status": "no-stable-ipa"
+    },
+    "gluonfield/enchanted": {
+      "repository": "gluonfield/enchanted",
+      "stars": 6031,
+      "nextCheckAt": "2027-01-06T14:17:50+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:50+00:00",
+      "status": "checked"
+    },
+    "swift-ai/swift-ai": {
+      "repository": "Swift-AI/Swift-AI",
+      "stars": 6026,
+      "nextCheckAt": "2027-01-06T14:17:50+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:50+00:00",
+      "status": "checked"
+    },
+    "sparrowcode/permissionskit": {
+      "repository": "sparrowcode/PermissionsKit",
+      "stars": 5818,
+      "nextCheckAt": "2027-01-06T14:17:51+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:51+00:00",
+      "status": "checked"
+    },
+    "yalantis/koloda": {
+      "repository": "Yalantis/Koloda",
+      "stars": 5380,
+      "nextCheckAt": "2027-01-06T14:17:52+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:52+00:00",
+      "status": "checked"
+    },
+    "alexaubry/bulletinboard": {
+      "repository": "alexaubry/BulletinBoard",
+      "stars": 5322,
+      "nextCheckAt": "2027-01-06T14:17:53+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:53+00:00",
+      "status": "checked"
+    },
+    "eggswift/estabbarcontroller": {
+      "repository": "eggswift/ESTabBarController",
+      "stars": 5217,
+      "nextCheckAt": "2027-01-06T14:17:54+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:54+00:00",
+      "status": "checked"
+    },
+    "longitachi/zlphotobrowser": {
+      "repository": "longitachi/ZLPhotoBrowser",
+      "stars": 4990,
+      "nextCheckAt": "2027-01-06T14:17:55+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:55+00:00",
+      "status": "checked"
+    },
+    "sunshinejr/swiftyuserdefaults": {
+      "repository": "sunshinejr/SwiftyUserDefaults",
+      "stars": 4874,
+      "nextCheckAt": "2027-01-06T14:17:56+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:56+00:00",
+      "status": "checked"
+    },
+    "daltron/notificationbanner": {
+      "repository": "Daltron/NotificationBanner",
+      "stars": 4856,
+      "nextCheckAt": "2027-01-06T14:17:56+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:56+00:00",
+      "status": "checked"
+    },
+    "kelvinjin/animatedcollectionviewlayout": {
+      "repository": "KelvinJin/AnimatedCollectionViewLayout",
+      "stars": 4851,
+      "nextCheckAt": "2027-01-06T14:17:57+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:57+00:00",
+      "status": "checked"
+    },
+    "nmac427/swiftocr": {
+      "repository": "NMAC427/SwiftOCR",
+      "stars": 4629,
+      "nextCheckAt": "2027-01-06T14:17:58+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:58+00:00",
+      "status": "checked"
+    },
+    "soysaucelab/collectionkit": {
+      "repository": "SoySauceLab/CollectionKit",
+      "stars": 4517,
+      "nextCheckAt": "2027-01-06T14:17:59+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:17:59+00:00",
+      "status": "checked"
+    },
+    "yummypets/ypimagepicker": {
+      "repository": "Yummypets/YPImagePicker",
+      "stars": 4479,
+      "nextCheckAt": "2027-01-06T14:18:00+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:00+00:00",
+      "status": "checked"
+    },
+    "yagiz/bagel": {
+      "repository": "yagiz/Bagel",
+      "stars": 4432,
+      "nextCheckAt": "2027-01-06T14:18:01+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:01+00:00",
+      "status": "checked"
+    },
+    "calimarkus/jdstatusbarnotification": {
+      "repository": "calimarkus/JDStatusBarNotification",
+      "stars": 4322,
+      "nextCheckAt": "2027-01-06T14:18:02+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:02+00:00",
+      "status": "checked"
+    },
+    "cbpowell/marqueelabel": {
+      "repository": "cbpowell/MarqueeLabel",
+      "stars": 4291,
+      "nextCheckAt": "2027-01-06T14:18:02+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:02+00:00",
+      "status": "checked"
+    },
+    "paolocuscela/cards": {
+      "repository": "PaoloCuscela/Cards",
+      "stars": 4191,
+      "nextCheckAt": "2027-01-06T14:18:03+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:03+00:00",
+      "status": "checked"
+    },
+    "square/valet": {
+      "repository": "square/Valet",
+      "stars": 4173,
+      "nextCheckAt": "2027-01-06T14:18:04+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:04+00:00",
+      "status": "checked"
+    },
+    "apollographql/apollo-ios": {
+      "repository": "apollographql/apollo-ios",
+      "stars": 4042,
+      "nextCheckAt": "2027-01-06T14:18:05+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:05+00:00",
+      "status": "checked"
+    },
+    "davewoodcom/xcglogger": {
+      "repository": "DaveWoodCom/XCGLogger",
+      "stars": 3980,
+      "nextCheckAt": "2027-01-06T14:18:06+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:06+00:00",
+      "status": "no-stable-ipa"
+    },
+    "wordpress-mobile/wordpress-ios": {
+      "repository": "wordpress-mobile/WordPress-iOS",
+      "stars": 3904,
+      "nextCheckAt": "2027-01-06T14:18:06+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:06+00:00",
+      "status": "checked"
+    },
+    "yalantis/starwars.ios": {
+      "repository": "Yalantis/StarWars.iOS",
+      "stars": 3753,
+      "nextCheckAt": "2027-01-06T14:18:07+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:07+00:00",
+      "status": "checked"
+    },
+    "kasketis/netfox": {
+      "repository": "kasketis/netfox",
+      "stars": 3752,
+      "nextCheckAt": "2027-01-06T14:18:08+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:08+00:00",
+      "status": "checked"
+    },
+    "ramotion/swift-ui-animation-components-and-libraries": {
+      "repository": "Ramotion/swift-ui-animation-components-and-libraries",
+      "stars": 3718,
+      "nextCheckAt": "2027-01-06T14:18:09+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:09+00:00",
+      "status": "no-stable-ipa"
+    },
+    "shubham0812/swiftui-animations": {
+      "repository": "Shubham0812/SwiftUI-Animations",
+      "stars": 3644,
+      "nextCheckAt": "2027-01-06T14:18:10+00:00",
+      "lastSeenAt": "2026-12-30T14:17:38+00:00",
+      "lastCheckedAt": "2026-12-30T14:18:10+00:00",
+      "status": "no-stable-ipa"
+    },
+    "hiddevdploeg/billboard": {
+      "repository": "hiddevdploeg/Billboard",
+      "stars": 609,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "anatoliyv/assistantkit": {
+      "repository": "anatoliyv/AssistantKit",
+      "stars": 577,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "adamant-im/adamant-ios": {
+      "repository": "Adamant-im/adamant-iOS",
+      "stars": 490,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "samhenrigold/lighttouchmac": {
+      "repository": "samhenrigold/LightTouchMac",
+      "stars": 453,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "chrissotraidis/harkinianpad": {
+      "repository": "chrissotraidis/harkinianpad",
+      "stars": 448,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "d2r-mobile/d2r-mobile": {
+      "repository": "d2r-mobile/d2r-mobile",
+      "stars": 445,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "awis13/liberty-pro-max": {
+      "repository": "Awis13/liberty-pro-max",
+      "stars": 441,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "hjyssg/shigureader": {
+      "repository": "hjyssg/ShiguReader",
+      "stars": 418,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "edamov/pushok": {
+      "repository": "edamov/pushok",
+      "stars": 409,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "suversal/apple-store-inventory-monitor": {
+      "repository": "suversal/apple-store-inventory-monitor",
+      "stars": 406,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "cvs-health/ios-swiftui-accessibility-techniques": {
+      "repository": "cvs-health/ios-swiftui-accessibility-techniques",
+      "stars": 391,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "lukane/knphotobrowser": {
+      "repository": "LuKane/KNPhotoBrowser",
+      "stars": 373,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "sidebandstudio/eternalmonitor": {
+      "repository": "sidebandstudio/EternalMonitor",
+      "stars": 357,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "ntarasiuk/glass": {
+      "repository": "Ntarasiuk/glass",
+      "stars": 355,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "johnsundell/shapeshift": {
+      "repository": "JohnSundell/Shapeshift",
+      "stars": 335,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "kelvindaniyar/iphone-link": {
+      "repository": "kelvindaniyar/iphone-link",
+      "stars": 333,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "marioiannotta/splitviewdraganddrop": {
+      "repository": "MarioIannotta/SplitViewDragAndDrop",
+      "stars": 330,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "quick/spry": {
+      "repository": "Quick/Spry",
+      "stars": 321,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "andrewbennet/readinglistv1": {
+      "repository": "AndrewBennet/ReadingListV1",
+      "stars": 303,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "irccloud/ios": {
+      "repository": "irccloud/ios",
+      "stars": 301,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "paescebu/customkeyboardkit": {
+      "repository": "paescebu/CustomKeyboardKit",
+      "stars": 292,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "rootstrap/ios-base": {
+      "repository": "rootstrap/ios-base",
+      "stars": 284,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "aryan-techie/phonebox-dekko": {
+      "repository": "Aryan-Techie/phonebox-dekko",
+      "stars": 284,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "mamaral/xkcd-open-source": {
+      "repository": "mamaral/xkcd-Open-Source",
+      "stars": 267,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "rahatsagor/cmdpalm": {
+      "repository": "rahatsagor/CmdPalm",
+      "stars": 251,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "yahoojapan/uicollectionviewsplitlayout": {
+      "repository": "yahoojapan/UICollectionViewSplitLayout",
+      "stars": 236,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
+    },
+    "pylonide/pylon": {
+      "repository": "pylonide/pylon",
+      "stars": 232,
+      "nextCheckAt": null,
+      "lastSeenAt": "2026-12-30T14:17:40+00:00"
     }
   },
   "registry": {
@@ -3596,8 +4384,136 @@
       "status": "pending-review",
       "reason": "仓库热度与历史未达成熟门槛（1122 Stars / 至少 180 天）",
       "checkedAt": "2026-12-30T06:10:22+00:00"
+    },
+    "yangjiiii/3105": {
+      "repository": "https://github.com/YangJiiii/3105",
+      "stars": 1070,
+      "license": "GPL-3.0",
+      "release": "https://github.com/YangJiiii/3105/releases/tag/v2.0",
+      "assets": [
+        {
+          "name": "3105-2.0-build8-20260914-125906-unsigned.ipa",
+          "size": 4604223,
+          "downloads": 86667
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1070 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-30T14:18:16+00:00"
+    },
+    "xweiba/location-spoofer": {
+      "repository": "https://github.com/xweiba/location-spoofer",
+      "stars": 1068,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/xweiba/location-spoofer/releases/tag/v1.0.9",
+      "assets": [
+        {
+          "name": "Location-Spoofer-unsigned.ipa",
+          "size": 3971621,
+          "downloads": 1538
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1068 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-30T14:18:18+00:00"
+    },
+    "thunder-app/thunder": {
+      "repository": "https://github.com/thunder-app/thunder",
+      "stars": 1035,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/thunder-app/thunder/releases/tag/0.9.1",
+      "assets": [
+        {
+          "name": "thunder-v0.9.1.ipa",
+          "size": 36427852,
+          "downloads": 209
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-30T14:18:19+00:00"
+    },
+    "g-ray/pikatorrent": {
+      "repository": "https://github.com/G-Ray/pikatorrent",
+      "stars": 1033,
+      "license": "GPL-3.0",
+      "release": "https://github.com/G-Ray/pikatorrent/releases/tag/v0.15.0",
+      "assets": [
+        {
+          "name": "PikaTorrent-v0.15.0-ios.ipa",
+          "size": 38053348,
+          "downloads": 5229
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-30T14:18:20+00:00"
+    },
+    "sxuan-coder/open-apex-drama": {
+      "repository": "https://github.com/Sxuan-Coder/open-apex-drama",
+      "stars": 1000,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/Sxuan-Coder/open-apex-drama/releases/tag/v1.12.0",
+      "assets": [
+        {
+          "name": "ApexDrama-1.12.0_ios_unsigned.ipa",
+          "size": 22034451,
+          "downloads": 119
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1000 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-30T14:18:22+00:00"
+    },
+    "nearframe/openparsec": {
+      "repository": "https://github.com/NearFrame/OpenParsec",
+      "stars": 981,
+      "license": "GPL-3.0",
+      "release": "https://github.com/NearFrame/OpenParsec/releases/tag/2.1.0",
+      "assets": [
+        {
+          "name": "OpenParsec.ipa",
+          "size": 2015703,
+          "downloads": 295
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-30T14:18:23+00:00"
+    },
+    "yuandevteam/onexray": {
+      "repository": "https://github.com/YuanDevTeam/OneXray",
+      "stars": 962,
+      "license": "GPL-3.0",
+      "release": "https://github.com/YuanDevTeam/OneXray/releases/tag/v26.12.5",
+      "assets": [
+        {
+          "name": "OneXray-ios.ipa",
+          "size": 93506560,
+          "downloads": 183
+        }
+      ],
+      "status": "pending-review",
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力",
+      "checkedAt": "2026-12-30T14:18:28+00:00"
+    },
+    "pounat/absorb": {
+      "repository": "https://github.com/pounat/absorb",
+      "stars": 954,
+      "license": "GPL-3.0",
+      "release": "https://github.com/pounat/absorb/releases/tag/v1.16.0",
+      "assets": [
+        {
+          "name": "absorb-1.16.0-322.ipa",
+          "size": 50857326,
+          "downloads": 402
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（954 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T14:18:29+00:00"
     }
   },
   "refreshCursor": 0,
-  "lastRunAt": "2026-12-30T14:11:30+08:00"
+  "lastRunAt": "2026-12-30T22:20:08+08:00"
 }

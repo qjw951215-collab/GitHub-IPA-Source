@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T14:11:30+08:00",
+  "checkedAt": "2026-12-30T22:20:08+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -12,54 +12,54 @@
   "crawl": {
     "queries": [
       {
-        "query": "topic:ios topic:rss-reader stars:>=40",
+        "query": "topic:ios topic:subsonic stars:>=40",
         "page": 1,
-        "total": 6,
-        "returned": 6,
+        "total": 9,
+        "returned": 9,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:game stars:>=40",
+        "query": "topic:ios topic:swift stars:>=100",
         "page": 1,
-        "total": 85,
+        "total": 1854,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:openwrt stars:>=40",
-        "page": 1,
-        "total": 2,
-        "returned": 2,
+        "query": "topic:ios-app stars:>=100",
+        "page": 2,
+        "total": 276,
+        "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:utilities stars:>=40",
-        "page": 1,
-        "total": 2,
-        "returned": 2,
+        "query": "topic:iphone stars:>=100",
+        "page": 2,
+        "total": 286,
+        "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:note-taking stars:>=40",
-        "page": 1,
-        "total": 14,
-        "returned": 14,
+        "query": "topic:ios stars:>=100 language:Swift",
+        "page": 2,
+        "total": 1964,
+        "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:jellyfin stars:>=40",
-        "page": 1,
-        "total": 18,
-        "returned": 18,
+        "query": "topic:ipad stars:>=100",
+        "page": 2,
+        "total": 155,
+        "returned": 50,
         "status": "ok"
       }
     ],
-    "newRepositories": 46,
+    "newRepositories": 111,
     "scanned": 60,
     "deferred": 0,
-    "queuedRepositories": 398,
-    "pendingDue": 158,
-    "checkedRepositories": 240,
+    "queuedRepositories": 509,
+    "pendingDue": 209,
+    "checkedRepositories": 300,
     "apiCalls": 259,
     "deepDownloadedBytes": 5586600,
     "fullInspections": 1,
@@ -766,6 +766,134 @@
       "status": "pending-review",
       "reason": "仓库热度与历史未达成熟门槛（1122 Stars / 至少 180 天）",
       "checkedAt": "2026-12-30T06:10:22+00:00"
+    },
+    {
+      "repository": "https://github.com/YangJiiii/3105",
+      "stars": 1070,
+      "license": "GPL-3.0",
+      "release": "https://github.com/YangJiiii/3105/releases/tag/v2.0",
+      "assets": [
+        {
+          "name": "3105-2.0-build8-20260914-125906-unsigned.ipa",
+          "size": 4604223,
+          "downloads": 86667
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1070 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-30T14:18:16+00:00"
+    },
+    {
+      "repository": "https://github.com/xweiba/location-spoofer",
+      "stars": 1068,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/xweiba/location-spoofer/releases/tag/v1.0.9",
+      "assets": [
+        {
+          "name": "Location-Spoofer-unsigned.ipa",
+          "size": 3971621,
+          "downloads": 1538
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1068 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-30T14:18:18+00:00"
+    },
+    {
+      "repository": "https://github.com/thunder-app/thunder",
+      "stars": 1035,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/thunder-app/thunder/releases/tag/0.9.1",
+      "assets": [
+        {
+          "name": "thunder-v0.9.1.ipa",
+          "size": 36427852,
+          "downloads": 209
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-30T14:18:19+00:00"
+    },
+    {
+      "repository": "https://github.com/G-Ray/pikatorrent",
+      "stars": 1033,
+      "license": "GPL-3.0",
+      "release": "https://github.com/G-Ray/pikatorrent/releases/tag/v0.15.0",
+      "assets": [
+        {
+          "name": "PikaTorrent-v0.15.0-ios.ipa",
+          "size": 38053348,
+          "downloads": 5229
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-30T14:18:20+00:00"
+    },
+    {
+      "repository": "https://github.com/Sxuan-Coder/open-apex-drama",
+      "stars": 1000,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/Sxuan-Coder/open-apex-drama/releases/tag/v1.12.0",
+      "assets": [
+        {
+          "name": "ApexDrama-1.12.0_ios_unsigned.ipa",
+          "size": 22034451,
+          "downloads": 119
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1000 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-30T14:18:22+00:00"
+    },
+    {
+      "repository": "https://github.com/NearFrame/OpenParsec",
+      "stars": 981,
+      "license": "GPL-3.0",
+      "release": "https://github.com/NearFrame/OpenParsec/releases/tag/2.1.0",
+      "assets": [
+        {
+          "name": "OpenParsec.ipa",
+          "size": 2015703,
+          "downloads": 295
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-30T14:18:23+00:00"
+    },
+    {
+      "repository": "https://github.com/YuanDevTeam/OneXray",
+      "stars": 962,
+      "license": "GPL-3.0",
+      "release": "https://github.com/YuanDevTeam/OneXray/releases/tag/v26.12.5",
+      "assets": [
+        {
+          "name": "OneXray-ios.ipa",
+          "size": 93506560,
+          "downloads": 183
+        }
+      ],
+      "status": "pending-review",
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力",
+      "checkedAt": "2026-12-30T14:18:28+00:00"
+    },
+    {
+      "repository": "https://github.com/pounat/absorb",
+      "stars": 954,
+      "license": "GPL-3.0",
+      "release": "https://github.com/pounat/absorb/releases/tag/v1.16.0",
+      "assets": [
+        {
+          "name": "absorb-1.16.0-322.ipa",
+          "size": 50857326,
+          "downloads": 402
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（954 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T14:18:29+00:00"
     }
   ]
 }
