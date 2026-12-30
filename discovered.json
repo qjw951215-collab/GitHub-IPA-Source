@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T07:31:43+08:00",
+  "checkedAt": "2026-12-30T14:11:30+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -12,54 +12,54 @@
   "crawl": {
     "queries": [
       {
-        "query": "topic:ios-apps stars:>=100",
+        "query": "topic:ios topic:rss-reader stars:>=40",
+        "page": 1,
+        "total": 6,
+        "returned": 6,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios topic:game stars:>=40",
+        "page": 1,
+        "total": 85,
+        "returned": 50,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios topic:openwrt stars:>=40",
         "page": 1,
         "total": 2,
         "returned": 2,
         "status": "ok"
       },
       {
-        "query": "topic:swiftui stars:>=100",
+        "query": "topic:ios topic:utilities stars:>=40",
         "page": 1,
-        "total": 1400,
-        "returned": 50,
+        "total": 2,
+        "returned": 2,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:productivity stars:>=50",
+        "query": "topic:ios topic:note-taking stars:>=40",
         "page": 1,
-        "total": 35,
-        "returned": 35,
+        "total": 14,
+        "returned": 14,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:ebook-reader stars:>=40",
+        "query": "topic:ios topic:jellyfin stars:>=40",
         "page": 1,
-        "total": 10,
-        "returned": 10,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios topic:music-player stars:>=40",
-        "page": 1,
-        "total": 54,
-        "returned": 50,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios topic:photo-editor stars:>=40",
-        "page": 1,
-        "total": 5,
-        "returned": 5,
+        "total": 18,
+        "returned": 18,
         "status": "ok"
       }
     ],
-    "newRepositories": 77,
+    "newRepositories": 46,
     "scanned": 60,
     "deferred": 0,
-    "queuedRepositories": 352,
-    "pendingDue": 172,
-    "checkedRepositories": 180,
+    "queuedRepositories": 398,
+    "pendingDue": 158,
+    "checkedRepositories": 240,
     "apiCalls": 259,
     "deepDownloadedBytes": 5586600,
     "fullInspections": 1,
@@ -168,6 +168,22 @@
       "reason": "官方源、许可证、稳定 IPA、哈希、Bundle ID、平台、图标及基础隐私能力核验通过，已自动加入应用库"
     },
     {
+      "repository": "https://github.com/vcmi/vcmi",
+      "stars": 6139,
+      "license": "GPL-2.0",
+      "release": "https://github.com/vcmi/vcmi/releases/tag/1.8.0",
+      "assets": [
+        {
+          "name": "VCMI-iOS.ipa",
+          "size": 33501373,
+          "downloads": 484
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-30T06:09:51+00:00"
+    },
+    {
       "repository": "https://github.com/jiangtian616/JHenTai",
       "stars": 6067,
       "license": "Apache-2.0",
@@ -182,6 +198,27 @@
       "status": "pending-review",
       "reason": "缺少明确 iOS 项目分类",
       "checkedAt": "2026-12-29T17:59:53+00:00"
+    },
+    {
+      "repository": "https://github.com/streamyfin/streamyfin",
+      "stars": 5471,
+      "license": "MPL-2.0",
+      "release": "https://github.com/streamyfin/streamyfin/releases/tag/v0.56.0",
+      "assets": [
+        {
+          "name": "streamyfin-ios-tv.ipa",
+          "size": 63870188,
+          "downloads": 18
+        },
+        {
+          "name": "streamyfin-ios.ipa",
+          "size": 80306963,
+          "downloads": 241
+        }
+      ],
+      "status": "pending-review",
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力",
+      "checkedAt": "2026-12-30T06:09:52+00:00"
     },
     {
       "repository": "https://github.com/jhaizhou-ops/S2Arm",
@@ -585,6 +622,150 @@
       "status": "pending-review",
       "reason": "仓库热度与历史未达成熟门槛（1659 Stars / 至少 180 天）",
       "checkedAt": "2026-12-29T23:30:52+00:00"
+    },
+    {
+      "repository": "https://github.com/frs0n/GestaltEdit",
+      "stars": 1598,
+      "license": "GPL-3.0",
+      "release": "https://github.com/frs0n/GestaltEdit/releases/tag/v3.0.4",
+      "assets": [
+        {
+          "name": "GestaltEdit-v3.0.4-adhoc.ipa",
+          "size": 6031105,
+          "downloads": 6370
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1598 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-30T06:09:57+00:00"
+    },
+    {
+      "repository": "https://github.com/Kyosee/VeneraX",
+      "stars": 1556,
+      "license": "GPL-3.0",
+      "release": "https://github.com/Kyosee/VeneraX/releases/tag/v3.0.7",
+      "assets": [
+        {
+          "name": "VeneraX-ios-3.0.7+273.ipa",
+          "size": 41448398,
+          "downloads": 815
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-30T06:09:58+00:00"
+    },
+    {
+      "repository": "https://github.com/missuo/kumone",
+      "stars": 1553,
+      "license": "LGPL-3.0",
+      "release": "https://github.com/missuo/kumone/releases/tag/v0.4.2",
+      "assets": [
+        {
+          "name": "Kumone-iOS-0.4.2.ipa",
+          "size": 4772249,
+          "downloads": 5583
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1553 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-30T06:09:58+00:00"
+    },
+    {
+      "repository": "https://github.com/CKopoer/BiliSail",
+      "stars": 1445,
+      "license": "GPL-3.0",
+      "release": "https://github.com/CKopoer/BiliSail/releases/tag/v1.3.4%2B7",
+      "assets": [
+        {
+          "name": "BiliSail-1.3.4+7-ios-arm64-unsigned.ipa",
+          "size": 49308789,
+          "downloads": 648
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1445 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-30T06:10:02+00:00"
+    },
+    {
+      "repository": "https://github.com/TG-Twilight/c001apk",
+      "stars": 1375,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/TG-Twilight/c001apk/releases/tag/1.5.9-release",
+      "assets": [
+        {
+          "name": "c001apk-1.5.9+20261217-ios-arm64-unsigned.ipa",
+          "size": 13952208,
+          "downloads": 385
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1375 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-30T06:10:07+00:00"
+    },
+    {
+      "repository": "https://github.com/mrdrvt99/YouProEXTRA",
+      "stars": 1328,
+      "license": "GPL-3.0",
+      "release": "https://github.com/mrdrvt99/YouProEXTRA/releases/tag/ytl-ipa7",
+      "assets": [
+        {
+          "name": "YouTubePlus_21.51.1_6.0.3.ipa",
+          "size": 158453359,
+          "downloads": 4149
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-30T06:10:09+00:00"
+    },
+    {
+      "repository": "https://github.com/hajisensai/Fushi",
+      "stars": 1305,
+      "license": "GPL-3.0",
+      "release": "https://github.com/hajisensai/Fushi/releases/tag/v3.4.2",
+      "assets": [
+        {
+          "name": "fushi-3.4.2-ios.ipa",
+          "size": 104927362,
+          "downloads": 768
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-30T06:10:10+00:00"
+    },
+    {
+      "repository": "https://github.com/lo-cafe/winston",
+      "stars": 1244,
+      "license": "GPL-3.0",
+      "release": "https://github.com/lo-cafe/winston/releases/tag/v1.1.5",
+      "assets": [
+        {
+          "name": "winston.ipa",
+          "size": 50003343,
+          "downloads": 16418
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-30T06:10:14+00:00"
+    },
+    {
+      "repository": "https://github.com/soci-art/3uFPSync-iOS",
+      "stars": 1122,
+      "license": "MIT",
+      "release": "https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build3",
+      "assets": [
+        {
+          "name": "3uFPSync-iOS-1.1.0-build3-unsigned.ipa",
+          "size": 9889751,
+          "downloads": 579
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1122 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-30T06:10:22+00:00"
     }
   ]
 }
