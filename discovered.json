@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T22:20:08+08:00",
+  "checkedAt": "2026-12-31T07:35:39+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -12,57 +12,57 @@
   "crawl": {
     "queries": [
       {
-        "query": "topic:ios topic:subsonic stars:>=40",
+        "query": "topic:altstore stars:>=100",
         "page": 1,
-        "total": 9,
-        "returned": 9,
+        "total": 20,
+        "returned": 20,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:swift stars:>=100",
+        "query": "topic:sidestore stars:>=100",
         "page": 1,
-        "total": 1854,
+        "total": 23,
+        "returned": 23,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ipados stars:>=100",
+        "page": 2,
+        "total": 121,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:ios-app stars:>=100",
+        "query": "topic:sideloading stars:>=100",
+        "page": 1,
+        "total": 45,
+        "returned": 45,
+        "status": "ok"
+      },
+      {
+        "query": "ipa in:description stars:>=100",
         "page": 2,
-        "total": 276,
+        "total": 125,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:iphone stars:>=100",
+        "query": "altstore in:readme stars:>=100 language:Swift",
         "page": 2,
-        "total": 286,
-        "returned": 50,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios stars:>=100 language:Swift",
-        "page": 2,
-        "total": 1964,
-        "returned": 50,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ipad stars:>=100",
-        "page": 2,
-        "total": 155,
+        "total": 103,
         "returned": 50,
         "status": "ok"
       }
     ],
-    "newRepositories": 111,
+    "newRepositories": 66,
     "scanned": 60,
     "deferred": 0,
-    "queuedRepositories": 509,
-    "pendingDue": 209,
-    "checkedRepositories": 300,
+    "queuedRepositories": 575,
+    "pendingDue": 215,
+    "checkedRepositories": 360,
     "apiCalls": 259,
-    "deepDownloadedBytes": 5586600,
-    "fullInspections": 1,
+    "deepDownloadedBytes": 27800089,
+    "fullInspections": 3,
     "catalogCheckedThisRun": 63,
     "catalogDeferred": 0
   },
@@ -894,6 +894,294 @@
       "status": "pending-review",
       "reason": "仓库热度与历史未达成熟门槛（954 Stars / 至少 365 天）",
       "checkedAt": "2026-12-30T14:18:29+00:00"
+    },
+    {
+      "repository": "https://github.com/Clarklevis1995/dsh-mobile",
+      "stars": 911,
+      "license": "MIT",
+      "release": "https://github.com/Clarklevis1995/dsh-mobile/releases/tag/v1.9.4",
+      "assets": [
+        {
+          "name": "Whaleness-iOS-v1.9.3-build53-adhoc.ipa",
+          "size": 44370256,
+          "downloads": 31
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（911 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:33:48+00:00"
+    },
+    {
+      "repository": "https://github.com/zyfzsi/NinebotDash",
+      "stars": 908,
+      "license": "GPL-3.0",
+      "release": "https://github.com/zyfzsi/NinebotDash/releases/tag/v1.7.3",
+      "assets": [
+        {
+          "name": "NinebotDash-1.7.3-build36-unsigned.ipa",
+          "size": 18491426,
+          "downloads": 2229
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（908 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:33:48+00:00"
+    },
+    {
+      "repository": "https://github.com/huamurui/zhihu-minus-minus",
+      "stars": 893,
+      "license": "GPL-3.0",
+      "release": "https://github.com/huamurui/zhihu-minus-minus/releases/tag/v0.10.3",
+      "assets": [
+        {
+          "name": "zhihu-minus-minus-v0.10.3-unsigned.ipa",
+          "size": 15361147,
+          "downloads": 2436
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（893 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:33:50+00:00"
+    },
+    {
+      "repository": "https://github.com/pa-jesusf/KikoFlu",
+      "stars": 893,
+      "license": "GPL-3.0",
+      "release": "https://github.com/pa-jesusf/KikoFlu/releases/tag/v3.8.2",
+      "assets": [
+        {
+          "name": "KikoFlu-ios-unsigned_382.ipa",
+          "size": 13375072,
+          "downloads": 1090
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-30T23:33:50+00:00"
+    },
+    {
+      "repository": "https://github.com/Re13orn/IPA-Decrypt",
+      "stars": 863,
+      "license": "GPL-3.0",
+      "release": "https://github.com/Re13orn/IPA-Decrypt/releases/tag/v1.2.9",
+      "assets": [
+        {
+          "name": "IPA-Decrypt-iOS-1.1.7-unsigned.ipa",
+          "size": 100704056,
+          "downloads": 1106
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（863 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:33:55+00:00"
+    },
+    {
+      "repository": "https://github.com/JellyBookOrg/JellyBook",
+      "stars": 860,
+      "license": "MIT",
+      "release": "https://github.com/JellyBookOrg/JellyBook/releases/tag/v1.4.2",
+      "assets": [
+        {
+          "name": "JellyBook-Release.ipa",
+          "size": 14674453,
+          "downloads": 801
+        }
+      ],
+      "status": "pending-review",
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力",
+      "checkedAt": "2026-12-30T23:33:54+00:00"
+    },
+    {
+      "repository": "https://github.com/sun-jiao/flut-renamer",
+      "stars": 842,
+      "license": "GPL-3.0",
+      "release": "https://github.com/sun-jiao/flut-renamer/releases/tag/v1.6.3",
+      "assets": [
+        {
+          "name": "flut-renamer-ios-unsigned.ipa",
+          "size": 10028306,
+          "downloads": 258
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-30T23:33:59+00:00"
+    },
+    {
+      "repository": "https://github.com/akashdh11/skystream",
+      "stars": 810,
+      "license": "GPL-3.0",
+      "release": "https://github.com/akashdh11/skystream/releases/tag/v2.9.0",
+      "assets": [
+        {
+          "name": "skystream-ios-unsigned-v2.9.0.ipa",
+          "size": 75949734,
+          "downloads": 2739
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（810 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:34:02+00:00"
+    },
+    {
+      "repository": "https://github.com/fabio914/RealityMixer",
+      "stars": 810,
+      "license": "GPL-2.0",
+      "release": "https://github.com/fabio914/RealityMixer/releases/tag/0.6.0",
+      "assets": [
+        {
+          "name": "RealityMixer.ipa",
+          "size": 40315603,
+          "downloads": 522
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-30T23:34:01+00:00"
+    },
+    {
+      "repository": "https://github.com/chrissotraidis/kartpad",
+      "stars": 797,
+      "license": "GPL-3.0",
+      "release": "https://github.com/chrissotraidis/kartpad/releases/tag/v0.8.17",
+      "assets": [
+        {
+          "name": "KartPad-v0.8.17-ios-for-padmint.ipa",
+          "size": 9633092,
+          "downloads": 156
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（797 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:34:04+00:00"
+    },
+    {
+      "repository": "https://github.com/AneryCoft/course_helper",
+      "stars": 794,
+      "license": "GPL-3.0",
+      "release": "https://github.com/AneryCoft/course_helper/releases/tag/v1.2.8",
+      "assets": [
+        {
+          "name": "CourseHelper_1.2.8_unsigned.ipa",
+          "size": 26684078,
+          "downloads": 463
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（794 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:34:05+00:00"
+    },
+    {
+      "repository": "https://github.com/Nyasami/Ksign",
+      "stars": 794,
+      "license": "GPL-3.0",
+      "release": "https://github.com/Nyasami/Ksign/releases/tag/v1.6",
+      "assets": [
+        {
+          "name": "Ksign.ipa",
+          "size": 16394645,
+          "downloads": 177975
+        }
+      ],
+      "status": "pending-review",
+      "reason": "项目用途存在需审查的版权、隐私、签名或安全敏感能力",
+      "checkedAt": "2026-12-30T23:34:06+00:00"
+    },
+    {
+      "repository": "https://github.com/SpeedBreakerProject/speedbreaker",
+      "stars": 793,
+      "license": "GPL-3.0",
+      "release": "https://github.com/SpeedBreakerProject/speedbreaker/releases/tag/v0.2.10",
+      "assets": [
+        {
+          "name": "SpeedBreaker-0.2.10-ios.ipa",
+          "size": 27845459,
+          "downloads": 191
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（793 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:34:06+00:00"
+    },
+    {
+      "repository": "https://github.com/share121/inter-knot",
+      "stars": 787,
+      "license": "MIT",
+      "release": "https://github.com/share121/inter-knot/releases/tag/v2.16.9%2B36",
+      "assets": [
+        {
+          "name": "inter_knot_ios.ipa",
+          "size": 26951723,
+          "downloads": 892
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-30T23:34:07+00:00"
+    },
+    {
+      "repository": "https://github.com/Rhine-Music-Database/Rhine-Music-Database",
+      "stars": 757,
+      "license": "MIT",
+      "release": "https://github.com/Rhine-Music-Database/Rhine-Music-Database/releases/tag/v2.3.25",
+      "assets": [
+        {
+          "name": "RhineMusicDatabase-v2.3.25-ios-unsigned.ipa",
+          "size": 77276089,
+          "downloads": 55
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（757 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:34:12+00:00"
+    },
+    {
+      "repository": "https://github.com/chrissotraidis/bluewake",
+      "stars": 751,
+      "license": "GPL-3.0",
+      "release": "https://github.com/chrissotraidis/bluewake/releases/tag/v0.14.0",
+      "assets": [
+        {
+          "name": "BlueWake-v0.14.0-ios-unsigned.ipa",
+          "size": 6374077,
+          "downloads": 624
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（751 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:34:13+00:00"
+    },
+    {
+      "repository": "https://github.com/ResistanceTo/MiniWatts",
+      "stars": 738,
+      "license": "Apache-2.0",
+      "release": "https://github.com/ResistanceTo/MiniWatts/releases/tag/v1.9.0",
+      "assets": [
+        {
+          "name": "MiniWatts-unsigned.ipa",
+          "size": 5053770,
+          "downloads": 1058
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（738 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:34:15+00:00"
+    },
+    {
+      "repository": "https://github.com/warreth/OpenlibExtended",
+      "stars": 690,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/warreth/OpenlibExtended/releases/tag/v1.9.0",
+      "assets": [
+        {
+          "name": "openlib-ios-1.9.0.ipa",
+          "size": 15498397,
+          "downloads": 85
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（690 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-30T23:34:23+00:00"
     }
   ]
 }
