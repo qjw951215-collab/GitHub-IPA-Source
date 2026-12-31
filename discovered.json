@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T07:35:39+08:00",
+  "checkedAt": "2026-12-31T14:11:22+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -12,56 +12,56 @@
   "crawl": {
     "queries": [
       {
-        "query": "topic:altstore stars:>=100",
-        "page": 1,
-        "total": 20,
-        "returned": 20,
-        "status": "ok"
-      },
-      {
-        "query": "topic:sidestore stars:>=100",
-        "page": 1,
-        "total": 23,
-        "returned": 23,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ipados stars:>=100",
+        "query": "ios ipa in:readme stars:>=100 language:Swift",
         "page": 2,
-        "total": 121,
+        "total": 220,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:sideloading stars:>=100",
+        "query": "ios ipa in:readme stars:>=100 language:Dart",
+        "page": 2,
+        "total": 138,
+        "returned": 50,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios-apps stars:>=100",
         "page": 1,
-        "total": 45,
-        "returned": 45,
+        "total": 2,
+        "returned": 2,
         "status": "ok"
       },
       {
-        "query": "ipa in:description stars:>=100",
+        "query": "topic:swiftui stars:>=100",
         "page": 2,
-        "total": 125,
+        "total": 1405,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "altstore in:readme stars:>=100 language:Swift",
-        "page": 2,
-        "total": 103,
-        "returned": 50,
+        "query": "topic:ios topic:productivity stars:>=50",
+        "page": 1,
+        "total": 34,
+        "returned": 34,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios topic:ebook-reader stars:>=40",
+        "page": 1,
+        "total": 10,
+        "returned": 10,
         "status": "ok"
       }
     ],
-    "newRepositories": 66,
+    "newRepositories": 77,
     "scanned": 60,
     "deferred": 0,
-    "queuedRepositories": 575,
-    "pendingDue": 215,
-    "checkedRepositories": 360,
+    "queuedRepositories": 652,
+    "pendingDue": 232,
+    "checkedRepositories": 420,
     "apiCalls": 259,
-    "deepDownloadedBytes": 27800089,
+    "deepDownloadedBytes": 164199013,
     "fullInspections": 3,
     "catalogCheckedThisRun": 63,
     "catalogDeferred": 0
@@ -800,6 +800,27 @@
       "checkedAt": "2026-12-30T14:18:18+00:00"
     },
     {
+      "repository": "https://github.com/D1ngtalk/iap2loc",
+      "stars": 1050,
+      "license": "GPL-3.0",
+      "release": "https://github.com/D1ngtalk/iap2loc/releases/tag/v0.2.5",
+      "assets": [
+        {
+          "name": "iap2loc-ios-bundled.ipa",
+          "size": 4534295,
+          "downloads": 210
+        },
+        {
+          "name": "iap2loc-ios.ipa",
+          "size": 4507328,
+          "downloads": 49
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（1050 Stars / 至少 180 天）",
+      "checkedAt": "2026-12-31T06:09:12+00:00"
+    },
+    {
       "repository": "https://github.com/thunder-app/thunder",
       "stars": 1035,
       "license": "AGPL-3.0",
@@ -960,6 +981,22 @@
       "checkedAt": "2026-12-30T23:33:50+00:00"
     },
     {
+      "repository": "https://github.com/ChrisMack32/Locus",
+      "stars": 867,
+      "license": "MIT",
+      "release": "https://github.com/ChrisMack32/Locus/releases/tag/v1.0.3",
+      "assets": [
+        {
+          "name": "Locus-1.0.3.ipa",
+          "size": 7152965,
+          "downloads": 8624
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（867 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T06:09:13+00:00"
+    },
+    {
       "repository": "https://github.com/Re13orn/IPA-Decrypt",
       "stars": 863,
       "license": "GPL-3.0",
@@ -1038,6 +1075,27 @@
       "status": "pending-review",
       "reason": "缺少可明确判断的低风险应用用途",
       "checkedAt": "2026-12-30T23:34:01+00:00"
+    },
+    {
+      "repository": "https://github.com/iiranlin/CatLoc",
+      "stars": 805,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/iiranlin/CatLoc/releases/tag/v1.0.0-build.7",
+      "assets": [
+        {
+          "name": "CatLoc-1.0-7-unsigned.ipa",
+          "size": 3606183,
+          "downloads": 1711
+        },
+        {
+          "name": "CatLoc-Unsigned-20261225.ipa",
+          "size": 6760604,
+          "downloads": 1005
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（805 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T06:09:14+00:00"
     },
     {
       "repository": "https://github.com/chrissotraidis/kartpad",
@@ -1120,6 +1178,27 @@
       "checkedAt": "2026-12-30T23:34:07+00:00"
     },
     {
+      "repository": "https://github.com/OpenMinis/iCTRL",
+      "stars": 772,
+      "license": "Apache-2.0",
+      "release": "https://github.com/OpenMinis/iCTRL/releases/tag/v1.98.26",
+      "assets": [
+        {
+          "name": "iCTRL.ipa",
+          "size": 8841295,
+          "downloads": 1214
+        },
+        {
+          "name": "iCTRLUITests-Runner.ipa",
+          "size": 1891134,
+          "downloads": 915
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（772 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T06:09:15+00:00"
+    },
+    {
       "repository": "https://github.com/Rhine-Music-Database/Rhine-Music-Database",
       "stars": 757,
       "license": "MIT",
@@ -1182,6 +1261,75 @@
       "status": "pending-review",
       "reason": "仓库热度与历史未达成熟门槛（690 Stars / 至少 365 天）",
       "checkedAt": "2026-12-30T23:34:23+00:00"
+    },
+    {
+      "repository": "https://github.com/123huaiyy/LiveContainer-Ultimate",
+      "stars": 652,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/123huaiyy/LiveContainer-Ultimate/releases/tag/v3.8.18.7-ultimate",
+      "assets": [
+        {
+          "name": "LiveContainer-SideStore-3.8.18-Ultimate-ThemeMod.ipa",
+          "size": 89986028,
+          "downloads": 67
+        },
+        {
+          "name": "LiveContainer-SideStore-3.8.18-Ultimate.ipa",
+          "size": 86998066,
+          "downloads": 29
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（652 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T06:09:22+00:00"
+    },
+    {
+      "repository": "https://github.com/81199000/DouDuo",
+      "stars": 649,
+      "license": "GPL-3.0",
+      "release": "https://github.com/81199000/DouDuo/releases/tag/v3.3.0",
+      "assets": [
+        {
+          "name": "DouDuo-3.3.0-unsigned.ipa",
+          "size": 25364557,
+          "downloads": 2034
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（649 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T06:09:23+00:00"
+    },
+    {
+      "repository": "https://github.com/oneamendez/crate-ios",
+      "stars": 593,
+      "license": "MPL-2.0",
+      "release": "https://github.com/oneamendez/crate-ios/releases/tag/v0.2.1",
+      "assets": [
+        {
+          "name": "crate-unsigned.ipa",
+          "size": 16387842,
+          "downloads": 1400
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（593 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T06:09:35+00:00"
+    },
+    {
+      "repository": "https://github.com/kbykb/CupO-X",
+      "stars": 587,
+      "license": "MIT",
+      "release": "https://github.com/kbykb/CupO-X/releases/tag/v1.0.40",
+      "assets": [
+        {
+          "name": "CupO-X-v1.0.40-ios-unsigned.ipa",
+          "size": 17160326,
+          "downloads": 35
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（587 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T06:09:37+00:00"
     }
   ]
 }
