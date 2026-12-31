@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T22:30:25+08:00",
+  "checkedAt": "2027-01-01T07:31:24+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -12,57 +12,57 @@
   "crawl": {
     "queries": [
       {
-        "query": "topic:ios topic:music-player stars:>=40",
+        "query": "topic:ios topic:note-taking stars:>=40",
+        "page": 1,
+        "total": 14,
+        "returned": 14,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios topic:jellyfin stars:>=40",
+        "page": 1,
+        "total": 18,
+        "returned": 18,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios topic:subsonic stars:>=40",
+        "page": 1,
+        "total": 9,
+        "returned": 9,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios topic:swift stars:>=100",
         "page": 2,
-        "total": 55,
-        "returned": 5,
+        "total": 1855,
+        "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:photo-editor stars:>=40",
-        "page": 1,
-        "total": 4,
-        "returned": 4,
+        "query": "topic:ios-app stars:>=100",
+        "page": 3,
+        "total": 277,
+        "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:rss-reader stars:>=40",
-        "page": 1,
-        "total": 6,
-        "returned": 6,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios topic:game stars:>=40",
-        "page": 2,
-        "total": 85,
-        "returned": 35,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios topic:openwrt stars:>=40",
-        "page": 1,
-        "total": 2,
-        "returned": 2,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios topic:utilities stars:>=40",
-        "page": 1,
-        "total": 2,
-        "returned": 2,
+        "query": "topic:iphone stars:>=100",
+        "page": 3,
+        "total": 286,
+        "returned": 50,
         "status": "ok"
       }
     ],
-    "newRepositories": 0,
+    "newRepositories": 54,
     "scanned": 60,
     "deferred": 0,
-    "queuedRepositories": 652,
-    "pendingDue": 172,
-    "checkedRepositories": 480,
+    "queuedRepositories": 706,
+    "pendingDue": 166,
+    "checkedRepositories": 540,
     "apiCalls": 259,
-    "deepDownloadedBytes": 5586600,
-    "fullInspections": 1,
+    "deepDownloadedBytes": 155143620,
+    "fullInspections": 4,
     "catalogCheckedThisRun": 63,
     "catalogDeferred": 0
   },
@@ -1433,6 +1433,22 @@
       "checkedAt": "2026-12-31T14:28:12+00:00"
     },
     {
+      "repository": "https://github.com/hridaya423/phonedriver",
+      "stars": 520,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/hridaya423/phonedriver/releases/tag/v0.2.5",
+      "assets": [
+        {
+          "name": "PhonedriverRunner.ipa",
+          "size": 69271,
+          "downloads": 42
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（520 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T23:29:51+00:00"
+    },
+    {
       "repository": "https://github.com/wzgrx/PureLive",
       "stars": 503,
       "license": "AGPL-3.0",
@@ -1555,6 +1571,38 @@
       "checkedAt": "2026-12-31T14:28:40+00:00"
     },
     {
+      "repository": "https://github.com/WhiteBr1ck/MyPlayerGO",
+      "stars": 427,
+      "license": "GPL-3.0",
+      "release": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/tag/v0.2.5",
+      "assets": [
+        {
+          "name": "MyPlayerGO-0.2.5-ios-arm64-unsigned.ipa",
+          "size": 35421320,
+          "downloads": 13
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（427 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T23:29:57+00:00"
+    },
+    {
+      "repository": "https://github.com/yuroyami/syncplay-mobile",
+      "stars": 426,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/yuroyami/syncplay-mobile/releases/tag/v0.28.0",
+      "assets": [
+        {
+          "name": "synkplay-0.28.0-ios.ipa",
+          "size": 93165725,
+          "downloads": 537
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-31T23:29:58+00:00"
+    },
+    {
       "repository": "https://github.com/infinityf4p/TiebaPure-iOS",
       "stars": 414,
       "license": "GPL-3.0",
@@ -1569,6 +1617,86 @@
       "status": "pending-review",
       "reason": "仓库热度与历史未达成熟门槛（414 Stars / 至少 365 天）",
       "checkedAt": "2026-12-31T14:28:44+00:00"
+    },
+    {
+      "repository": "https://github.com/GoldenglowMeow/GGGateway",
+      "stars": 391,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/GoldenglowMeow/GGGateway/releases/tag/ios-v0.2.4",
+      "assets": [
+        {
+          "name": "GGGateway-iOS-v0.2.4.ipa",
+          "size": 4248328,
+          "downloads": 1243
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（391 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T23:30:09+00:00"
+    },
+    {
+      "repository": "https://github.com/NaivG/bilimusic",
+      "stars": 382,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/NaivG/bilimusic/releases/tag/1.12.3%2B442",
+      "assets": [
+        {
+          "name": "bilimusic_ios-nosign-arm64-1.12.3.442.ipa",
+          "size": 26189122,
+          "downloads": 165
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-31T23:30:12+00:00"
+    },
+    {
+      "repository": "https://github.com/clynamic/e1547",
+      "stars": 378,
+      "license": "GPL-3.0",
+      "release": "https://github.com/clynamic/e1547/releases/tag/21.2.3%2B111",
+      "assets": [
+        {
+          "name": "e1547.ipa",
+          "size": 20379673,
+          "downloads": 415
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-31T23:30:11+00:00"
+    },
+    {
+      "repository": "https://github.com/jangviktor-web/nihaixia-app",
+      "stars": 373,
+      "license": "Apache-2.0",
+      "release": "https://github.com/jangviktor-web/nihaixia-app/releases/tag/v1.11.35",
+      "assets": [
+        {
+          "name": "app-1.11.35-8048-unsigned.ipa",
+          "size": 28667698,
+          "downloads": 118
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（373 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T23:30:15+00:00"
+    },
+    {
+      "repository": "https://github.com/poppingmoon/aria",
+      "stars": 360,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/poppingmoon/aria/releases/tag/v1.5.17",
+      "assets": [
+        {
+          "name": "aria-v1.5.17.ipa",
+          "size": 53343152,
+          "downloads": 627
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-31T23:30:19+00:00"
     }
   ]
 }
