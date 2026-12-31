@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T14:11:22+08:00",
+  "checkedAt": "2026-12-31T22:30:25+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -12,57 +12,57 @@
   "crawl": {
     "queries": [
       {
-        "query": "ios ipa in:readme stars:>=100 language:Swift",
+        "query": "topic:ios topic:music-player stars:>=40",
         "page": 2,
-        "total": 220,
-        "returned": 50,
+        "total": 55,
+        "returned": 5,
         "status": "ok"
       },
       {
-        "query": "ios ipa in:readme stars:>=100 language:Dart",
-        "page": 2,
-        "total": 138,
-        "returned": 50,
+        "query": "topic:ios topic:photo-editor stars:>=40",
+        "page": 1,
+        "total": 4,
+        "returned": 4,
         "status": "ok"
       },
       {
-        "query": "topic:ios-apps stars:>=100",
+        "query": "topic:ios topic:rss-reader stars:>=40",
+        "page": 1,
+        "total": 6,
+        "returned": 6,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios topic:game stars:>=40",
+        "page": 2,
+        "total": 85,
+        "returned": 35,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios topic:openwrt stars:>=40",
         "page": 1,
         "total": 2,
         "returned": 2,
         "status": "ok"
       },
       {
-        "query": "topic:swiftui stars:>=100",
-        "page": 2,
-        "total": 1405,
-        "returned": 50,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios topic:productivity stars:>=50",
+        "query": "topic:ios topic:utilities stars:>=40",
         "page": 1,
-        "total": 34,
-        "returned": 34,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios topic:ebook-reader stars:>=40",
-        "page": 1,
-        "total": 10,
-        "returned": 10,
+        "total": 2,
+        "returned": 2,
         "status": "ok"
       }
     ],
-    "newRepositories": 77,
+    "newRepositories": 0,
     "scanned": 60,
     "deferred": 0,
     "queuedRepositories": 652,
-    "pendingDue": 232,
-    "checkedRepositories": 420,
+    "pendingDue": 172,
+    "checkedRepositories": 480,
     "apiCalls": 259,
-    "deepDownloadedBytes": 164199013,
-    "fullInspections": 3,
+    "deepDownloadedBytes": 5586600,
+    "fullInspections": 1,
     "catalogCheckedThisRun": 63,
     "catalogDeferred": 0
   },
@@ -1330,6 +1330,245 @@
       "status": "pending-review",
       "reason": "仓库热度与历史未达成熟门槛（587 Stars / 至少 365 天）",
       "checkedAt": "2026-12-31T06:09:37+00:00"
+    },
+    {
+      "repository": "https://github.com/doen1el/calibre-web-companion",
+      "stars": 563,
+      "license": "GPL-3.0",
+      "release": "https://github.com/doen1el/calibre-web-companion/releases/tag/v2.3.18",
+      "assets": [
+        {
+          "name": "calibre_web_companion_unsigned.ipa",
+          "size": 17946170,
+          "downloads": 72
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2026-12-31T14:28:03+00:00"
+    },
+    {
+      "repository": "https://github.com/fzn0x/mixmusic",
+      "stars": 562,
+      "license": "GPL-3.0",
+      "release": "https://github.com/fzn0x/mixmusic/releases/tag/v0.5.17",
+      "assets": [
+        {
+          "name": "mixmusic-0.5.17-ios.ipa",
+          "size": 36154546,
+          "downloads": 50
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（562 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:06+00:00"
+    },
+    {
+      "repository": "https://github.com/ahpxex/read-aware",
+      "stars": 560,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/ahpxex/read-aware/releases/tag/v0.8.0",
+      "assets": [
+        {
+          "name": "ReadAware-ios-arm64.ipa",
+          "size": 18445541,
+          "downloads": 47
+        },
+        {
+          "name": "ReadAware-v0.8.0-ios-arm64.ipa",
+          "size": 18445541,
+          "downloads": 8
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（560 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:05+00:00"
+    },
+    {
+      "repository": "https://github.com/shibten/SOLBE",
+      "stars": 551,
+      "license": "GPL-3.0",
+      "release": "https://github.com/shibten/SOLBE/releases/tag/v1.0.2",
+      "assets": [
+        {
+          "name": "SOLBE-v1.0.2.ipa",
+          "size": 10485800,
+          "downloads": 33
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（551 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:29+00:00"
+    },
+    {
+      "repository": "https://github.com/JohnnWi/homelab-project",
+      "stars": 539,
+      "license": "Apache-2.0",
+      "release": "https://github.com/JohnnWi/homelab-project/releases/tag/v1.7.4",
+      "assets": [
+        {
+          "name": "Homelab.ipa",
+          "size": 31634686,
+          "downloads": 7
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（539 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:11+00:00"
+    },
+    {
+      "repository": "https://github.com/ashshay/TiebaFrosted",
+      "stars": 528,
+      "license": "GPL-3.0",
+      "release": "https://github.com/ashshay/TiebaFrosted/releases/tag/v2.1.1",
+      "assets": [
+        {
+          "name": "TiebaFrosted-2.1.1-2047-unsigned.ipa",
+          "size": 11692865,
+          "downloads": 12
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（528 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:12+00:00"
+    },
+    {
+      "repository": "https://github.com/wzgrx/PureLive",
+      "stars": 503,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/wzgrx/PureLive/releases/tag/v6.1.3",
+      "assets": [
+        {
+          "name": "PureLive-6.1.3-6104-ios-unsigned.ipa",
+          "size": 71041706,
+          "downloads": 29
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（503 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:20+00:00"
+    },
+    {
+      "repository": "https://github.com/XIaodou0416/Beans-Music",
+      "stars": 502,
+      "license": "MIT",
+      "release": "https://github.com/XIaodou0416/Beans-Music/releases/tag/v1.6.6",
+      "assets": [
+        {
+          "name": "Beans-unsigned.ipa",
+          "size": 8761833,
+          "downloads": 7990
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（502 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:19+00:00"
+    },
+    {
+      "repository": "https://github.com/verback2308/Opaline",
+      "stars": 463,
+      "license": "GPL-3.0",
+      "release": "https://github.com/verback2308/Opaline/releases/tag/1.13.0",
+      "assets": [
+        {
+          "name": "Opaline_1.13.0.ipa",
+          "size": 6760457,
+          "downloads": 2213
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（463 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:28+00:00"
+    },
+    {
+      "repository": "https://github.com/lotusprey/otraku",
+      "stars": 462,
+      "license": "GPL-3.0",
+      "release": "https://github.com/lotusprey/otraku/releases/tag/v.1.13.1",
+      "assets": [
+        {
+          "name": "Otraku-v.1.13.0-ios15.8.8+.ipa",
+          "size": 10342207,
+          "downloads": 901
+        },
+        {
+          "name": "Otraku-v.1.13.1-ios17+.ipa",
+          "size": 10342358,
+          "downloads": 834
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2026-12-31T14:28:29+00:00"
+    },
+    {
+      "repository": "https://github.com/DearLicy/Dramora",
+      "stars": 448,
+      "license": "GPL-3.0",
+      "release": "https://github.com/DearLicy/Dramora/releases/tag/v1.4.41",
+      "assets": [
+        {
+          "name": "Dramora-1.4.41-unsigned.ipa",
+          "size": 14067259,
+          "downloads": 38
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（448 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:36+00:00"
+    },
+    {
+      "repository": "https://github.com/d2r-mobile/d2r-mobile",
+      "stars": 445,
+      "license": "MIT",
+      "release": "https://github.com/d2r-mobile/d2r-mobile/releases/tag/v1.0.1",
+      "assets": [
+        {
+          "name": "D2RMobile-shell.ipa",
+          "size": 4435542,
+          "downloads": 3100
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（445 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:36+00:00"
+    },
+    {
+      "repository": "https://github.com/missuo/MitmCat",
+      "stars": 436,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/missuo/MitmCat/releases/tag/v1.1.1",
+      "assets": [
+        {
+          "name": "MitmCat-sideload.ipa",
+          "size": 4467354,
+          "downloads": 394
+        },
+        {
+          "name": "MitmCat-unsigned.ipa",
+          "size": 4449560,
+          "downloads": 276
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（436 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:40+00:00"
+    },
+    {
+      "repository": "https://github.com/infinityf4p/TiebaPure-iOS",
+      "stars": 414,
+      "license": "GPL-3.0",
+      "release": "https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.1",
+      "assets": [
+        {
+          "name": "TiebaPure-v1.5.1-unsigned.ipa",
+          "size": 9595357,
+          "downloads": 426
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（414 Stars / 至少 365 天）",
+      "checkedAt": "2026-12-31T14:28:44+00:00"
     }
   ]
 }
