@@ -1,7 +1,7 @@
 {
   "name": "GitHub 开源 IPA 软件源",
   "identifier": "org.github.opensource.ipa.source",
-  "message": "免费软件源 · 官方 Release 直链 · 使用合法证书签名 · 添加后下拉刷新 · 62 款 · 核验于 2027-01-01 14:45 北京时间",
+  "message": "免费软件源 · 官方 Release 直链 · 使用合法证书签名 · 添加后下拉刷新 · 62 款 · 核验于 2027-01-02 03:48 北京时间",
   "sourceURL": "https://raw.githubusercontent.com/qjw951215-collab/GitHub-IPA-Source/main/source.json",
   "website": "https://github.com/qjw951215-collab/GitHub-IPA-Source",
   "iconURL": "https://avatars.githubusercontent.com/u/359839135?v=4",
@@ -47,8 +47,8 @@
       "repository": "https://github.com/utmapp/UTM",
       "license": "Apache-2.0",
       "releaseTag": "v5.0.9-2",
-      "stars": 37721,
-      "downloads": 13666,
+      "stars": 37725,
+      "downloads": 13885,
       "sha256": "cb640d26b6edf710ef2469c05d88b3a19225ff3a3169fa7a966bd2031fe10330",
       "versions": [
         {
@@ -83,8 +83,8 @@
       "repository": "https://github.com/utmapp/UTM",
       "license": "Apache-2.0",
       "releaseTag": "v5.0.9-2",
-      "stars": 37721,
-      "downloads": 1145,
+      "stars": 37725,
+      "downloads": 1177,
       "sha256": "1b0911ebb7675312518c6e592a9d8d478688f893b5d500125ed2d5d434f69c0b",
       "versions": [
         {
@@ -119,8 +119,8 @@
       "repository": "https://github.com/altstoreio/AltStore",
       "license": "AGPL-3.0",
       "releaseTag": "v2.3",
-      "stars": 15470,
-      "downloads": 45416,
+      "stars": 15477,
+      "downloads": 46339,
       "sha256": "3cffaf3045f34a6728f51f1462fa14de7555130a4342c62837604563bdabef34",
       "versions": [
         {
@@ -155,8 +155,8 @@
       "repository": "https://github.com/hrydgard/ppsspp",
       "license": "GPL-2.0",
       "releaseTag": "v2.0.2",
-      "stars": 15444,
-      "downloads": 3320,
+      "stars": 15454,
+      "downloads": 3551,
       "sha256": "01e05af4df05fe720560fd1de9c3044daaac49a4dd2cb26a4556805d6e5d0c11",
       "versions": [
         {
@@ -191,8 +191,8 @@
       "repository": "https://github.com/Sjj1024/PakePlus-iOS",
       "license": "MIT",
       "releaseTag": "PakePlus",
-      "stars": 11101,
-      "downloads": 521,
+      "stars": 11107,
+      "downloads": 526,
       "sha256": "0ae09575a5a7244a914233506b5587f83fef15e5523375611bbac0754adda23b",
       "versions": [
         {
@@ -227,8 +227,8 @@
       "repository": "https://github.com/lollipopkit/ServerBox",
       "license": "AGPL-3.0",
       "releaseTag": "v1.0.2304",
-      "stars": 9517,
-      "downloads": 490,
+      "stars": 9524,
+      "downloads": 580,
       "sha256": "1dc4493a7b2d939e9dc2c4cf98a3c643bc9cb5d211635be6c8dac25b607f31b2",
       "versions": [
         {
@@ -263,8 +263,8 @@
       "repository": "https://github.com/czy0729/Bangumi",
       "license": "MIT",
       "releaseTag": "8.42.4",
-      "stars": 6391,
-      "downloads": 1650,
+      "stars": 6392,
+      "downloads": 1719,
       "sha256": "86cf59dcc8d82f3ce5a4fc9448c01ef35f2116d9847a87445832f08d9d18a336",
       "versions": [
         {
@@ -299,8 +299,8 @@
       "repository": "https://github.com/rileytestut/Delta",
       "license": "AGPL-3.0",
       "releaseTag": "v1.6",
-      "stars": 6356,
-      "downloads": 80837,
+      "stars": 6358,
+      "downloads": 80943,
       "sha256": "2e41f24f617b2e73618b786efadfd9d27a9c9de119e6576caa4b51dd36c2d07e",
       "versions": [
         {
@@ -335,8 +335,8 @@
       "repository": "https://github.com/claration/feather",
       "license": "GPL-3.0",
       "releaseTag": "v2.10.1",
-      "stars": 5556,
-      "downloads": 32867,
+      "stars": 5568,
+      "downloads": 33871,
       "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
       "versions": [
         {
@@ -371,8 +371,8 @@
       "repository": "https://github.com/Aidoku/Aidoku",
       "license": "GPL-3.0",
       "releaseTag": "v0.9.1",
-      "stars": 4989,
-      "downloads": 23129,
+      "stars": 4993,
+      "downloads": 23852,
       "sha256": "565497e095bbd7f37d437d3d78a9be2676cec9f9c9e9f6248b8a8d6f8868ff18",
       "versions": [
         {
@@ -407,8 +407,8 @@
       "repository": "https://github.com/edde746/plezy",
       "license": "GPL-3.0",
       "releaseTag": "2.26.0",
-      "stars": 4528,
-      "downloads": 1028,
+      "stars": 4533,
+      "downloads": 1050,
       "sha256": "7b349a751dd34ca906cc8853dc9a8dc84144154b137a2446d669fb1c0ec987f2",
       "versions": [
         {
@@ -443,8 +443,8 @@
       "repository": "https://github.com/thebaselab/codeapp",
       "license": "MIT",
       "releaseTag": "1.12.4",
-      "stars": 4022,
-      "downloads": 1593,
+      "stars": 4023,
+      "downloads": 1659,
       "sha256": "142ab0666af1db91ffbc0ea90d72153f1033a2172c7ad35c5e46698dfc4083bd",
       "versions": [
         {
@@ -479,8 +479,8 @@
       "repository": "https://github.com/yattee/yattee",
       "license": "AGPL-3.0",
       "releaseTag": "v1.5.1",
-      "stars": 3897,
-      "downloads": 14118,
+      "stars": 3896,
+      "downloads": 14170,
       "sha256": "92523775ad4b7c114ab79a23cf150d86cc5dc59a16f9006e6a4c31d8c463a589",
       "versions": [
         {
@@ -515,8 +515,8 @@
       "repository": "https://github.com/XITRIX/iTorrent",
       "license": "MIT",
       "releaseTag": "v2.3.0-1",
-      "stars": 3486,
-      "downloads": 17529,
+      "stars": 3490,
+      "downloads": 18191,
       "sha256": "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721",
       "versions": [
         {
@@ -551,8 +551,8 @@
       "repository": "https://github.com/CyrilPeng/Venera-Next",
       "license": "GPL-3.0",
       "releaseTag": "v1.22.0",
-      "stars": 3168,
-      "downloads": 150,
+      "stars": 3181,
+      "downloads": 285,
       "sha256": "e6bf1f3274734999f8261b117c8817cd899eb3e362b88c291235c75275829cfe",
       "versions": [
         {
@@ -588,7 +588,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v0.12.1",
       "stars": 2806,
-      "downloads": 1961,
+      "downloads": 2008,
       "sha256": "16b138f43fd0b690c58e5a855d3e07027975e9e8b8ba50f9632cced99faa8ffa",
       "versions": [
         {
@@ -623,8 +623,8 @@
       "repository": "https://github.com/minh-ton/reynard-browser",
       "license": "GPL-3.0",
       "releaseTag": "0.26.1",
-      "stars": 2214,
-      "downloads": 2134,
+      "stars": 2217,
+      "downloads": 2284,
       "sha256": "27f9ad7d04a496abaa64b7bffb042a72c886980a4bec5895ee118783a6b254cf",
       "versions": [
         {
@@ -660,7 +660,7 @@
       "license": "MIT",
       "releaseTag": "2.0.0",
       "stars": 1903,
-      "downloads": 639,
+      "downloads": 678,
       "sha256": "42b0d2017e8a258867f4943ad2a5dcd80ff2a29d728b05e84226d3765b8c7374",
       "versions": [
         {
@@ -695,8 +695,8 @@
       "repository": "https://github.com/Moonfin-Client/Moonfin-Core",
       "license": "GPL-3.0",
       "releaseTag": "3.2.0",
-      "stars": 1518,
-      "downloads": 1028,
+      "stars": 1522,
+      "downloads": 1090,
       "sha256": "10b7455e68ebedf199cac8b4a08acecb46abf40754bcd8434e339fb452547c71",
       "versions": [
         {
@@ -732,7 +732,7 @@
       "license": "MIT",
       "releaseTag": "v5.7.0+183",
       "stars": 776,
-      "downloads": 307,
+      "downloads": 367,
       "sha256": "dc2c35f80b45fd801286d1191d8a3ba303a6c9284ae2503b77de5aabecc74735",
       "versions": [
         {
@@ -767,8 +767,8 @@
       "repository": "https://github.com/rrroyal/Harbour",
       "license": "AGPL-3.0",
       "releaseTag": "v4.2.9",
-      "stars": 774,
-      "downloads": 1530,
+      "stars": 775,
+      "downloads": 1570,
       "sha256": "544e103224fc35508639f9cb75efbf2e8118e3d2e2e7eef115e65c3520d38482",
       "versions": [
         {
@@ -803,8 +803,8 @@
       "repository": "https://github.com/OpenD2K/opend2k",
       "license": "GPL-3.0",
       "releaseTag": "v0.0.8",
-      "stars": 642,
-      "downloads": 270,
+      "stars": 644,
+      "downloads": 316,
       "sha256": "21504da97aa6a39ca0bddb67820eca436a8d29a700e7fb45b3350bd67272f66b",
       "versions": [
         {
@@ -839,8 +839,8 @@
       "repository": "https://github.com/Aminark/legado-ios",
       "license": "GPL-3.0",
       "releaseTag": "v0.1.30",
-      "stars": 577,
-      "downloads": 935,
+      "stars": 582,
+      "downloads": 1125,
       "sha256": "d2bd381a7824fd3fcbf8a2276906c5a5f0da2ab989d4f46d18a89a1fbbfce7d1",
       "versions": [
         {
@@ -876,7 +876,7 @@
       "license": "GPL-3.0",
       "releaseTag": "release-1.4.1",
       "stars": 436,
-      "downloads": 2325,
+      "downloads": 2358,
       "sha256": "4a218f22120e5251fac7383c36169adbbf0503453aac339cc5573df4bb6dc6c3",
       "versions": [
         {
@@ -911,8 +911,8 @@
       "repository": "https://github.com/inokoru/yuyue",
       "license": "GPL-3.0",
       "releaseTag": "v0.3.2",
-      "stars": 348,
-      "downloads": 289,
+      "stars": 350,
+      "downloads": 322,
       "sha256": "a4b6701173b8c9bd178b8e57735a4a78eb2ecb0bb4917f3edc856a640fde4ccf",
       "versions": [
         {
@@ -947,8 +947,8 @@
       "repository": "https://github.com/juananzzz/resonus",
       "license": "GPL-3.0",
       "releaseTag": "v0.8.16",
-      "stars": 284,
-      "downloads": 55,
+      "stars": 286,
+      "downloads": 103,
       "sha256": "e5a78f5ea564f2cd7506e29eec807ace598c040f6d2122c2dbddda59a46bc986",
       "versions": [
         {
@@ -984,7 +984,7 @@
       "license": "MIT",
       "releaseTag": "0.4.1",
       "stars": 272,
-      "downloads": 2350,
+      "downloads": 2424,
       "sha256": "10a86463ddf78a1e42dc925ee7b583696cf2bc51989906ed85dd904c99f97568",
       "versions": [
         {
@@ -1020,7 +1020,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v0.4.3",
       "stars": 251,
-      "downloads": 315,
+      "downloads": 346,
       "sha256": "e6808bf01fb00506c749f0d93e2fd7a5e2dc619853fee85c8c751ca48a6e2616",
       "versions": [
         {
@@ -1056,7 +1056,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v1.13.3",
       "stars": 232,
-      "downloads": 590,
+      "downloads": 625,
       "sha256": "466d3d5a835f014b1731ca28b26c04439609960f3d97873bdbf7ae75c433ba4c",
       "versions": [
         {
@@ -1092,7 +1092,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v1.0.38",
       "stars": 203,
-      "downloads": 331,
+      "downloads": 373,
       "sha256": "fc57198156cddaaee66c380c23f4838aa77bac834105a4587f2274ed4139cbec",
       "versions": [
         {
@@ -1114,31 +1114,31 @@
       "lock": 0,
       "isLanZouCloud": "0",
       "tintColor": "2563EB",
-      "version": "0.19.2",
-      "versionDate": "2026-12-31T03:11:40Z",
-      "versionDescription": "分类：效率\n开源 RAW、HDR 相片处理工具，提供胶片模拟、局部调整与导出。\n官方 Release：v0.19.2",
+      "version": "0.20.0",
+      "versionDate": "2027-01-01T07:10:47Z",
+      "versionDescription": "分类：效率\n开源 RAW、HDR 相片处理工具，提供胶片模拟、局部调整与导出。\n官方 Release：v0.20.0",
       "localizedDescription": "开源 RAW、HDR 相片处理工具，提供胶片模拟、局部调整与导出。",
       "subtitle": "开源 RAW、HDR 相片处理工具，提供胶片模拟、局部调整与导出。",
-      "iconURL": "https://raw.githubusercontent.com/dancancer/RawLab/v0.19.2/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024%401x.png",
-      "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.19.2/RawLab-iOS-0.19.2-unsigned.ipa",
-      "size": 145338605,
+      "iconURL": "https://raw.githubusercontent.com/dancancer/RawLab/v0.20.0/RawLab/RawLab/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024%401x.png",
+      "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.20.0/RawLab-iOS-0.20.0-unsigned.ipa",
+      "size": 145709496,
       "category": "productivity",
       "categoryName": "效率",
       "repository": "https://github.com/dancancer/RawLab",
       "license": "GPL-3.0",
-      "releaseTag": "v0.19.2",
+      "releaseTag": "v0.20.0",
       "stars": 200,
-      "downloads": 88,
-      "sha256": "1f92aedf9591a8440a348073d26bdbd90259ad6f5c642ad993923018c003e115",
+      "downloads": 54,
+      "sha256": "ce0e7cc6a3977b40290c25e73bcf66fbc338e44ee78283cd1647bde3401a141e",
       "versions": [
         {
-          "version": "0.19.2",
-          "date": "2026-12-31T03:11:40Z",
+          "version": "0.20.0",
+          "date": "2027-01-01T07:10:47Z",
           "localizedDescription": "开源 RAW、HDR 相片处理工具，提供胶片模拟、局部调整与导出。",
-          "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.19.2/RawLab-iOS-0.19.2-unsigned.ipa",
-          "size": 145338605,
+          "downloadURL": "https://github.com/dancancer/RawLab/releases/download/v0.20.0/RawLab-iOS-0.20.0-unsigned.ipa",
+          "size": 145709496,
           "minOSVersion": "18.0",
-          "buildVersion": "43"
+          "buildVersion": "44"
         }
       ]
     },
@@ -1164,7 +1164,7 @@
       "license": "MPL-2.0",
       "releaseTag": "v1.8.1",
       "stars": 198,
-      "downloads": 389,
+      "downloads": 452,
       "sha256": "e1ffb941e1a0c4ab1735cebc6a74a577864e86cadf192b2a9e9d88ac9ffc4565",
       "versions": [
         {
@@ -1200,7 +1200,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v2.1.0",
       "stars": 182,
-      "downloads": 385,
+      "downloads": 435,
       "sha256": "12f0823f6277038c0e7618a7aeb1f3a73cb234ac0321d560aaebee0d04310f2f",
       "versions": [
         {
@@ -1236,7 +1236,7 @@
       "license": "GPL-3.0",
       "releaseTag": "1.2.6",
       "stars": 171,
-      "downloads": 492,
+      "downloads": 531,
       "sha256": "3ffcf0fb6655faf5cc26e7212395ff2f76b2c977c5154ef63a589cffe41f3207",
       "versions": [
         {
@@ -1272,7 +1272,7 @@
       "license": "Apache-2.0",
       "releaseTag": "v0.7.2",
       "stars": 150,
-      "downloads": 104,
+      "downloads": 143,
       "sha256": "a0943200f0a2a7794dfd1229652556d34086d25ed7e14d7fc25b8f9ea42ab8c3",
       "versions": [
         {
@@ -1308,7 +1308,7 @@
       "license": "MIT",
       "releaseTag": "v1.1.4",
       "stars": 120,
-      "downloads": 347,
+      "downloads": 367,
       "sha256": "95ece578baa3c73d7e34fd500d5911c23e35ee2df7afececa1b82b43cf8fc067",
       "versions": [
         {
@@ -1344,7 +1344,7 @@
       "license": "MIT",
       "releaseTag": "v0.4.3",
       "stars": 115,
-      "downloads": 83,
+      "downloads": 111,
       "sha256": "34f34d74df3c842a42f6b82af4ce3272c1399a480a4b0fccd98e1b838555465c",
       "versions": [
         {
@@ -1366,31 +1366,31 @@
       "lock": 0,
       "isLanZouCloud": "0",
       "tintColor": "2563EB",
-      "version": "0.14.4",
-      "versionDate": "2026-12-31T23:33:43Z",
-      "versionDescription": "分类：游戏／模拟器\nRPG Maker / PSDK 游戏解释器与启动器，仅用于有权使用的游戏文件。\n官方 Release：v0.14.4",
+      "version": "0.14.5",
+      "versionDate": "2027-01-01T10:03:36Z",
+      "versionDescription": "分类：游戏／模拟器\nRPG Maker / PSDK 游戏解释器与启动器，仅用于有权使用的游戏文件。\n官方 Release：v0.14.5",
       "localizedDescription": "RPG Maker / PSDK 游戏解释器与启动器，仅用于有权使用的游戏文件。",
       "subtitle": "RPG Maker / PSDK 游戏解释器与启动器，仅用于有权使用的游戏文件。",
-      "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/v0.14.4/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
-      "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.4/Empo-ios.ipa",
-      "size": 102938238,
+      "iconURL": "https://raw.githubusercontent.com/mateo-m/empo-app/v0.14.5/ios/Empo/Assets.xcassets/AppIcon.appiconset/empo-1024.png",
+      "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.5/Empo-ios.ipa",
+      "size": 102940069,
       "category": "games",
       "categoryName": "游戏／模拟器",
       "repository": "https://github.com/mateo-m/empo-app",
       "license": "GPL-3.0",
-      "releaseTag": "v0.14.4",
+      "releaseTag": "v0.14.5",
       "stars": 111,
-      "downloads": 84,
-      "sha256": "21841ab625fc496a5a0bcb7b4fb83d67db4e88a8c96c0db421f70fff3c36352d",
+      "downloads": 112,
+      "sha256": "b92c0b9f0340e2507ac341a095760c0ceceebb663ec17a8fb364fa53dfad46dc",
       "versions": [
         {
-          "version": "0.14.4",
-          "date": "2026-12-31T23:33:43Z",
+          "version": "0.14.5",
+          "date": "2027-01-01T10:03:36Z",
           "localizedDescription": "RPG Maker / PSDK 游戏解释器与启动器，仅用于有权使用的游戏文件。",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.4/Empo-ios.ipa",
-          "size": 102938238,
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.14.5/Empo-ios.ipa",
+          "size": 102940069,
           "minOSVersion": "17.0",
-          "buildVersion": "1010"
+          "buildVersion": "1014"
         }
       ]
     },
@@ -1416,7 +1416,7 @@
       "license": "MIT",
       "releaseTag": "v1.0.83",
       "stars": 98,
-      "downloads": 348,
+      "downloads": 382,
       "sha256": "674d348c537b8e2daec6c4903d3f424c838644345cc783616739b38273fe4109",
       "versions": [
         {
@@ -1451,8 +1451,8 @@
       "repository": "https://github.com/adrbn/aura",
       "license": "GPL-3.0",
       "releaseTag": "v2.0.0-build.679",
-      "stars": 84,
-      "downloads": 183,
+      "stars": 86,
+      "downloads": 227,
       "sha256": "9b7b021d64f2be5f9213aba521fb014e5307944d38e41109d54dbc2d95ccb6fc",
       "versions": [
         {
@@ -1488,7 +1488,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v0.4.2",
       "stars": 83,
-      "downloads": 96,
+      "downloads": 101,
       "sha256": "f5bf45cead2bf28d92625acd07519201a545e7eaf492389a860c823d57eec7f5",
       "versions": [
         {
@@ -1524,7 +1524,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v1.2.11",
       "stars": 77,
-      "downloads": 987,
+      "downloads": 1014,
       "sha256": "dbec7c661198cb761ab8942ad5b09b07b21c4cb4ed11fb429021762f8b0517ba",
       "versions": [
         {
@@ -1535,42 +1535,6 @@
           "size": 41579319,
           "minOSVersion": "15.0",
           "buildVersion": "13"
-        }
-      ]
-    },
-    {
-      "name": "GramX",
-      "bundleIdentifier": "dev.ragoose.gramx",
-      "developerName": "daveragos",
-      "type": 1,
-      "lock": 0,
-      "isLanZouCloud": "0",
-      "tintColor": "2563EB",
-      "version": "1.1.0",
-      "versionDate": "2026-10-08T21:25:41Z",
-      "versionDescription": "分类：资讯\n开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。\n官方 Release：v1.1.0",
-      "localizedDescription": "开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。",
-      "subtitle": "开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。",
-      "iconURL": "https://raw.githubusercontent.com/daveragos/gramx/v1.1.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "downloadURL": "https://github.com/daveragos/gramx/releases/download/v1.1.0/gramx-1.1.0.ipa",
-      "size": 23791083,
-      "category": "news",
-      "categoryName": "资讯",
-      "repository": "https://github.com/daveragos/gramx",
-      "license": "Apache-2.0",
-      "releaseTag": "v1.1.0",
-      "stars": 75,
-      "downloads": 675,
-      "sha256": "4e25668034c7aab9cadd4597742a6ca258a1129b7ab1f1f1debd0fc1ec0b481b",
-      "versions": [
-        {
-          "version": "1.1.0",
-          "date": "2026-10-08T21:25:41Z",
-          "localizedDescription": "开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。",
-          "downloadURL": "https://github.com/daveragos/gramx/releases/download/v1.1.0/gramx-1.1.0.ipa",
-          "size": 23791083,
-          "minOSVersion": "15.0",
-          "buildVersion": "3"
         }
       ]
     },
@@ -1596,7 +1560,7 @@
       "license": "MIT",
       "releaseTag": "v4.0.0",
       "stars": 75,
-      "downloads": 105,
+      "downloads": 125,
       "sha256": "bdf6cae7a74edd6b076eadc48ef96b612d158769105741b4ba452a9497a0b672",
       "versions": [
         {
@@ -1607,6 +1571,42 @@
           "size": 10301507,
           "minOSVersion": "14.0",
           "buildVersion": "4.0.0"
+        }
+      ]
+    },
+    {
+      "name": "GramX",
+      "bundleIdentifier": "dev.ragoose.gramx",
+      "developerName": "daveragos",
+      "type": 1,
+      "lock": 0,
+      "isLanZouCloud": "0",
+      "tintColor": "2563EB",
+      "version": "1.1.0",
+      "versionDate": "2026-10-08T21:25:41Z",
+      "versionDescription": "分类：资讯\n开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。\n官方 Release：v1.1.0",
+      "localizedDescription": "开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。",
+      "subtitle": "开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。",
+      "iconURL": "https://raw.githubusercontent.com/daveragos/gramx/v1.1.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "downloadURL": "https://github.com/daveragos/gramx/releases/download/v1.1.0/gramx-1.1.0.ipa",
+      "size": 23791083,
+      "category": "news",
+      "categoryName": "资讯",
+      "repository": "https://github.com/daveragos/gramx",
+      "license": "Apache-2.0",
+      "releaseTag": "v1.1.0",
+      "stars": 74,
+      "downloads": 702,
+      "sha256": "4e25668034c7aab9cadd4597742a6ca258a1129b7ab1f1f1debd0fc1ec0b481b",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-10-08T21:25:41Z",
+          "localizedDescription": "开源 Telegram 频道时间线客户端；需要用户自行授权合法账户。",
+          "downloadURL": "https://github.com/daveragos/gramx/releases/download/v1.1.0/gramx-1.1.0.ipa",
+          "size": 23791083,
+          "minOSVersion": "15.0",
+          "buildVersion": "3"
         }
       ]
     },
@@ -1632,7 +1632,7 @@
       "license": "MIT",
       "releaseTag": "v0.6.2",
       "stars": 74,
-      "downloads": 297,
+      "downloads": 330,
       "sha256": "3894040c64a0319a86bd8552a6ed0a9714852eb12c223caaa3fcb86756be178e",
       "versions": [
         {
@@ -1668,7 +1668,7 @@
       "license": "BSD-2-Clause",
       "releaseTag": "v1.6.0",
       "stars": 71,
-      "downloads": 219,
+      "downloads": 226,
       "sha256": "8f9dcd3b822f68c37b722ad5a24fac08c37779a9fda3b3d9a1d79f00a00bddf2",
       "versions": [
         {
@@ -1704,7 +1704,7 @@
       "license": "AGPL-3.0",
       "releaseTag": "v1.4.2",
       "stars": 69,
-      "downloads": 255,
+      "downloads": 294,
       "sha256": "091af68b9284e6930cfbc4553fbbc58dd3b4e8c89f88aa4e4086991533e60ffb",
       "versions": [
         {
@@ -1740,7 +1740,7 @@
       "license": "MPL-2.0",
       "releaseTag": "v26.11.2",
       "stars": 68,
-      "downloads": 452,
+      "downloads": 495,
       "sha256": "679b978303e020ffa99c0ab048f0bd9f8ed3757cc8dd2620426f50905b22ed34",
       "versions": [
         {
@@ -1775,8 +1775,8 @@
       "repository": "https://github.com/termoso/termoso",
       "license": "AGPL-3.0",
       "releaseTag": "v0.12.1",
-      "stars": 64,
-      "downloads": 386,
+      "stars": 66,
+      "downloads": 417,
       "sha256": "91753f0931aaeeb5717da6269f4ee9106f657c42f616236ddae4d6252a5a93c2",
       "versions": [
         {
@@ -1812,7 +1812,7 @@
       "license": "Apache-2.0",
       "releaseTag": "v1.4.2",
       "stars": 45,
-      "downloads": 36,
+      "downloads": 37,
       "sha256": "6221cc3c2ec1968d8cea8613c6559e3186dceccb936df758486e328f3b4a4fd8",
       "versions": [
         {
@@ -1848,7 +1848,7 @@
       "license": "MIT",
       "releaseTag": "2.13.5",
       "stars": 35,
-      "downloads": 423,
+      "downloads": 434,
       "sha256": "42ff37a4b30a2eda20eda56685b6217047f2dfbd18da464471393c5e860f61aa",
       "versions": [
         {
@@ -1884,7 +1884,7 @@
       "license": "MIT",
       "releaseTag": "v1.2.0",
       "stars": 35,
-      "downloads": 120,
+      "downloads": 147,
       "sha256": "cb00136dbdb91dc930d44b4bef8edc824fd1a058b8f7ee19b80dcac81c23433c",
       "versions": [
         {
@@ -1920,7 +1920,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v0.8.8",
       "stars": 31,
-      "downloads": 113,
+      "downloads": 135,
       "sha256": "ee1ae060936e72a4f7cc269dfaeb722e641c94d9f9ba175246295445ca8ecf7d",
       "versions": [
         {
@@ -1956,7 +1956,7 @@
       "license": "MIT",
       "releaseTag": "v0.3.0",
       "stars": 30,
-      "downloads": 350,
+      "downloads": 373,
       "sha256": "46e60265f47e4e99fd0c4f1781e70d1e007d8541489594e1a02ff5faa809c916",
       "versions": [
         {
@@ -1991,8 +1991,8 @@
       "repository": "https://github.com/Macro002/AnkiBase",
       "license": "MIT",
       "releaseTag": "v1.5.0",
-      "stars": 29,
-      "downloads": 85,
+      "stars": 30,
+      "downloads": 106,
       "sha256": "26cfb85d743aee78bab0aa2133152be355fb99248d1d4b6685ec88e28d49d3e2",
       "versions": [
         {
@@ -2014,31 +2014,31 @@
       "lock": 0,
       "isLanZouCloud": "0",
       "tintColor": "2563EB",
-      "version": "1.7.0",
-      "versionDate": "2027-01-01T04:55:04Z",
-      "versionDescription": "分类：实用工具\n个人 Bambu 3D 打印机局域网管理客户端。\n官方 Release：v1.7.0",
+      "version": "1.8.0",
+      "versionDate": "2027-01-01T14:54:31Z",
+      "versionDescription": "分类：实用工具\n个人 Bambu 3D 打印机局域网管理客户端。\n官方 Release：v1.8.0",
       "localizedDescription": "个人 Bambu 3D 打印机局域网管理客户端。",
       "subtitle": "个人 Bambu 3D 打印机局域网管理客户端。",
-      "iconURL": "https://raw.githubusercontent.com/gccammelli/pandy/v1.7.0/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
-      "downloadURL": "https://github.com/gccammelli/pandy/releases/download/v1.7.0/pandy.ipa",
-      "size": 17785971,
+      "iconURL": "https://raw.githubusercontent.com/gccammelli/pandy/v1.8.0/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "downloadURL": "https://github.com/gccammelli/pandy/releases/download/v1.8.0/pandy.ipa",
+      "size": 17872393,
       "category": "utilities",
       "categoryName": "实用工具",
       "repository": "https://github.com/gccammelli/pandy",
       "license": "MIT",
-      "releaseTag": "v1.7.0",
+      "releaseTag": "v1.8.0",
       "stars": 27,
-      "downloads": 3,
-      "sha256": "1af8157f4dc6e5b7ab307377d5b7f68153d5e8f841a48f28d9b298e06bf4421f",
+      "downloads": 13,
+      "sha256": "53c28a8babdfdb637cfe2def7935a2433aee97ca02854455eaed972835f38aec",
       "versions": [
         {
-          "version": "1.7.0",
-          "date": "2027-01-01T04:55:04Z",
+          "version": "1.8.0",
+          "date": "2027-01-01T14:54:31Z",
           "localizedDescription": "个人 Bambu 3D 打印机局域网管理客户端。",
-          "downloadURL": "https://github.com/gccammelli/pandy/releases/download/v1.7.0/pandy.ipa",
-          "size": 17785971,
+          "downloadURL": "https://github.com/gccammelli/pandy/releases/download/v1.8.0/pandy.ipa",
+          "size": 17872393,
           "minOSVersion": "14.1",
-          "buildVersion": "1.7.0"
+          "buildVersion": "1.8.0"
         }
       ]
     },
@@ -2064,7 +2064,7 @@
       "license": "MIT",
       "releaseTag": "v0.1.3",
       "stars": 24,
-      "downloads": 557,
+      "downloads": 586,
       "sha256": "5f9feca03c8c9fa163bdf39faa28ebb43f037efb68715058ce9a0c4010087209",
       "versions": [
         {
@@ -2100,7 +2100,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v1.2.0",
       "stars": 22,
-      "downloads": 65,
+      "downloads": 89,
       "sha256": "221d8402efded1f486093613883eb0f594f4584298f7b70c1b649965289a35d4",
       "versions": [
         {
@@ -2136,7 +2136,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v1.8.16",
       "stars": 22,
-      "downloads": 6,
+      "downloads": 21,
       "sha256": "7c3b4405ed83815b89654bb0cef1dc9937c248115348406a2bd9be7ed92a60ba",
       "versions": [
         {
@@ -2172,7 +2172,7 @@
       "license": "MIT",
       "releaseTag": "ios-v1.0.5",
       "stars": 14,
-      "downloads": 82,
+      "downloads": 104,
       "sha256": "e10b275c750a99778ac61ca113f36a47dd074ccb8393cb8a3b87fae86c4e7cc2",
       "versions": [
         {
@@ -2208,7 +2208,7 @@
       "license": "Apache-2.0",
       "releaseTag": "v1.0.2",
       "stars": 13,
-      "downloads": 166,
+      "downloads": 187,
       "sha256": "5eb6f7c68c0599ce5446b89d736fb5e5e756e498aa0db765e7e02530934b6fce",
       "versions": [
         {
@@ -2244,7 +2244,7 @@
       "license": "GPL-3.0",
       "releaseTag": "v1.1.1",
       "stars": 12,
-      "downloads": 42,
+      "downloads": 63,
       "sha256": "f86a1a5c99effa7753bdc8ff749511e4ee170195e8f7b48212aa1dbd69d92ff7",
       "versions": [
         {
@@ -2260,6 +2260,6 @@
     }
   ],
   "news": [],
-  "updatedAt": "2027-01-01T14:45:28+08:00",
-  "Time": "2027-01-01 14:45:28"
+  "updatedAt": "2027-01-02T03:48:45+08:00",
+  "Time": "2027-01-02 03:48:45"
 }

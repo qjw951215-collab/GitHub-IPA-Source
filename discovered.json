@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T14:45:28+08:00",
+  "checkedAt": "2027-01-02T03:48:45+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -12,56 +12,56 @@
   "crawl": {
     "queries": [
       {
-        "query": "topic:ios stars:>=100 language:Swift",
+        "query": "ipa in:description stars:>=100",
         "page": 3,
-        "total": 1968,
+        "total": 126,
+        "returned": 26,
+        "status": "ok"
+      },
+      {
+        "query": "altstore in:readme stars:>=100 language:Swift",
+        "page": 3,
+        "total": 107,
+        "returned": 7,
+        "status": "ok"
+      },
+      {
+        "query": "ios ipa in:readme stars:>=100 language:Swift",
+        "page": 3,
+        "total": 223,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:ipad stars:>=100",
+        "query": "ios ipa in:readme stars:>=100 language:Dart",
         "page": 3,
-        "total": 156,
+        "total": 141,
+        "returned": 41,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ios-apps stars:>=100",
+        "page": 1,
+        "total": 3,
+        "returned": 3,
+        "status": "ok"
+      },
+      {
+        "query": "topic:swiftui stars:>=100",
+        "page": 3,
+        "total": 1409,
         "returned": 50,
-        "status": "ok"
-      },
-      {
-        "query": "topic:altstore stars:>=100",
-        "page": 1,
-        "total": 20,
-        "returned": 20,
-        "status": "ok"
-      },
-      {
-        "query": "topic:sidestore stars:>=100",
-        "page": 1,
-        "total": 23,
-        "returned": 23,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ipados stars:>=100",
-        "page": 3,
-        "total": 121,
-        "returned": 21,
-        "status": "ok"
-      },
-      {
-        "query": "topic:sideloading stars:>=100",
-        "page": 1,
-        "total": 46,
-        "returned": 46,
         "status": "ok"
       }
     ],
-    "newRepositories": 64,
+    "newRepositories": 82,
     "scanned": 60,
     "deferred": 0,
-    "queuedRepositories": 770,
-    "pendingDue": 170,
-    "checkedRepositories": 600,
+    "queuedRepositories": 852,
+    "pendingDue": 192,
+    "checkedRepositories": 660,
     "apiCalls": 259,
-    "deepDownloadedBytes": 160585279,
+    "deepDownloadedBytes": 272108558,
     "fullInspections": 4,
     "catalogCheckedThisRun": 62,
     "catalogDeferred": 0
@@ -1683,6 +1683,22 @@
       "checkedAt": "2026-12-31T23:30:15+00:00"
     },
     {
+      "repository": "https://github.com/Rone89/cilicili",
+      "stars": 363,
+      "license": "GPL-3.0",
+      "release": "https://github.com/Rone89/cilicili/releases/tag/v2.3.2",
+      "assets": [
+        {
+          "name": "bili-release-unsigned.ipa",
+          "size": 27950890,
+          "downloads": 682
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（363 Stars / 至少 365 天）",
+      "checkedAt": "2027-01-01T19:46:45+00:00"
+    },
+    {
       "repository": "https://github.com/poppingmoon/aria",
       "stars": 360,
       "license": "AGPL-3.0",
@@ -1697,6 +1713,38 @@
       "status": "pending-review",
       "reason": "缺少明确 iOS 项目分类",
       "checkedAt": "2026-12-31T23:30:19+00:00"
+    },
+    {
+      "repository": "https://github.com/n3d1117/appdb",
+      "stars": 358,
+      "license": "MIT",
+      "release": "https://github.com/n3d1117/appdb/releases/tag/v1.1.6",
+      "assets": [
+        {
+          "name": "appdb-v1.1.6-stev3fvcks.ipa",
+          "size": 23229778,
+          "downloads": 25648
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2027-01-01T19:46:45+00:00"
+    },
+    {
+      "repository": "https://github.com/huami1314/mloc",
+      "stars": 351,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/huami1314/mloc/releases/tag/v1.4",
+      "assets": [
+        {
+          "name": "MLoc.ipa",
+          "size": 4095886,
+          "downloads": 2211
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（351 Stars / 至少 365 天）",
+      "checkedAt": "2027-01-01T19:46:47+00:00"
     },
     {
       "repository": "https://github.com/ashshay/hobo",
@@ -1729,6 +1777,22 @@
       "status": "pending-review",
       "reason": "仓库热度与历史未达成熟门槛（341 Stars / 至少 365 天）",
       "checkedAt": "2027-01-01T06:44:01+00:00"
+    },
+    {
+      "repository": "https://github.com/speedyfriend433/ReDyne",
+      "stars": 339,
+      "license": "MIT",
+      "release": "https://github.com/speedyfriend433/ReDyne/releases/tag/2.3.0",
+      "assets": [
+        {
+          "name": "ReDyne.v2.3.0.ipa",
+          "size": 7310559,
+          "downloads": 400
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2027-01-01T19:46:48+00:00"
     },
     {
       "repository": "https://github.com/yuluoos/TVBox-tvs",
@@ -1816,6 +1880,22 @@
       "checkedAt": "2027-01-01T06:44:13+00:00"
     },
     {
+      "repository": "https://github.com/earthonion/GarlicTransfer",
+      "stars": 310,
+      "license": "GPL-3.0",
+      "release": "https://github.com/earthonion/GarlicTransfer/releases/tag/v0.4.38",
+      "assets": [
+        {
+          "name": "GarlicTransfer-iOS-0.4.38.ipa",
+          "size": 15014958,
+          "downloads": 51
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（310 Stars / 至少 365 天）",
+      "checkedAt": "2027-01-01T19:46:50+00:00"
+    },
+    {
       "repository": "https://github.com/miloquinn/origo-reader",
       "stars": 310,
       "license": "AGPL-3.0",
@@ -1830,6 +1910,22 @@
       "status": "pending-review",
       "reason": "仓库热度与历史未达成熟门槛（310 Stars / 至少 365 天）",
       "checkedAt": "2027-01-01T06:44:14+00:00"
+    },
+    {
+      "repository": "https://github.com/81199000/GuoDuo",
+      "stars": 299,
+      "license": "GPL-3.0",
+      "release": "https://github.com/81199000/GuoDuo/releases/tag/v2.4",
+      "assets": [
+        {
+          "name": "GuoDuo-2.4-unsigned.ipa",
+          "size": 17924762,
+          "downloads": 526
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（299 Stars / 至少 365 天）",
+      "checkedAt": "2027-01-01T19:47:00+00:00"
     }
   ]
 }
