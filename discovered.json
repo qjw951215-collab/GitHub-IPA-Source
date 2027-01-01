@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T07:31:24+08:00",
+  "checkedAt": "2027-01-01T14:45:28+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -12,58 +12,58 @@
   "crawl": {
     "queries": [
       {
-        "query": "topic:ios topic:note-taking stars:>=40",
-        "page": 1,
-        "total": 14,
-        "returned": 14,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios topic:jellyfin stars:>=40",
-        "page": 1,
-        "total": 18,
-        "returned": 18,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios topic:subsonic stars:>=40",
-        "page": 1,
-        "total": 9,
-        "returned": 9,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios topic:swift stars:>=100",
-        "page": 2,
-        "total": 1855,
-        "returned": 50,
-        "status": "ok"
-      },
-      {
-        "query": "topic:ios-app stars:>=100",
+        "query": "topic:ios stars:>=100 language:Swift",
         "page": 3,
-        "total": 277,
+        "total": 1968,
         "returned": 50,
         "status": "ok"
       },
       {
-        "query": "topic:iphone stars:>=100",
+        "query": "topic:ipad stars:>=100",
         "page": 3,
-        "total": 286,
+        "total": 156,
         "returned": 50,
+        "status": "ok"
+      },
+      {
+        "query": "topic:altstore stars:>=100",
+        "page": 1,
+        "total": 20,
+        "returned": 20,
+        "status": "ok"
+      },
+      {
+        "query": "topic:sidestore stars:>=100",
+        "page": 1,
+        "total": 23,
+        "returned": 23,
+        "status": "ok"
+      },
+      {
+        "query": "topic:ipados stars:>=100",
+        "page": 3,
+        "total": 121,
+        "returned": 21,
+        "status": "ok"
+      },
+      {
+        "query": "topic:sideloading stars:>=100",
+        "page": 1,
+        "total": 46,
+        "returned": 46,
         "status": "ok"
       }
     ],
-    "newRepositories": 54,
+    "newRepositories": 64,
     "scanned": 60,
     "deferred": 0,
-    "queuedRepositories": 706,
-    "pendingDue": 166,
-    "checkedRepositories": 540,
+    "queuedRepositories": 770,
+    "pendingDue": 170,
+    "checkedRepositories": 600,
     "apiCalls": 259,
-    "deepDownloadedBytes": 155143620,
+    "deepDownloadedBytes": 160585279,
     "fullInspections": 4,
-    "catalogCheckedThisRun": 63,
+    "catalogCheckedThisRun": 62,
     "catalogDeferred": 0
   },
   "candidates": [
@@ -1697,6 +1697,139 @@
       "status": "pending-review",
       "reason": "缺少明确 iOS 项目分类",
       "checkedAt": "2026-12-31T23:30:19+00:00"
+    },
+    {
+      "repository": "https://github.com/ashshay/hobo",
+      "stars": 345,
+      "license": "GPL-3.0",
+      "release": "https://github.com/ashshay/hobo/releases/tag/v2.1.5",
+      "assets": [
+        {
+          "name": "Hobo-2.1.5-56-unsigned.ipa",
+          "size": 10323170,
+          "downloads": 73
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（345 Stars / 至少 365 天）",
+      "checkedAt": "2027-01-01T06:44:02+00:00"
+    },
+    {
+      "repository": "https://github.com/juzinailao/XMGO",
+      "stars": 341,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/juzinailao/XMGO/releases/tag/v0.1.3",
+      "assets": [
+        {
+          "name": "XMGO.ipa",
+          "size": 29118138,
+          "downloads": 1030
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（341 Stars / 至少 365 天）",
+      "checkedAt": "2027-01-01T06:44:01+00:00"
+    },
+    {
+      "repository": "https://github.com/yuluoos/TVBox-tvs",
+      "stars": 334,
+      "license": "MIT",
+      "release": "https://github.com/yuluoos/TVBox-tvs/releases/tag/v1.3.0",
+      "assets": [
+        {
+          "name": "tvs-selfsign-1.3.0.ipa",
+          "size": 35723153,
+          "downloads": 534
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（334 Stars / 至少 365 天）",
+      "checkedAt": "2027-01-01T06:44:05+00:00"
+    },
+    {
+      "repository": "https://github.com/ShazanZaidii/AirBridge",
+      "stars": 330,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/ShazanZaidii/AirBridge/releases/tag/v3.6.3",
+      "assets": [
+        {
+          "name": "AirBridge-iOS-unsigned.ipa",
+          "size": 7896491,
+          "downloads": 443
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（330 Stars / 至少 365 天）",
+      "checkedAt": "2027-01-01T06:44:07+00:00"
+    },
+    {
+      "repository": "https://github.com/pixes-app/pixes",
+      "stars": 324,
+      "license": "MIT",
+      "release": "https://github.com/pixes-app/pixes/releases/tag/v1.2.3",
+      "assets": [
+        {
+          "name": "pixes-ios.ipa",
+          "size": 9594599,
+          "downloads": 688
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2027-01-01T06:44:09+00:00"
+    },
+    {
+      "repository": "https://github.com/MilkFeng/lumina",
+      "stars": 320,
+      "license": "MIT",
+      "release": "https://github.com/MilkFeng/lumina/releases/tag/v0.2.5",
+      "assets": [
+        {
+          "name": "lumina-v0.2.5-ios-sideload-unsigned.ipa",
+          "size": 12979661,
+          "downloads": 357
+        },
+        {
+          "name": "lumina-v0.2.5-ios-store-unsigned.ipa",
+          "size": 12967973,
+          "downloads": 61
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（320 Stars / 至少 365 天）",
+      "checkedAt": "2027-01-01T06:44:11+00:00"
+    },
+    {
+      "repository": "https://github.com/mengangs/Cloudn",
+      "stars": 312,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/mengangs/Cloudn/releases/tag/v1.4.2",
+      "assets": [
+        {
+          "name": "Cloudn-v1.4.2.ipa",
+          "size": 9034290,
+          "downloads": 6819
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（312 Stars / 至少 365 天）",
+      "checkedAt": "2027-01-01T06:44:13+00:00"
+    },
+    {
+      "repository": "https://github.com/miloquinn/origo-reader",
+      "stars": 310,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/miloquinn/origo-reader/releases/tag/v3.3.4%2B261224109",
+      "assets": [
+        {
+          "name": "OrigoReader-iOS-unsigned-3.3.4.ipa",
+          "size": 58347282,
+          "downloads": 194
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（310 Stars / 至少 365 天）",
+      "checkedAt": "2027-01-01T06:44:14+00:00"
     }
   ]
 }
