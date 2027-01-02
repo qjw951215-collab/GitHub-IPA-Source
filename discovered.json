@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-02T14:00:41+08:00",
+  "checkedAt": "2027-01-02T21:34:55+08:00",
   "autoPublishedTotal": 1,
   "autoPublished": [
     {
@@ -12,57 +12,57 @@
   "crawl": {
     "queries": [
       {
-        "query": "topic:ios topic:productivity stars:>=50",
+        "query": "topic:ios topic:openwrt stars:>=40",
         "page": 1,
-        "total": 34,
-        "returned": 34,
+        "total": 2,
+        "returned": 2,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:ebook-reader stars:>=40",
+        "query": "topic:ios topic:utilities stars:>=40",
         "page": 1,
-        "total": 10,
-        "returned": 10,
+        "total": 2,
+        "returned": 2,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:music-player stars:>=40",
+        "query": "topic:ios topic:note-taking stars:>=40",
         "page": 1,
-        "total": 57,
-        "returned": 50,
+        "total": 14,
+        "returned": 14,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:photo-editor stars:>=40",
+        "query": "topic:ios topic:jellyfin stars:>=40",
         "page": 1,
-        "total": 4,
-        "returned": 4,
+        "total": 18,
+        "returned": 18,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:rss-reader stars:>=40",
+        "query": "topic:ios topic:subsonic stars:>=40",
         "page": 1,
-        "total": 6,
-        "returned": 6,
+        "total": 9,
+        "returned": 9,
         "status": "ok"
       },
       {
-        "query": "topic:ios topic:game stars:>=40",
-        "page": 1,
-        "total": 85,
+        "query": "topic:ios topic:swift stars:>=100",
+        "page": 3,
+        "total": 1854,
         "returned": 50,
         "status": "ok"
       }
     ],
-    "newRepositories": 0,
+    "newRepositories": 7,
     "scanned": 60,
     "deferred": 0,
-    "queuedRepositories": 852,
-    "pendingDue": 132,
-    "checkedRepositories": 720,
+    "queuedRepositories": 859,
+    "pendingDue": 79,
+    "checkedRepositories": 780,
     "apiCalls": 259,
-    "deepDownloadedBytes": 286386932,
-    "fullInspections": 3,
+    "deepDownloadedBytes": 171579050,
+    "fullInspections": 2,
     "catalogCheckedThisRun": 62,
     "catalogDeferred": 0
   },
@@ -2278,6 +2278,406 @@
       "status": "pending-review",
       "reason": "仓库热度与历史未达成熟门槛（198 Stars / 至少 730 天）",
       "checkedAt": "2027-01-02T05:59:26+00:00"
+    },
+    {
+      "repository": "https://github.com/nullcstring/turnbridge",
+      "stars": 195,
+      "license": "GPL-3.0",
+      "release": "https://github.com/nullcstring/turnbridge/releases/tag/v1.2.6",
+      "assets": [
+        {
+          "name": "TurnBridge.ipa",
+          "size": 11132488,
+          "downloads": 1140
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（195 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:41+00:00"
+    },
+    {
+      "repository": "https://github.com/owngoal-dev/iGhostVT",
+      "stars": 191,
+      "license": "MIT",
+      "release": "https://github.com/owngoal-dev/iGhostVT/releases/tag/v1.7.8-483",
+      "assets": [
+        {
+          "name": "GhostRemote-1.7.8-483.ipa",
+          "size": 7207021,
+          "downloads": 219
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（191 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:42+00:00"
+    },
+    {
+      "repository": "https://github.com/Kianuni/WQGuard",
+      "stars": 189,
+      "license": "MIT",
+      "release": "https://github.com/Kianuni/WQGuard/releases/tag/v1.4.2",
+      "assets": [
+        {
+          "name": "WQGuard_v1.4.2.ipa",
+          "size": 3027285,
+          "downloads": 2048
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（189 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:43+00:00"
+    },
+    {
+      "repository": "https://github.com/TheVolecitor/BeatBoss",
+      "stars": 189,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/TheVolecitor/BeatBoss/releases/tag/2.1.0",
+      "assets": [
+        {
+          "name": "BeatBoss-iOS-Unsigned-2.1.0.ipa",
+          "size": 21078858,
+          "downloads": 229
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（189 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:46+00:00"
+    },
+    {
+      "repository": "https://github.com/clquwu/Cosmos-Music-Player",
+      "stars": 188,
+      "license": "GPL-3.0",
+      "release": "https://github.com/clquwu/Cosmos-Music-Player/releases/tag/1.3.2",
+      "assets": [
+        {
+          "name": "Cosmos.Music.Player.ipa",
+          "size": 8567235,
+          "downloads": 499
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（188 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:43+00:00"
+    },
+    {
+      "repository": "https://github.com/norifm/nori",
+      "stars": 187,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/norifm/nori/releases/tag/v1.3.7",
+      "assets": [
+        {
+          "name": "nori-ipod-1.3.7.ipa",
+          "size": 9861720,
+          "downloads": 239
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（187 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:44+00:00"
+    },
+    {
+      "repository": "https://github.com/monsiu/Custom-RR",
+      "stars": 186,
+      "license": "GPL-3.0",
+      "release": "https://github.com/monsiu/Custom-RR/releases/tag/v1.6.0",
+      "assets": [
+        {
+          "name": "custom_rr-v1.6.0-ios-unsigned.ipa",
+          "size": 11166964,
+          "downloads": 144
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2027-01-02T13:33:46+00:00"
+    },
+    {
+      "repository": "https://github.com/mllrr96/Medusa-Admin-Flutter",
+      "stars": 182,
+      "license": "MIT",
+      "release": "https://github.com/mllrr96/Medusa-Admin-Flutter/releases/tag/v2.0.1",
+      "assets": [
+        {
+          "name": "Medusa-Admin-v2.0.1.ipa",
+          "size": 14597355,
+          "downloads": 72
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2027-01-02T13:33:47+00:00"
+    },
+    {
+      "repository": "https://github.com/jonzey231/AerioTV",
+      "stars": 176,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/jonzey231/AerioTV/releases/tag/v1.8.45",
+      "assets": [
+        {
+          "name": "Aerio_iOS_1.8.45.ipa",
+          "size": 24910598,
+          "downloads": 1621
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（176 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:50+00:00"
+    },
+    {
+      "repository": "https://github.com/eater-altria/Jellume",
+      "stars": 175,
+      "license": "MIT",
+      "release": "https://github.com/eater-altria/Jellume/releases/tag/direct-v1.38.0%2B179-g1f70840be093",
+      "assets": [
+        {
+          "name": "Jellume-1.38.0-ios-unsigned.ipa",
+          "size": 30552907,
+          "downloads": 60
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（175 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:49+00:00"
+    },
+    {
+      "repository": "https://github.com/MakrSas/Inferno-iOS",
+      "stars": 174,
+      "license": "GPL-3.0",
+      "release": "https://github.com/MakrSas/Inferno-iOS/releases/tag/v0.3.1",
+      "assets": [
+        {
+          "name": "Inferno.ipa",
+          "size": 9552246,
+          "downloads": 621
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（174 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:49+00:00"
+    },
+    {
+      "repository": "https://github.com/Thijs2004/CyPort",
+      "stars": 172,
+      "license": "MIT",
+      "release": "https://github.com/Thijs2004/CyPort/releases/tag/v1.8",
+      "assets": [
+        {
+          "name": "CyPort-1.8-2.3.1+2.5+2.51-unsigned.ipa",
+          "size": 191539069,
+          "downloads": 1387
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（172 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:51+00:00"
+    },
+    {
+      "repository": "https://github.com/hesitation-snow/Yomiru",
+      "stars": 170,
+      "license": "MIT",
+      "release": "https://github.com/hesitation-snow/Yomiru/releases/tag/1.7.0",
+      "assets": [
+        {
+          "name": "yomiru-ios-1.7.0-unsigned.ipa",
+          "size": 15632841,
+          "downloads": 235
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（170 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:52+00:00"
+    },
+    {
+      "repository": "https://github.com/superk589/PrincessGuide",
+      "stars": 167,
+      "license": "Apache-2.0",
+      "release": "https://github.com/superk589/PrincessGuide/releases/tag/1.1.4-r250",
+      "assets": [
+        {
+          "name": "PrincessGuide.ipa",
+          "size": 10189215,
+          "downloads": 377
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2027-01-02T13:33:54+00:00"
+    },
+    {
+      "repository": "https://github.com/marcowindt/WiiMoteDSU",
+      "stars": 166,
+      "license": "MIT",
+      "release": "https://github.com/marcowindt/WiiMoteDSU/releases/tag/v0.9.1",
+      "assets": [
+        {
+          "name": "WiiMoteDSU-v0.9.1.ipa",
+          "size": 6681046,
+          "downloads": 702
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2027-01-02T13:33:56+00:00"
+    },
+    {
+      "repository": "https://github.com/lokal-music/mobile",
+      "stars": 165,
+      "license": "GPL-3.0",
+      "release": "https://github.com/lokal-music/mobile/releases/tag/mobile",
+      "assets": [
+        {
+          "name": "Lokal.ipa",
+          "size": 7451591,
+          "downloads": 44
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（165 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:56+00:00"
+    },
+    {
+      "repository": "https://github.com/metaMMY07/LiteTale",
+      "stars": 159,
+      "license": "GPL-3.0",
+      "release": "https://github.com/metaMMY07/LiteTale/releases/tag/v1.3.2",
+      "assets": [
+        {
+          "name": "LiteTale-v1.3.2-ios-unsigned.ipa",
+          "size": 39960235,
+          "downloads": 370
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（159 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:33:59+00:00"
+    },
+    {
+      "repository": "https://github.com/snowfrz/App-Installer",
+      "stars": 156,
+      "license": "MIT",
+      "release": "https://github.com/snowfrz/App-Installer/releases/tag/1.0.4.0",
+      "assets": [
+        {
+          "name": "App.Installer.ipa",
+          "size": 309794,
+          "downloads": 59532
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2027-01-02T13:34:01+00:00"
+    },
+    {
+      "repository": "https://github.com/Doraemoe/LANreader",
+      "stars": 153,
+      "license": "MIT",
+      "release": "https://github.com/Doraemoe/LANreader/releases/tag/3.11.10-326",
+      "assets": [
+        {
+          "name": "LANreader.ipa",
+          "size": 12434523,
+          "downloads": 461
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少明确 iOS 项目分类",
+      "checkedAt": "2027-01-02T13:34:03+00:00"
+    },
+    {
+      "repository": "https://github.com/huangusaki/EasyCopy",
+      "stars": 153,
+      "license": "GPL-3.0",
+      "release": "https://github.com/huangusaki/EasyCopy/releases/tag/v3.0.0",
+      "assets": [
+        {
+          "name": "EasyCopy-3.0.0-ios-arm64.ipa",
+          "size": 17359750,
+          "downloads": 98
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（153 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:34:04+00:00"
+    },
+    {
+      "repository": "https://github.com/hpcll/HMusic",
+      "stars": 152,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/hpcll/HMusic/releases/tag/v3.0",
+      "assets": [
+        {
+          "name": "HMusic-v3.0.0-ios-unsigned.ipa",
+          "size": 10541941,
+          "downloads": 133
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（152 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:34:04+00:00"
+    },
+    {
+      "repository": "https://github.com/DaMingD/SoundOne",
+      "stars": 150,
+      "license": "GPL-3.0",
+      "release": "https://github.com/DaMingD/SoundOne/releases/tag/v0.2.4",
+      "assets": [
+        {
+          "name": "SoundOne-0.2.4-unsigned.ipa",
+          "size": 6188885,
+          "downloads": 154
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（150 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:34:05+00:00"
+    },
+    {
+      "repository": "https://github.com/Eslzzyl/Pixiv-SwiftUI",
+      "stars": 149,
+      "license": "AGPL-3.0",
+      "release": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/tag/v0.17.2",
+      "assets": [
+        {
+          "name": "Pixiv-SwiftUI.ipa",
+          "size": 13402745,
+          "downloads": 923
+        }
+      ],
+      "status": "pending-review",
+      "reason": "仓库热度与历史未达成熟门槛（149 Stars / 至少 730 天）",
+      "checkedAt": "2027-01-02T13:34:07+00:00"
+    },
+    {
+      "repository": "https://github.com/straight-tamago/FileSwitcherX",
+      "stars": 149,
+      "license": "GPL-3.0",
+      "release": "https://github.com/straight-tamago/FileSwitcherX/releases/tag/1.7-Final",
+      "assets": [
+        {
+          "name": "FileSwitcherX-1.7.ipa",
+          "size": 2476981,
+          "downloads": 9482
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2027-01-02T13:34:05+00:00"
+    },
+    {
+      "repository": "https://github.com/mock-foundation/moc",
+      "stars": 147,
+      "license": "GPL-3.0",
+      "release": "https://github.com/mock-foundation/moc/releases/tag/0.2.0",
+      "assets": [
+        {
+          "name": "Moc.ipa",
+          "size": 31967631,
+          "downloads": 73
+        }
+      ],
+      "status": "pending-review",
+      "reason": "缺少可明确判断的低风险应用用途",
+      "checkedAt": "2027-01-02T13:34:08+00:00"
     }
   ]
 }
